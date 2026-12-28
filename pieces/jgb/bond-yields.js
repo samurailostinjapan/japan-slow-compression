@@ -4,7 +4,7 @@ PAGES["jgb/bond-yields"] = {
   status_note: "Over the past year the 10-year yield rose from 2.066% to 2.733% and the 30-year from 3.354% to 3.953% (month-end Dec 2025 to the Dec 18, 2026 close), even after the 10-year eased back from its 3.111% peak on Oct 7 (M90).",
 
   trend: `
-    <p><b>Above 3% for a moment, then back below.</b> Japan's 10-year government bond yield passed 3%
+    <p><b>Above 3% for a few weeks, then back below.</b> Japan's 10-year government bond yield passed 3%
     in September, the first time in about 30 years, and closed at its high in early October. (M05, M46)
     Since late October it has closed below 3%, moving between about 2.6% and 2.9%. (M46, M85)
     That is still well above what the government planned on two years ago.</p>`,
@@ -90,7 +90,8 @@ PAGES["jgb/bond-yields"] = {
 
     <h4>What to watch</h4>
     <p>Whether the 30-year rises while the 10-year holds still. That would point more to worry about
-    government debt than to the BOJ. At the close on December 18 they stood at 3.953% and 2.733%. (M90)
+    government debt than to the BOJ. It has happened mildly: from October 30 to December 18 the 10-year slipped from 2.817%
+    to 2.733% while the 30-year edged up from 3.908% to 3.953%. (M90) At the close on December 18 they stood at 3.953% and 2.733%. (M90)
     The 2.69% often quoted for that day was a price at the time of the BOJ decision, not the close. (M85)
     And after a bad
     day, whether yields come all the way back or settle a little higher each time.</p>`

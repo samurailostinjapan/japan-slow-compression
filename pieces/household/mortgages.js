@@ -5,7 +5,7 @@ PAGES["household/mortgages"] = {
 
   trend: `
     <p><b>Home loans are getting dearer step by step, not harder to get.</b> Each Bank of Japan
-    rate rise so far has reached variable home-loan rates in full. But most borrowers' monthly
+    rate rise from July 2024 to September 2026 reached variable home-loan rates in full. But most borrowers' monthly
     payments are reset only every five years, so the cost arrives late and in stairs.</p>`,
 
   data: `
@@ -15,7 +15,7 @@ PAGES["household/mortgages"] = {
     of 2026. Borrowers pay the base minus a fixed discount, and payments lag behind the rate. The BOJ
     rate changed definition in March 2024. MUFG, SMBC (H78); BOJ (M93).</p>
     <p><b>Per household:</b> a typical variable-rate borrower whose payment was reset this year now
-    pays about ¥5,000 more a month. (H28)</p>
+    pays about ¥5,000 more a month. The BOJ worked this out from regional banks' loans only. (H28)</p>
     <p><b>The rate:</b> the Bank of Japan (BOJ) raised its short-term rate to 1.5% from December 21,
     the highest since 1995. (M85) At the big banks, the variable base rate sat at 2.475% until
     September 2024 and is 3.625% in December 2026. A sixth step is announced for February 2027. (H78)

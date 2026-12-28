@@ -1,6 +1,6 @@
 PAGES["fx/us-pressure"] = {
   draft: true,
-  sources: ["M37", "M39", "M40", "M41", "M02", "M03", "M10", "M22", "M71", "M73", "M81", "M83"],
+  sources: ["M37", "M39", "M40", "M41", "M02", "M03", "M10", "M22", "M71", "M73", "M81", "M83", "F49"],
   status_note: "The one measured figure shows US help was tiny, about $0.5 billion against Japan's $96.5 billion (M37, M39), but beyond that there are mostly statements, which point both ways, toward less US help and toward less open US pressure (M73, M81).",
 
   trend: `
@@ -58,7 +58,7 @@ PAGES["fx/us-pressure"] = {
 
     <h4>The US bond question</h4>
     <p>To keep defending the yen once its cash ran out, Japan would have to sell some of its US
-    government bonds. No US law requires approval, but since 2022 the US has asked for "prior
+    government bonds, or borrow dollars against them. (F49) No US law requires approval, but since 2022 the US has asked for "prior
     consultations" before intervention. (M81) One reading: Washington would accept such sales more easily
     if the BOJ raised rates faster. That is a possible path, not a current proposal.</p>
 

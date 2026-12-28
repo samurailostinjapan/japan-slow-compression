@@ -45,8 +45,9 @@ PAGES["corporate/zombie-firms"] = {
 
     <h4>Why rates matter so much here</h4>
     <p>The zombie test is arithmetic, so a rate rise can push a firm over the line without anything else
-    in its business changing. For the typical small firm, profit has covered interest only 0 to 1 times
-    for twenty years. (H69) TDB estimates that each 0.25-point rise adds about ¥460k a year in interest
+    in its business changing. Many small firms have had thin
+    cover for twenty years: at the midpoint of one survey, profit was no more than the interest bill. (H69) That is a different test from
+    the zombie count, which needs three bad years in a row. TDB estimates that each 0.25-point rise adds about ¥460k a year in interest
     per firm (about ¥38,000 a month) and pushes about 2,700 firms into loss. (H38) The policy rate reached
     1.5% on December 21. (M85)</p>
 

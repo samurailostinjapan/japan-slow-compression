@@ -30,7 +30,8 @@ PAGES["demographic/deaths"] = {
     <p>These are deaths of Japanese nationals living in Japan, from the health ministry's yearly
     vital statistics (the count of births, deaths and marriages). Deaths minus births is called
     "natural decrease": the people gone in a year before anyone moves in or out. In 2025 it was
-    about 918,000, a little under 1% of all Japanese. It is the
+    about 918,000, about 0.8% of all Japanese, and slightly smaller than the
+    year before for the first time in years. (D52) It is the
     19th year in a row with more deaths than births. (D22)</p>
     <p>A second count adds foreign residents and Japanese living abroad, and gives a slightly
     smaller gap. Each is right for the group it measures, but the two should be kept apart.

@@ -1,24 +1,25 @@
 PAGES["political/anti-foreigner-mood"] = {
   draft: true,
-  sources: ["D04", "D15", "P09", "P26", "P29", "P18", "D14", "P10", "D41", "D29", "D50", "D35", "D13"],
+  sources: ["D04", "D15", "P09", "P26", "P29", "P18", "D14", "P10", "D41", "D29", "D50", "D35", "D13", "D74"],
   status_note: "Inside the year the rules got stricter (permanent-residence income guideline from October 1, 2026, D14; payment records sent to immigration checks, P10) and new business-manager entrants fell 80.9% in the first half of 2026 (D15), although the head count still hit a record 4,281,026 (D15).",
 
   trend: `
     <p><b>The mood has shifted; the numbers have not, yet.</b> In one large survey, more than half of
-    people now oppose accepting foreign residents, about 20 points more than in 2024. At the same time
+    people now oppose accepting more foreign residents, about 20 points more than in 2024. The question was about more people
+    coming, not about those already here. At the same time
     the number of foreign residents is at a record, and the rules for staying are getting stricter.</p>`,
 
   data: `
     <img src="charts/political/anti-foreigner-mood-c1.svg" alt="Opposition to accepting foreign residents 35.6% in 2024, 56.3% latest">
-    <p class="cap">University of Tokyo panel survey, about 3,800 people. The latest reading was reported
-    in September 2026; its exact survey date has not been published. (D04)</p>
+    <p class="cap">University of Tokyo panel survey, about 3,800 people. The question is whether more foreigners
+    should come to live here. Published August 7, 2026. (D04)</p>
     <p><b>The survey:</b> opposition 56.3%, up 20.7 points from 2024. (D04)</p>
     <p><b>The count:</b> about 4.28 million foreign residents at the end of June 2026, a record, roughly
     1 in 30 people in Japan. (D15, D35)</p>
-    <p><b>The rules:</b> from April 2027, permanent residence requires household income above the Japanese
-    average. From June 2027, health-insurance payment records are used in residence checks. (D14, P10)</p>
-    <p><b>Arrests:</b> up about 26% from 2016 to 2025, while foreign residents rose about 73%, so arrests
-    per resident fell. (D29)</p>`,
+    <p><b>The rules:</b> permanent residence now requires household income above the Japanese average, for anyone who
+    applied from April 2026; pension and language tests follow in April 2027. (D74) From June 2027, health-insurance payment records are used in residence checks. (D14, P10)</p>
+    <p><b>Arrests:</b> people arrested rose about 26% from 2016 to 2025, while foreign residents rose about 73%, so people arrested
+    per resident fell. Crime cases rose faster than residents, about 95%. (D29, calculated)</p>`,
 
   affects: ["demographic/immigration", "demographic/foreign-workers", "corporate/labor-shortage",
             "political/2028-election", "demographic/food-self-sufficiency"],
@@ -51,7 +52,8 @@ PAGES["political/anti-foreigner-mood"] = {
     guideline, not a law. (D14)</p>
     <p><b>Payment records.</b> Health-insurance and pension records go to the immigration agency and are
     used in screening from June 2027. (P10) The reason given: foreigners on the national pension paid
-    55.0% of what was due, against 85.6% for everyone. (D13)</p>
+    55.0% of what was due, against 85.6% for everyone. But about two in three foreigners in public pensions are in
+    company plans, where the money is taken from pay. (D13)</p>
     <p><b>The business route.</b> A press report says the immigration agency plans to raise the
     income floor for the management track of the high-skill visa from ¥3M to ¥15M from April 2027; not
     yet formally adopted. (D41) New business-manager entrants already fell 80.9% in
@@ -64,7 +66,10 @@ PAGES["political/anti-foreigner-mood"] = {
     <p>Arrests of foreign nationals rose from about 10,100 in 2016 to about 12,800 in 2025, mostly theft
     in the last year. But foreign residents grew much faster, so arrests per resident fell from about
     0.42% to 0.31%. The count includes tourists and leaves out permanent residents, and arrests measure
-    police work, not crime itself. (D29) Headlines follow the count; the rate moves the other way.</p>
+    police work, not crime itself. (D29) </p>
+    <p>Cases tell a less tidy story. Cases under the criminal code went from 9,043 to 17,614, a little faster than the number
+    of residents, so fewer people per resident are arrested, but each is linked to more cases. (D29, calculated) Much of the
+    2025 rise was theft. The share of people arrested has been about flat since 2022.</p>
 
     <h4>Where it pushes next</h4>
     <p><b>Measured:</b> the new rules target settling (permanent residence, payment records), while

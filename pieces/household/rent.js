@@ -21,8 +21,8 @@ PAGES["household/rent"] = {
     listed at about ¥114,000 a month in September, up 9.7%, a record. Larger flats rose about 7–9%. (H26)</p>
     <p><b>Buying instead:</b> a new condo in the 23 wards averaged about ¥179 million in the first
     half of this fiscal year, up 34.7%. (H26)</p>
-    <p class="cap">A first pause: in September the 30–50㎡ rent fell 0.1% from August, its first
-    dip after 15 records in a row. (H26)</p>`,
+    <p class="cap">The small dip in September did not last: in November every size of flat in the 23 wards was at a
+    record, for the second month in a row. (H26)</p>`,
 
   affects: ["household/mortgages", "household/real-wages", "monetary/boj-rate",
             "demographic/foreign-workers"],
@@ -61,8 +61,8 @@ PAGES["household/rent"] = {
     How much of rental demand that is has not been measured.</p>
 
     <h4>The other side</h4>
-    <p>The September dip (measured) and a small dip in small flats in July are the first signs of a
-    pause, though one or two months is not a trend. (H26) One bank research arm expects 23-ward rents to rise about 11% by
+    <p>The September dip (measured) and a small dip in small flats in July looked like a pause, but by
+    November every size was at a record again. (H26) One bank research arm expects 23-ward rents to rise about 11% by
     2030, about 2% a year, close to its wage forecast, so it sees the rent burden as roughly unchanged.
     That is a forecast (a reading), and a clear slowdown from today's pace. (H25)</p>
 
@@ -82,5 +82,5 @@ PAGES["household/rent"] = {
     2. the official rent line stays at +2.0% or less (H26)</p>
     </div>
     <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. Tokyo only, like the rest of this page.</p>
-    <p>Also: whether the small dips in asking rents in July and September turn into a longer pause. (H26)</p>`
+    <p>Also: whether asking rents keep setting records into the spring moving season. (H26)</p>`
 };

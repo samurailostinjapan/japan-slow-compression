@@ -46,6 +46,8 @@ PAGES["monetary/boj-etfs"] = {
     in a separate account, to be repaid with the BOJ's extra fund gains, and are left out of the main
     debt and budget-balance measures. The policy is the first official document to tie a BOJ asset to a
     budget line. (F29)</p>
+    <p>One reading of the FY2027 plan: the first year's money looks spent, not saved. Bridge bonds of ¥1.9T and a transfer
+    of about ¥1T together pay for ¥2.9T of projects, and no repayment date is given. (F75)</p>
     <p>It is not the only such arrangement. The food-tax cut, about ¥10T over two years, is to be paid from
     the surplus of the government's foreign-currency account. (F47) One reading: the government is looking
     for money that does not show up as new borrowing. The other side, in the same budget policy:
@@ -58,8 +60,8 @@ PAGES["monetary/boj-etfs"] = {
     than what the BOJ's bonds earned (¥2.518T). Fund dividends of ¥1.634T filled the gap, and the BOJ
     still paid ¥1.83T into the national budget. (M67)</p>
     <p>Every rate hike raises the interest the BOJ pays banks. Selling the funds shrinks the dividends
-    that cover it. So the same asset is asked to do two jobs at once: repay new bonds, and cushion the
-    BOJ as rates rise. More selling for the first job leaves less for the second. (M67)</p>
+    that cover it. So the same asset has two jobs: repay new bonds, and cushion the
+    BOJ as rates rise. For now the sales are small next to the whole pile, so rate rises are the bigger strain (a reading). (M67, M32)</p>
 
     <h4>The gains move with the market</h4>
     <p>The same press report put the BOJ's bonds at a record paper loss of about ¥55T. (M59) If both

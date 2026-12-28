@@ -1,6 +1,6 @@
 PAGES["political/split-diet"] = {
   draft: true,
-  sources: ["P19", "P26", "P28", "P23", "P25", "P20", "P21", "P08", "P22", "F51", "F16", "P24", "P18", "P31", "P39"],
+  sources: ["P19", "P26", "P28", "P23", "P25", "P20", "P21", "P08", "P22", "F51", "F16", "P24", "P18", "P31", "P39", "P41"],
   status_note: "The coalition still holds 119 of 246 upper-house seats, 5 short (P19), and the year's two big floor votes, 123–121 in July and 126–117 in December, were different bills that both passed only with outside votes (P26, P28).",
 
   trend: `
@@ -46,8 +46,8 @@ PAGES["political/split-diet"] = {
     <h4>December: the food-tax cut, step by step</h4>
     <p>On November 6 the lower house passed the bill; all opposition parties voted against. (F16) Four
     LDP members, including former prime minister Ishiba, walked out over how it would be paid for. (P08)</p>
-    <p>In the upper house the main opposition party refused the vote schedule, tying it to a dispute
-    over the education minister. (P25) On December 11 the committee rejected the bill by one vote. The
+    <p>In the upper house the main opposition party refused the vote schedule, tying it to a dispute over the education
+    minister, (P25) who resigned on December 28. (P41) On December 11 the committee rejected the bill by one vote. The
     session, due to end December 12, was extended to December 23. (P23, P26) In the full house on
     December 14, 7 small-party and unaffiliated members joined the coalition. Had they voted no, it
     would have failed. (P26, P28)</p>

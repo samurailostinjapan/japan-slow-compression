@@ -156,7 +156,7 @@ PAGES["corporate/productivity"] = {
     <p>From 2019 to 2025 output per hour grew 5.0%
     after inflation, second in the G7. (H98) In the year to March 2026 it reached its highest level since
     comparable figures begin in 1994. (H87) Smaller firms produced about 25% more per hour in FY2024 than in FY2015,
-    probably before taking out inflation. (H89) And doing the same work in fewer hours, as in the latest
+    probably before taking out inflation. (H89) Per worker the rise was only about 5% at small firms, against about 26% at large ones. (H89) And doing the same work in fewer hours, as in the latest
     year, is a real gain, not a trick of the numbers.</p>
 
     <h4>Where it could go</h4>

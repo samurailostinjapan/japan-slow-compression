@@ -28,7 +28,7 @@ PAGES["demographic/energy-self-sufficiency"] = {
     <p><b>The bill:</b> about one yen in five Japan spends on imports goes on fuel (19.5% in 2025), down
     from over a third at the 2008 peak (35.0%). In yen: ¥22.2T in 2025, below the 2022 high of ¥33.7T.
     (D59)</p>
-    <p class="cap">The rate is rising and the bill is falling, while the
+    <p class="cap">The rate is rising. The bill fell through 2025 but is rising again in 2026, while the
     dependence on one region is near its highest ever.</p>`,
 
   affects: ["fx/yen-level", "household/fuel-subsidies", "household/power-subsidies", "fiscal/budget"],

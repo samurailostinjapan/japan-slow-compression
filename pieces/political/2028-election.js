@@ -1,6 +1,6 @@
 PAGES["political/2028-election"] = {
   draft: true,
-  sources: ["P18", "P19", "P29", "P21", "P14", "P31", "P32", "F25", "P30", "P05", "P09"],
+  sources: ["P18", "P19", "P29", "P21", "P14", "P31", "P32", "F25", "P30", "P05", "P09", "P42"],
   status_note: "In the latest real vote the LDP won 27 of 62 seats in the Ibaraki assembly on December 13, 2026, against 35 on election night in 2022 (P29), while the coalition is still 5 short in the upper house (119 of 246, P19) and Jiji disapproval passed 30% (30.9%, P30).",
 
   trend: `
@@ -48,8 +48,8 @@ PAGES["political/2028-election"] = {
     <p>The other side is strong. The February 2026 landslide gave the LDP 316 of 465 lower-house seats
     and a firm hold on its own party; one of the scholars expects the prime minister to win the September 2027
     party leadership vote, barring scandal. (P18, P19) In Kyodo's November poll the LDP had 34.9% support
-    and no other party had more than 6.6%. (P09) One reading: a weak mood does not yet mean a strong rival. The mood is softer, though:
-    disapproval in Jiji's December poll passed 30%, and approval among women has fallen by about a
+    and no other party had more than 6.6%. (P09) One reading: a weak mood does not yet mean a strong rival. The mood is much softer than a year ago, though:
+    Kyodo's approval figure fell from 69.9% to 50.4% in the year to November, (P42, P09) disapproval in Jiji's December poll passed 30%, and approval among women has fallen by about a
     third since she took office. (P30, P05) These are a few months of polls; they show the mood now,
     not the mood on voting day.</p>
 

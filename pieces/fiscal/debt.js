@@ -21,7 +21,7 @@ PAGES["fiscal/debt"] = {
     <p><b>New borrowing:</b> ¥28.65T in FY2025, ¥29.58T in FY2026 and ¥39.51T in the FY2027 draft. (F57, F74)</p>
     <p><b>Which comparison?</b> The Finance Ministry sets ¥39.5T against ¥41.3T, a total that includes last
     winter's extra budget: a small fall. Count the bonds kept outside the headline and June's extra budget too,
-    and it is 46.7 against 44.2: a rise. (F75)</p>
+    and it is ¥46.7T against ¥44.2T: a rise, though which year June's budget belongs to is a choice. (F75)</p>
     <p><b>The yardstick:</b> the FY2027 budget policy names no fiscal number: no target year, no debt
     level, no borrowing cap. The aim is only that debt-to-GDP should fall "steadily". (F29)</p>
     <p><b>Who holds the bonds (end-September 2026):</b> the BOJ a little under half, foreign investors
@@ -61,7 +61,8 @@ PAGES["fiscal/debt"] = {
     <h4>What makes the debt heavier or lighter</h4>
     <p>The debt gets lighter, compared with the economy, when the economy grows
     faster in yen than the interest rate the state pays on what it owes, and when the yearly budget does not
-    run short before interest. Today both hold. (F61, F29)</p>
+    run short before interest. Today the first holds, and the second is close: the balance before interest was about zero in FY2025 and is
+    put slightly below zero in FY2026. (F61, F29)</p>
     <p>Growth in yen was 4.6% in FY2025 on the latest figures. (F54) The average rate
     paid on all the debt, not today's bond yield, was only 0.9%. The yearly budget before interest, which
     officials call the "primary balance", was about even, with a small surplus projected from FY2027. (F61)
@@ -115,7 +116,7 @@ PAGES["fiscal/debt"] = {
     <div class="marks">
     <p class="tighter"><b>Tighter if both happen</b><br>1. the debt ratio for FY2026 comes in above 188.4% of GDP (F61)<br>
     2. new bonds for FY2027 end up above ¥39.51T once extra budgets are added (F74)</p>
-    <p class="easier"><b>Easier if both happen</b><br>1. the debt ratio comes in below 188.4% (F61)<br>
+    <p class="easier"><b>Easier if both happen</b><br>1. the debt ratio comes in below 187.6%, what the Cabinet Office already projects (F61)<br>
     2. new bonds for FY2027 stay within ¥39.51T (F74)</p>
     </div>
     <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The Cabinet Office usually updates the ratio in the summer. (F61)</p>

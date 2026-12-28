@@ -14,7 +14,7 @@ PAGES["monetary/boj-rate"] = {
     Until March 2024 it is the rate on one slice of the money banks keep at the BOJ; since then it is
     the BOJ's target for the overnight rate between banks, so the line has a break there. March 2024
     was a range, 0 to 0.1%, drawn at 0.05%. BOJ policy statements (M93). Forecasts are not on the chart.</p>
-    <p><b>In plain terms:</b> at this year's reviews, a typical floating-rate mortgage payment rose about
+    <p><b>In plain terms:</b> at this year's reviews, a typical floating-rate mortgage payment at regional banks rose about
     ¥5,000 a month. (H28)</p>
     <p><b>Below zero first:</b> the rate sat at −0.1% from February 2016 until March 2024, when the BOJ
     left negative rates. (M93)</p>
@@ -23,7 +23,7 @@ PAGES["monetary/boj-rate"] = {
     <p><b>Not everyone agrees:</b> the December vote was 7–2. (M85)</p>
     <p><b>Where it may stop (forecasts):</b> forecasters split about evenly between 1.75% and 2% or higher. (M56, M86)</p>
     <p class="cap">The BOJ says conditions are still "quite accommodative" (loose),
-    while its own surveys suggest the hikes are "beginning to show". (M85)</p>`,
+    while Governor Ueda said, with many hedges, that the effect may be "beginning to show". (M85)</p>`,
 
   affects: ["household/mortgages", "fiscal/interest-cost", "jgb/bond-yields", "fx/yen-level",
             "corporate/zombie-firms", "corporate/bankruptcies"],

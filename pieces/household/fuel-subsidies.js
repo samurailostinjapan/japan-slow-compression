@@ -1,6 +1,6 @@
 PAGES["household/fuel-subsidies"] = {
   draft: true,
-  sources: ["H79", "H80", "H49", "H74", "H68", "P16", "P12", "P15", "P32", "P27", "H47", "F38", "H72"],
+  sources: ["H79", "H80", "H49", "H74", "H68", "P16", "P12", "P15", "P32", "P27", "H47", "F38", "H72", "F73"],
   status_note: "Kerosene prices rose 19.9% on a year earlier in November 2026, a record level (H80), while the reserve paying for fuel and power help was down to ¥84 billion of ¥2.5 trillion (F38).",
 
   trend: `
@@ -73,7 +73,8 @@ PAGES["household/fuel-subsidies"] = {
 
     <h4>Where it pushes next</h4>
     <p><b>The budget</b> (measured): the reserve set aside for the Middle East had ¥84 billion left in
-    mid-November. (F38) <b>The yen</b> (a reading): a weaker yen widens the gap, a bigger subsidy means
+    mid-November. (F38) December's extra budget has ¥1.66 trillion more for fuel prices, meant to last about six months,
+    once parliament passes it. (F73) <b>The yen</b> (a reading): a weaker yen widens the gap, a bigger subsidy means
     more spending, and that can feed itself. <b>Energy supply</b> (measured): 79.1% of crude came from
     the Middle East in October, after a dip to 58.9% in July. (H68) <b>Politics</b> (one economist's
     view): with local elections in April 2027, the economist expects the target to stay no higher than about ¥185.

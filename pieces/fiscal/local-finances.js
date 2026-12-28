@@ -70,7 +70,8 @@ PAGES["fiscal/local-finances"] = {
 
     <h4>Tokyo pays more</h4>
     <p>From FY2029, about ¥480bn more a year of Tokyo's business tax goes to the other 46 prefectures, phased
-    in from FY2028. (F31) Against ¥20.2T of local grants, that is about 2.4%. (F59) The change moves money
+    in from FY2028. (F31) Against the ¥20.2T of grants towns and prefectures receive this
+    year, that is about 2.4%. (F59) (The ¥25.8T above is a different count: what the state's main budget pays in for FY2027.) The change moves money
     between prefectures and adds none.</p>
 
     <h4>How past squeezes were covered</h4>

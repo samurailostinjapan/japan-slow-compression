@@ -1,6 +1,6 @@
 PAGES["corporate/bankruptcies"] = {
   draft: true,
-  sources: ["H77", "H18", "H11", "H21", "H48", "H69", "H57", "H20", "H38", "M85"],
+  sources: ["H77", "H18", "H11", "H21", "H48", "H69", "H57", "H20", "H38", "M85", "H96"],
   status_note: "Teikoku Databank counted 9,800 failures in January–November 2026, up 4.5% on the same months of 2025, and November alone rose 6.9%, even though the other bureau's count dipped in September and October and failures tied to COVID loans fell 28.9% (H77, H21, H69).",
 
   trend: `
@@ -17,9 +17,9 @@ PAGES["corporate/bankruptcies"] = {
     2021. Still well below the 2009 peak of 13,306. January–November 2026: 9,800. (H77)</p>
     <p><b>This year:</b> 5,373 failures from April to September 2026, about nine in ten at firms with
     fewer than ten workers (Tokyo Shoko Research count). (H11)</p>
-    <p><b>Right now:</b> 934 in October, down 3.2% from a year earlier, the second monthly fall in a row. (H21)</p>
-    <p class="cap">The yearly level is high, but the latest months are lower, and
-    failures tied to COVID loans are falling. (H21, H69)</p>`,
+    <p><b>Right now:</b> 934 in October, down 3.2% from a year earlier, the second monthly fall in a row, on Tokyo Shoko Research's
+    count. (H21) November turned up again: Teikoku Databank counted 6.9% more than a year earlier. (H77)</p>
+    <p class="cap">The yearly level is high, and the autumn dip did not last, but failures tied to COVID loans are falling. (H21, H69)</p>`,
 
   affects: ["corporate/zombie-firms", "corporate/labor-shortage", "household/real-wages",
             "fiscal/budget", "monetary/boj-rate", "demographic/aging"],
@@ -34,7 +34,7 @@ PAGES["corporate/bankruptcies"] = {
     <h4>Why over 10,000 matters</h4>
     <p>During COVID, cheap support loans kept failures unusually low. Since then the count has climbed
     back. 2025 was the first year over 10,000 since 2013. (H77) That is not a crisis level for a
-    country with over a million small firms, and total debt fell 29.4% in 2025, because the firms
+    country with about 3.4 million small and mid-sized firms (2021 government count), and total debt fell 29.4% in 2025, because the firms
     failing are small. But the count has risen four years in a row. (H77)</p>
 
     <h4>Who is failing: the very small</h4>
@@ -42,8 +42,7 @@ PAGES["corporate/bankruptcies"] = {
     included, were the largest group. (H21)</p>
     <p>Small pubs show it most clearly. TSR counted 167 izakaya failures in January–September 2026,
     the most for that period since 1989 and up from 98 before COVID, in 2019. Nine in ten had fewer
-    than five staff. (H48) A small pub pays more for food, power and staff, while customers eat out
-    less. Raising prices is hard: one large chain apologised for adding ¥20 to a dish. (H20)</p>
+    than five staff. (H48) A small pub pays more for food, power and staff, while chains take more of the customers. (H96) Raising prices is hard: one large chain apologised for adding ¥20 to a dish. (H20)</p>
 
     <h4>Why: wages and prices, not loans, so far</h4>
     <p>Of October's 934 failures, 50 were blamed on a worker shortage, most of them on rising pay, and

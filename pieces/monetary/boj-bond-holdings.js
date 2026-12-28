@@ -28,8 +28,8 @@ PAGES["monetary/boj-bond-holdings"] = {
     the BOJ's buying plan is about longer bonds. (M65, M84)</p>
     <p><b>The plan:</b> monthly buying falls to ¥2.1T in January–March 2027, then stays at about ¥2T.
     The BOJ expects to hold about ¥350–370T by March 2030. (M50)</p>
-    <p class="cap">Not a straight line: foreigners' share slipped in the third quarter, then they bought
-    at a record pace in the fourth. Market prices also move the shares, not just buying and selling.</p>`,
+    <p class="cap">Not a straight line: foreigners' share slipped in the third quarter, though they bought a record amount over the year to
+    December 5. (M82) Market prices also move the shares, not just buying and selling.</p>`,
 
   affects: ["jgb/bond-yields", "jgb/foreign-buyers", "jgb/auctions", "fiscal/interest-cost",
             "fiscal/debt", "monetary/boj-rate"],
@@ -54,7 +54,7 @@ PAGES["monetary/boj-bond-holdings"] = {
     holders took them: banks' share rose from about 14.4% to 15.0%, and public pension funds and
     households also held more. Foreigners' share slipped a little. (M84) One reading is that the
     hand-off has gone smoothly so far, without buyers staying away.</p>
-    <p>Then foreign buying jumped. Foreigners bought a net ¥17.3T of longer bonds in the year to December
+    <p>Foreign buying was strong over the year. Foreigners bought a net ¥17.3T of longer bonds in the year to December
     5, the most since the Finance Ministry's data began in 2005. (M82) They own a small share, but it is
     buyers like these, the ones deciding whether to take the next bond, who set the price.</p>
 

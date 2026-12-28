@@ -1,8 +1,8 @@
 window.STORY = {
   oneMinute: [
     "Japan is facing many pressures at once, not one problem, and they feed each other.",
-    "A weak yen makes food and energy dearer. The government cushions that with subsidies and tax cuts, paid for with more borrowing, just as interest rates rise.",
-    "Pay has not kept up with prices for years. Fewer young people marry or have children, so there are fewer workers to carry the costs of an older country.",
+    "A weak yen makes food and energy dearer, and in 2026 an oil shock added to it. The government cushions that with subsidies and tax cuts, paid for with borrowing, one-off money and the extra tax that higher prices bring in, just as interest rates rise.",
+    "Pay has not kept up with prices for years, though it has gained a little in 2026. Fewer young people marry or have children, so there are fewer workers to carry the costs of an older country.",
     "Each fix buys time but leaves less room for the next one. Nothing collapses, but the squeeze slowly gets tighter and harder to turn around.",
     "Today the data is messy: some months look better, some worse. Each page shows both, and says which way it thinks the path is narrowing."
   ],
@@ -14,7 +14,7 @@ window.STORY = {
         ["household/food-prices", "makes imported food and energy dearer", "measured"],
         ["household/fuel-subsidies", "so the government pays subsidies", "measured"],
         ["fiscal/budget", "which go into extra budgets", "measured"],
-        ["fiscal/debt", "funded by more borrowing", "measured"]
+        ["fiscal/debt", "some of them paid for by more borrowing", "reading"]
       ]
     },
     {
@@ -33,7 +33,7 @@ window.STORY = {
         ["household/real-wages", "Pay buys less than it did", null],
         ["demographic/marriage", "which may mean fewer young people marry", "reading"],
         ["demographic/births", "fewer children are born", "measured"],
-        ["corporate/labor-shortage", "there are fewer workers in every industry", "measured"],
+        ["corporate/labor-shortage", "twenty years on there are fewer young workers, and firms already struggle to hire", "reading"],
         ["fiscal/pensions", "and fewer people paying for pensions and care", "measured"]
       ]
     },
@@ -41,13 +41,14 @@ window.STORY = {
       title: "The politics chain",
       steps: [
         ["political/approval", "Voters feel the squeeze", null],
-        ["political/split-diet", "the coalition lacks a majority in the upper house", "measured"],
+        ["political/split-diet", "and the coalition, short of a majority in the upper house, needs other votes", "reading"],
         ["fiscal/food-tax-cut", "so relief comes first and the bill comes later", "reading"],
         ["fiscal/budget", "and hard choices are put off", "reading"]
       ]
     }
   ],
   pushesBack: [
+    ["fiscal/debt", "The debt has shrunk next to the economy: 188.4% of GDP, down from 202.8%"],
     ["fiscal/debt", "Japan owns about ¥514T more abroad than it owes abroad"],
     ["fiscal/debt", "Households hold ¥2,522T in savings and other financial assets"],
     ["fiscal/debt", "Jobs are plentiful: unemployment is 2.4–2.5%"],

@@ -1,6 +1,6 @@
 PAGES["fx/yen-level"] = {
   draft: true,
-  sources: ["M92", "M88", "M80", "M79", "M35", "M37", "H36", "M75", "M85", "M73", "M83", "H72", "M66", "M74", "M70", "F47", "F49"],
+  sources: ["M92", "M88", "M80", "M79", "M35", "M37", "H36", "M75", "M85", "M73", "M83", "H72", "M66", "M74", "M70", "F47", "F49", "M90"],
   status_note: "A dollar cost 155.86 yen on average in December 2025 and 161.14 in December 2026 so far, and every month since September has been weaker than the one before (156.39, 157.93, 159.01, 161.14) (M92).",
 
   trend: `
@@ -51,10 +51,12 @@ PAGES["fx/yen-level"] = {
     <p>That central-bank gap is the simple version. Currency traders watch two other gaps more closely:
     the one on longer loans, such as 10-year government bonds, and that same gap after expected inflation
     (the "real" gap). They do so because that is what an investor actually earns by holding one currency
-    over the other. Those longer gaps can stay wide while the central-bank gap closes.</p>
+    over the other. Yet the 10-year gap closed too, from about 3.4 points in
+    December 2024 to about 2.2 in December 2026, and the yen still weakened. (M90) So a shrinking gap was not enough.</p>
     <p>Markets trade where rates are going, not only where they are. The US central bank,
     the Fed, turned from cutting to raising, and raised again on December 9, to 4.0–4.25%. (M75)
-    Japan's rate is 1.5%, so holding dollars still pays more. Against that, without the Bank of Japan's
+    Japan's rate is 1.5%, so holding dollars still pays more. That remaining gap, and the steady yen selling described below,
+    are the likelier reasons (a reading). Against that, without the Bank of Japan's
     three rate rises this year, the yen might be weaker still (a reading). (M88, M85)</p>
 
     <h4>Who is selling yen</h4>

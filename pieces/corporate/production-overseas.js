@@ -27,7 +27,7 @@ PAGES["corporate/production-overseas"] = {
 
   commentary: `
     <h4>Where the figures come from</h4>
-    <p>Of every three things Japan's manufacturers make, about one is made abroad.
+    <p>Among manufacturers that already operate abroad, about a third of production is overseas on average.
     (H45) The production and sales shares come from a yearly survey by JBIC, Japan's state bank for overseas
     business, of manufacturers that operate abroad. They are the firms' own answers, not a census. (H45)
     The money figures come from the balance of payments, Japan's yearly account of what it earns from

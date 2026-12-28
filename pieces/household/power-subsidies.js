@@ -1,6 +1,6 @@
 PAGES["household/power-subsidies"] = {
   draft: true,
-  sources: ["H74", "H80", "H07", "H68", "H72", "P12", "P32", "F38"],
+  sources: ["H74", "H80", "H07", "H68", "H72", "P12", "P32", "F38", "F73"],
   status_note: "Energy prices went from 3.1% below a year earlier in December 2025 to 7.7% above in November 2026, with electricity up 10.2% once support paused (H80, H74), and help resumed through March with no funding named (P32).",
 
   trend: `
@@ -19,7 +19,7 @@ PAGES["household/power-subsidies"] = {
     <p><b>Winter support:</b> about ¥520 billion for December–February, which the government puts at
     about ¥7,000 per standard household over three months. Now extended through March. (P12, P32)</p>
     <p><b>The money:</b> the ¥2.5 trillion reserve set aside for the Middle East had ¥84 billion left
-    after this use. (F38)</p>
+    after this use. (F38) The extra budget adopted on December 25 adds a new ¥2.0 trillion reserve, once parliament passes it. (F73)</p>
     <p class="cap">The support pulls the price index down while it runs and pushes
     it up when it stops, so monthly numbers swing.</p>`,
 
@@ -52,10 +52,11 @@ PAGES["household/power-subsidies"] = {
     bills from about February to April 2027, while support is still on. (H68, H72)</p>
 
     <h4>Paying for March</h4>
-    <p>With ¥84 billion left in the Middle East reserve (F38), March is not yet paid for. A March at
+    <p>The old Middle East reserve had only ¥84 billion left. (F38) A March at
     January–February strength would cost roughly ¥235 billion, by a rough estimate, about three times
-    what is left. The options are a smaller March, the general reserve normally kept for disasters,
-    or an extra mid-year budget. None has been named. (P32)</p>
+    what is left. The extra
+    budget's new ¥2.0 trillion reserve would cover it, but parliament still has to pass it, and no sum has been set aside
+    for March by name. (F73, P32)</p>
 
     <h4>The jump in bills moves later, but still comes</h4>
     <p>When support ends, the costs built up behind it reach bills at once. Without March, the step

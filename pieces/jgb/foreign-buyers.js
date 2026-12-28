@@ -5,8 +5,8 @@ PAGES["jgb/foreign-buyers"] = {
 
   trend: `
     <p><b>A small slice of the bonds, a big slice of the trading.</b> Investors abroad own about 7.5% of
-    Japan's longer-term government bonds, up from about 5% two years ago. (M84, M65) But they now do
-    most of the trading, and the people who trade most tend to set the price. (M77)</p>`,
+    Japan's longer-term government bonds, up from about 5% two years ago. (M84, M65) But they do nearly
+    half of the everyday trading and almost three-quarters of the futures trading, (M65) and the people who trade most tend to set the price.</p>`,
 
   data: `
     <img src="charts/jgb/foreign-buyers-c1.svg" alt="Overseas share of Japanese government bonds, every quarter from March 2013 to September 2026: longer bonds from 4.4% to 7.5%, near the top of the range; with short bills counted, 12.3%, below the 2021 peak">
@@ -53,7 +53,7 @@ PAGES["jgb/foreign-buyers"] = {
     holdings of government debt fell ¥12.6 trillion in the quarter, mostly in short bills. (M80) This is
     one quarter only, and it ends before most of the autumn buying. (M84)</p>
 
-    <h4>Record buying since then</h4>
+    <h4>Record buying over the year</h4>
     <p>Foreigners bought a net ¥17.3 trillion of long-term bonds in the year to December 5, with a
     10-week buying streak. (M82) A Reuters news analysis gives a bigger figure, ¥30 trillion over 12 months,
     and calls them "by far the largest net buyers". (M77) The two use different data and different bond

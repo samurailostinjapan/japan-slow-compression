@@ -21,8 +21,7 @@ PAGES["demographic/food-self-sufficiency"] = {
     Average age 67.7. (D47)</p>
     <p><b>The plan:</b> the government expects farm workers to fall by about 389,000 by FY2028,
     and counts on foreign workers for about a quarter of the gap. (D50)</p>
-    <p class="cap">Farming and rice eating shrank together, so the share held
-    still. (D49)</p>`,
+    <p class="cap">Farming and rice eating shrank together, so the share held still (a reading). (D49)</p>`,
 
   affects: ["household/food-prices", "demographic/foreign-workers", "fx/yen-level"],
 

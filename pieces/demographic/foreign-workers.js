@@ -64,7 +64,8 @@ PAGES["demographic/foreign-workers"] = {
     <p>Foreign workers are still a small part of farming: about 68,000
     against roughly 1.04 million core Japanese farmers, around 6 to 7%. (D48) And the trainee
     system's worst signs are easing. Interns who left their workplace without notice ("runaways" in
-    the official data) fell by about 40% in 2025, to 0.6% of interns. (D30) But labour inspectors
+    the official data) fell by about 40% in 2025, to 0.6% of interns. (D30) Tighter enforcement and easier job changes are the reasons given, not
+    better treatment. (D30) Labour inspectors
     still found violations at 73.2% of inspected intern employers. (D30)</p>
 
     <h4>Where it pushes next</h4>

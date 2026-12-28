@@ -7,7 +7,7 @@ PAGES["fiscal/social-security"] = {
   trend: `
     <p><b>Squeezed at the edges, one slice at a time.</b> Working-age people have paid 30% of a medical bill
     since 2003, and a law promises to keep it there. The changes come elsewhere: older people pay more,
-    caps on big bills rise, and a new levy appears on payslips.</p>`,
+    caps on big bills rise, a new levy appears on payslips, and from March 2027 some drugs carry an extra charge. (H99)</p>`,
 
   data: `
     <img src="charts/fiscal/social-security-c1.svg" alt="Working-age medical co-pay 1984-2026">
@@ -15,7 +15,8 @@ PAGES["fiscal/social-security"] = {
     <p><b>In plain terms:</b> on every ten yen of a medical bill, a working-age employee pays three at the
     counter, the same since 2003. (H59)</p>
     <p><b>Older people:</b> ages 70–74 moved from 10% to 20% from 2014; about 3.7M people aged 75+ went to
-    20% in 2022. More rises for 70+ were agreed in principle in December 2026. (H59)</p>
+    20% in 2022. A rise for people 70 and over was agreed in principle in December 2026, (H59) but the
+    plan gives no rate, income line or start year. (H99)</p>
     <p><b>Big bills:</b> the monthly cap on large medical bills is rising in two steps, August 2026 and
     August 2027. (H62)</p>
     <p><b>Next year's budget:</b> ¥41.5T for social security in the FY2027 draft, up ¥2.4T. Tax is growing faster,
@@ -62,13 +63,19 @@ PAGES["fiscal/social-security"] = {
     real burden", measured against wage growth. That is a claim, not an outcome. Its own explainer answers
     "is it a tax on single people?", which shows the debate is live. (F20)</p>
 
+    <h4>Edge four: drugs you could buy off the shelf</h4>
+    <p>From March 1, 2027, patients pay an extra quarter of the price of prescription drugs similar to ones sold over the
+    counter. The law passed in May 2026. A working-age patient then pays about 47.5% of the cost of those drugs, not 30%
+    (calculated). Nine groups of patients are exempt. (H99) The 30% promise stays in law, but on these drugs it no longer
+    describes what people pay.</p>
+
     <h4>Where the money was meant to come from</h4>
     <p>The 2012 consumption-tax rise was sold as paying for social security, with about half meant to cut
     new borrowing. In 2017 part of that was switched to new spending, including free preschool. (F36) The
     food-tax cut now takes part of the same tax away for two years. (F25)</p>
 
     <h4>The other side</h4>
-    <p>The core promise has held for over 20 years: working-age patients still pay 30%. (H59) Each rise came
+    <p>The core promise has held for over 20 years: working-age patients still pay 30% of most bills. (H59) Each rise came
     with relief for low incomes, (H62) and the most painful step, the big-bill cap, was cut down after public
     pushback. The government also says the burden of social-security payments, compared with income, should not rise over
     FY2026–27, which is an aim rather than a result. (F74) One reading is that this is slow, negotiated change and not a sudden cut.</p>

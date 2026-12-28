@@ -1,12 +1,12 @@
 PAGES["fiscal/pensions"] = {
   draft: true,
-  sources: ["F33", "D13", "F43", "D44", "F25", "H58", "D40"],
+  sources: ["F33", "D13", "F43", "D44", "F25", "H58", "D40", "H99"],
   status_note: "There is no new official pension projection this year (the 61.2% figure is for FY2024, F33), and the signs since then pull both ways, with real wages up ten months in a row through October (H58) but births down to 1.14 per woman in 2025 (D40).",
   status_as_of: "Dec 25, 2026",
 
   trend: `
     <p><b>Built to pay less, relative to wages.</b> A model pension today replaces about 61% of an average
-    worker's take-home pay. In every official case that share falls. In the case closest to the last 30
+    worker's take-home pay. In every official case that share falls, and pensions already rose less than prices this year. In the case closest to the last 30
     years it ends near 50%, the level the law commits to keep; with today's low births, below it.</p>`,
 
   data: `
@@ -17,9 +17,11 @@ PAGES["fiscal/pensions"] = {
     <p><b>In plain terms:</b> a model couple's pension is now about six-tenths of what an average worker
     takes home. In the case closest to the last 30 years it ends at about half. (F33)</p>
     <p><b>Today:</b> 61.2%, against a take-home pay base of about ¥370k a month. (F33)</p>
-    <p><b>The case like the last 30 years:</b> 50.4% by 2057. With fewer births, 46.8%. (F33)</p>
-    <p><b>In yen:</b> at today's pay, 61.2% is about ¥226k a month for the model household; 50.4% would be
-    about ¥186k. (F33, calculated)</p>
+    <p><b>The case like the last 30 years:</b> 50.4% by 2057. With fewer births, 46.8%. If the economy
+    does not grow at all per person, the national pension's reserves run out in FY2059 and the rate drops to 33–37%. (F33)</p>
+    <p><b>This year:</b> pensions rose 1.9–2.0% while prices rose 3.2%. (H99)</p>
+    <p><b>In yen:</b> the model household gets about ¥226k a month now. In the 30-year case it gets about ¥211k by 2057, in 2024
+    prices: about 7% less, while pay grows. The basic part falls more, from ¥134k to ¥107k, about 20%. (F33)</p>
     <p class="cap">Today's rate beats the last plan, while real wages, which the plan
     assumed would rise, fell in 2022–25. (F33)</p>`,
 
@@ -46,7 +48,9 @@ PAGES["fiscal/pensions"] = {
     <p>The cases in the 2024 check differ by how fast real wages grow. With strong growth the rate settles near 57%
     by the late 2030s. In the case closest to the last 30 years, with real wages up 0.5% a year, it keeps
     falling until 2057 and ends at 50.4%. (F33) Inside that case, the basic pension, the part everyone gets,
-    including the self-employed and low-paid, takes most of the cut, from 36.2% to 25.5%. (F33)</p>
+    including the self-employed and low-paid, takes most of the cut, from 36.2% to 25.5%. (F33) A 2025 law
+    answers part of this: if the 2029 check shows the basic pension falling, the government must take legal steps to end its
+    trimming early. How to pay for that is not decided. (F33)</p>
 
     <h4>Births change the answer</h4>
     <p>The headline cases assume about 1.36 children per woman. On the low path, 1.13, the 30-year case

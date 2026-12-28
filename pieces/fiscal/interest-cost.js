@@ -1,11 +1,11 @@
 PAGES["fiscal/interest-cost"] = {
   draft: true,
-  sources: ["F74", "F34", "F65", "F02", "F14", "F21", "F24", "M46", "F59", "F49", "F54", "M90"],
+  sources: ["F74", "F34", "F65", "F02", "F14", "F21", "F24", "M46", "F59", "F49", "F54", "M90", "M84", "M67"],
   status_note: "Interest actually paid rose from ¥7.9T in FY2024 to ¥9.1T in FY2025 (F65), and the FY2027 draft sets aside ¥15.90T, against ¥13.04T in this year's first budget (F74).",
   status_as_of: "Dec 25, 2026",
 
   trend: `
-    <p><b>The interest bill is rising, and faster than planned.</b> In this year's first budget and in the FY2027 draft, about one yen
+    <p><b>The interest bill is rising, though less is paid than budgeted.</b> In this year's first budget and in the FY2027 draft, about one yen
     in every six of tax is set aside for interest on the debt. (F74) On the Finance Ministry's own path that becomes more
     than one in five by FY2029, and next year's draft budget sits slightly above that path. (F34, F74)</p>`,
 
@@ -17,7 +17,8 @@ PAGES["fiscal/interest-cost"] = {
     drawn apart on purpose: money actually paid (to FY2025), the first budget (to FY2027, a draft), and the Finance
     Ministry's February 2026 projection (FY2027–29). Only the first is money already paid (F65, F74, F34).</p>
     <p><b>Budget vs paid:</b> for ten years, FY2015–2024, the money actually paid came in below the budget
-    every year. In FY2025, ¥9.1T was paid against ¥10.52T budgeted. (F65)</p>
+    every year. In FY2025, ¥9.1T was paid against ¥10.52T budgeted. (F65) For FY2026 the first budget had ¥13.0T;
+    December's extra budget cut that to ¥11.8T. (F74)</p>
     <img src="charts/fiscal/interest-cost-c2.svg" alt="Interest and repayment, FY2026 budget and MOF projection to FY2029">
     <p class="cap">Repayment is paying back what was borrowed; interest is the price of borrowing it.
     FY2026 is the budget; later years are the Finance Ministry's February 2026 projection,
@@ -75,7 +76,9 @@ PAGES["fiscal/interest-cost"] = {
     <p>Two things work the other way. Tax is growing too, and faster than planned: the draft expects
     ¥99.76T in FY2027, (F74) already more than the ¥95.5T MOF's February path had for FY2029. (F34) If that holds, interest takes a
     smaller share of tax than the path shows. And interest paid to Japanese savers, banks and pension
-    funds partly comes back as income and tax (a reading: how much is not measured here). On the February projection, interest still grows faster than tax. (F34)</p>
+    funds partly comes back as income and tax (a reading: how much is not measured here). The BOJ, the largest holder
+    with about 45% of the longer bonds, (M84) earned ¥2.52T on them in the year to March 2026 and paid ¥1.83T into the
+    national budget. (M67) That payment is likely to shrink as rate rises make the BOJ pay banks more on their deposits (a reading). On the February projection, interest still grows faster than tax. (F34)</p>
 
     <h4>Where it pushes next</h4>
     <p>Every yen of interest is a yen not spent elsewhere: the budget, social security and defense

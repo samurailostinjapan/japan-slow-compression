@@ -4,9 +4,9 @@ PAGES["household/real-wages"] = {
   status_note: "Real wages went from −1.3% for 2025 (H44) to ten straight rises in 2026, though the October gain slowed to +0.9% from +2.2% in September (H24, H58).",
 
   trend: `
-    <p><b>Down for almost 30 years, up a little this year.</b> A full-time worker's pay buys about 6%
-    less than in 1997. Across all workers the fall since the 1996 peak is bigger, about 16–18%, because
-    it also counts the shift to part-time work. Through 2026 real pay has risen for ten months in a row,
+    <p><b>Almost 30 years without a real raise, up a little this year.</b> A full-time worker's monthly pay
+    buys about 6% less than in 1997. Working hours fell about 6% too, so an hour's pay buys about the same as it did then.
+    Across all workers the monthly fall since the 1996 peak is bigger, about 16–18%, because more people work part-time. Through 2026 real pay has risen for ten months in a row,
     but that has won back only about a third of what 2022–2025 took away.</p>`,
 
   data: `
@@ -21,6 +21,8 @@ PAGES["household/real-wages"] = {
     2024–25 are carried forward by MHLW's official yearly changes. (H82)</p>
     <p><b>Like for like:</b> full-time real pay was 103.6 in 1997 and about 97 in 2025, about 6% lower.
     It moved sideways until 2013; most of the fall came in two price jumps, 2014 and 2022–2025. (H82)</p>
+    <p><b>Hours:</b> full-time hours fell about 6% from 1997 to 2025, and hours across all workers about 15%
+    from 1996. So most of the fall in monthly pay is shorter hours, not lower pay per hour. (H82, calculated)</p>
     <p><b>All workers:</b> 116.5 in 1996, 98.0 in 2025 on MHLW's published index, about 16–18% lower.
     That bigger fall includes more part-time jobs and fewer hours. Year by year, the drops in 1998,
     2009 and 2014 stand out. (H82, H44)</p>
@@ -58,7 +60,7 @@ PAGES["household/real-wages"] = {
     Japan's (BOJ) October survey, the typical person said prices felt about 10% higher than a year
     ago, while the official rate was 2.1%. Asked whether daily living had got easier or harder, the
     balance came out at −49.9: far more said harder. (H23)</p>
-    <p>Part of the gap is what people buy most often: food and energy, the items that rose most.
+    <p>Part of the gap is what people buy most often: food above all.
     And part of the 2026 gain is borrowed: energy subsidies held down measured prices, which made real
     wages look better. The rise was already slowing by October. (H58)</p>
 
@@ -70,13 +72,17 @@ PAGES["household/real-wages"] = {
     are not yet sure the pay rise will last, or they are rebuilding what the last four years took.</p>
 
     <h4>The other side</h4>
+    <p>People work less than they did. Per hour, real pay is about where it was in the late 1990s, so part of the smaller
+    paycheck is extra free time (calculated). (H82) Not all of it was chosen, though, and an hour's work that buys no more after
+    almost 30 years is its own problem (a reading).</p>
     <p>Full-time pay before prices rose 3.2% in 2024 and 2.9% in 2025, the two biggest yearly rises
     since this series starts in 1994 (measured). (H82) If prices calm, more of that rise turns into real
     gains (a reading).</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>Families</b> <i>(a reading)</i>. Among parents with one child, 79.3% say raising a child is a cost
-    burden, and the share who want a second child fell from 33.3% in 2025 to 28.2% in 2026. (D09) Pay that
+    <p><b>Families</b> <i>(a reading)</i>. In an insurer's online survey of
+    parents with children up to age 6, 79.3% said rising prices make raising a child a burden. Among those with one child, the
+    share who want a second fell from 33.3% in 2025 to 28.2% in 2026. (D09) Pay that
     doesn't feel like enough may show up first in family plans that don't happen.</p>
     <p><b>The BOJ</b> <i>(measured)</i>. Governor Ueda has said wages and prices should rise "moderately
     together", and named the 2027 spring wage talks, when big firms and unions set the year's raises, as

@@ -1,6 +1,6 @@
 PAGES["corporate/labor-shortage"] = {
   draft: true,
-  sources: ["H43", "H21", "H71", "H42", "H36", "D43", "D45", "M85", "H18"],
+  sources: ["H43", "H21", "H71", "H42", "H36", "D43", "D45", "M85", "H18", "D66"],
   status_note: "Bankruptcies blamed on staff shortages reached 418 in January–October 2026, up 28.6% and already above all of 2025, and failures from rising pay costs rose 75.6% in April–September (H43).",
 
   trend: `
@@ -55,8 +55,8 @@ PAGES["corporate/labor-shortage"] = {
     <p>Jobs that cannot be moved abroad or done from a desk come first: building, trucking, trains,
     care. JR East says the labor shortage from a shrinking working-age population is now
     permanent, and aims to run the Yamanote Line with no driver on board by around 2035. (D43) The number
-    of care workers fell for the first time in 2023, to about 2.1 million, while the need for FY2026 (the year
-    to March 2027) is put at 2.4 million. (D45)</p>
+    of care workers fell for the first time in 2023 and was back to about 2.15 million by October 2025, while the need for
+    FY2026 (the year to March 2027) is put at 2.4 million. (D45, D66)</p>
 
     <h4>The other side</h4>
     <p>Total bankruptcies fell in September and October. (H21) Small firms' mood also improved in

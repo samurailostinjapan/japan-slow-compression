@@ -5,7 +5,7 @@ PAGES["demographic/immigration"] = {
 
   trend: `
     <p><b>A record number of foreign residents, and tighter rules for staying long.</b> About 4.28 million live in Japan, more than double 2000, and net arrivals are running about twice what
-    the official projection assumed. From 2027 the rules for permanent residence get stricter.
+    the official projection assumed. The rules for permanent residence are getting stricter, in steps from 2026 to 2027.
     (D15, D54, D35)</p>`,
 
   data: `
@@ -21,7 +21,7 @@ PAGES["demographic/immigration"] = {
     about 3% of everyone counted. (D06)</p>
     <p><b>Leaving for good:</b> people who gave up their status when they left. (D73)</p>
     <table><tr><th>Status</th><th>2018</th><th>2023</th><th>2024</th><th>2025</th></tr><tr><td>Permanent resident</td><td>184</td><td>285</td><td>314</td><td>478</td></tr><tr><td>Long-term resident</td><td>956</td><td>1,139</td><td>1,684</td><td>2,019</td></tr><tr><td>Spouse of a Japanese</td><td>1,576</td><td>1,567</td><td>1,563</td><td>1,717</td></tr></table>
-    <p class="cap">Small next to about 918,000 permanent residents at the end of 2024, and it misses anyone who left on a re-entry permit and never came back. The rise came before the 2026 fees and rules. (D73)</p>
+    <p class="cap">Small next to about 918,000 permanent residents at the end of 2024, and it misses anyone who left on a re-entry permit and never came back. The rise came before the 2026 rules and the new ¥200,000 fee for permanent residence, up from ¥10,000. (D73, D74)</p>
     <p class="cap">The count keeps rising even as settling for good gets harder.</p>`,
 
   affects: ["demographic/foreign-workers", "corporate/labor-shortage", "fiscal/pensions",
@@ -65,9 +65,10 @@ PAGES["demographic/immigration"] = {
     <h4>The public mood, and the other side</h4>
     <p>One university panel of about 3,800 people found opposition to accepting more foreign
     residents at 56.3%, up 20.7 points from 2024. (D04) Crime headlines feed this, but counts and
-    rates tell different stories. Arrests of foreign visitors and short-term residents rose for
-    three years to 12,777 in 2025, yet stayed well below the 21,842 of 2004, while the foreign
-    population grew by about three quarters since 2016. Per resident, arrests have fallen. Arrests also
+    rates tell different stories. Arrests of foreign nationals, not counting
+    permanent residents, rose for three years to 12,777 in 2025, yet stayed well below the 21,842 of 2004, while the foreign
+    population grew by about three quarters since 2016. Per resident, fewer people are arrested than in
+    2016, though the number of cases has grown a little faster than the population. Arrests also
     measure police work, not only crime. (D29)</p>
     <p>And the door is not closing everywhere. Holders of the long-stay skilled visa, the one
     that lets workers bring their families, more than doubled in a year. (D15)</p>

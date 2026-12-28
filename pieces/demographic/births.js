@@ -12,14 +12,14 @@ PAGES["demographic/births"] = {
     <img src="charts/demographic/births-c1.svg" alt="Total fertility rate 2010-2025, peak 1.45 in 2015, 1.14 in 2025">
     <p class="cap">Fertility rate (children per woman), Japanese nationals in Japan, every year
     2010–2025. Health ministry vital statistics (D40).</p>
-    <p><b>The long fall:</b> 1.45 in 2015, 1.36 in 2019, 1.14 in 2025 (preliminary). (D40)</p>
+    <p><b>The long fall:</b> 1.45 in 2015, 1.36 in 2019, 1.14 in 2025. (D40)</p>
     <img src="charts/demographic/births-c2.svg" alt="Births per year 2000-2025, from 1.19 million to 671,000">
     <p class="cap">Births to Japanese nationals in Japan, thousands, every year 2000–2025, all final
     counts. Health ministry vital statistics (D52).</p>
     <p><b>Births:</b> 671,270 in 2025 (final count), a record low and the 10th fall in a row. In
     2000 there were 1,190,547: a fall of 44%. (D52)</p>
     <p><b>The second child:</b> second births fell from about 281,000 in 2022 to 240,000 in 2025.
-    They make up about 75% of the 2025 fall. (D10)</p>
+    They were more than half of the 2025 fall in births. (D10, calculated)</p>
     <p><b>Against the official plan:</b> 2025 births sit just above the government's low path
     (658,000) and well below its middle path (749,000). (D35)</p>
     <p class="cap">The "first rise in 11 years" was a half-year headline, carried by
@@ -32,13 +32,12 @@ PAGES["demographic/births"] = {
     <h4>What this number is</h4>
     <p>The fertility rate is the number of children one woman would have in her life if this
     year's birth rates at each age held. It counts Japanese nationals living in Japan. A rate well
-    under two means each generation is smaller than the one before it. "Preliminary" means the
-    2025 figure is an early count; the final one comes in December 2026. (D40)</p>
+    under two means each generation is smaller than the one before it. The final 2025 figure, using the new census, stayed at 1.14. (D10)</p>
 
-    <h4>Where the fall is: the second child</h4>
-    <p>Births can be split by first, second and third child. First births
-    slipped. Second births fell hard, and they explain about three quarters of last year's drop.
-    (D10) So the problem is less "no children" than "one, then stop".</p>
+    <h4>Where the fall is: every child, the second most in number</h4>
+    <p>Births can be split by first, second and third child. From 2022 to 2025 first
+    births fell about 10%, second births 15%, and third or later births 16%. Second births lost the most in number, about
+    41,000 a year. (D10, calculated) So fewer people start a family, and fewer of those who do go on to another child.</p>
     <p>Why stop at one? In an insurer's survey of parents with one child, the share who want a
     second fell from 33.3% to 28.2% in a year. Most of those who hesitate name worry about future
     income. (D09) That is what parents say, not a measured effect of pay on births. Mothers are also older at the first birth, 31.0 on average against 27.5 in 1995,
@@ -73,7 +72,8 @@ PAGES["demographic/births"] = {
     came late and went mostly to families who already had children, while the drop starts earlier,
     in dating, marriage and the step to a second child.</p>
     <p>The latest idea, ¥10 million for a third child, was called "difficult at this stage" by the
-    prime minister within days. (D37) It also aims at the third child, while the fall is at the second. (D10)</p>
+    prime minister within days. (D37) It would also do nothing for people who never reach a first or second child, where most of the
+    lost births are. (D10)</p>
 
     <h4>Where it pushes next</h4>
     <p><b>Workforce (measured):</b> a baby born this year starts work around twenty years from
@@ -83,9 +83,9 @@ PAGES["demographic/births"] = {
     gaps today.</p>
 
     <h4>What to watch</h4>
-    <p>December 2026: the final 2025 rate, recalculated on new census numbers. If the count of
-    women is revised down, the rate can rise on paper with nothing real changing. (D40) Around
+    <p>Around
     June 2027: the full 2026 count, and second births in particular; a real turn would show there
-    first. And the government's population strategy, due at year-end: does money reach the second
-    child? (D20)</p>`
+    first. And the government's
+    population strategy, first due at the end of 2026: does money reach people before the first child, and between the first
+    and second? (D20)</p>`
 };

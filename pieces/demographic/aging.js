@@ -1,12 +1,12 @@
 PAGES["demographic/aging"] = {
   draft: true,
-  sources: ["D05", "D06", "D36", "D21", "D45", "D50", "D07", "D44"],
-  status_note: "People aged 100 or over reached 107,677 in September 2026, up 7,914 in a year and above 100,000 for the first time, while the latest count of care workers was flat at about 2.13 million against 2.40 million needed this year (D21, D45).",
+  sources: ["D05", "D06", "D36", "D21", "D45", "D50", "D07", "D44", "D66"],
+  status_note: "People aged 100 or over reached 107,677 in September 2026, up 7,914 in a year and above 100,000 for the first time, while care workers rose by 26,000 to 2.15 million in October 2025, still about 248,000 short of the number needed this year (D21, D66).",
 
   trend: `
     <p><b>More older people every year, fewer young people behind them.</b> About 3 in 10 people
-    in Japan are 65 or older, and the official projection puts it near 36% by 2045. Care workers,
-    the people who look after them, stopped growing in 2023. (D05, D45)</p>`,
+    in Japan are 65 or older, and the official projection puts it near 36% by 2045. Care workers, the
+    people who look after them, are growing again, but more slowly than the number who need care. (D05, D66)</p>`,
 
   data: `
     <img src="charts/demographic/aging-c1.svg" alt="Japanese nationals by 10-year age group, October 2024">
@@ -18,8 +18,8 @@ PAGES["demographic/aging"] = {
     <p><b>The share:</b> 29.6% are 65 or older today; about 36% by 2045. (D05)</p>
     <p><b>The oldest:</b> 107,677 people aged 100 or over in September 2026, the first time above
     100,000. (D21)</p>
-    <p><b>Care workers:</b> about 2.13 million in October 2024, flat, against about 2.40 million
-    needed this year. (D45)</p>
+    <p><b>Care workers:</b> 2.15 million in October 2025, up 26,000 after two weak years, against about 2.40 million
+    needed this year. (D66)</p>
     <p class="cap">Two counts: the 2025 census says 29.4% are 65+ (D06), the yearly estimate says
     29.6% (D05). Different dates and methods; both are right for their own base.</p>`,
 
@@ -52,8 +52,9 @@ PAGES["demographic/aging"] = {
     <h4>Who cares for them</h4>
     <p>Care is where aging turns into a staffing problem. The health ministry says Japan needs
     about 2.40 million care workers this fiscal year. The count fell for the first time ever in
-    2023 and was flat in 2024, leaving a rough gap of about 270,000 people. (D45) For scale, that
-    is about one care worker missing for every eight in work.</p>
+    2023, was flat in 2024 and rose to 2.15 million in 2025, leaving a gap of about 248,000 people. (D45, D66) That is about one
+    missing for every nine in work. The rise counts heads, not hours, and staff per 100 people certified for care still
+    slipped, from 29.5 to 29.3. (D66)</p>
     <p>Two answers are being tried. One is machines, but the government's robot target for 2030
     covers factories, building sites and shops, not care. A five-year care-robot program in the
     2010s placed about 9,400 devices, mostly sensors and lifting aids. (D45) The other is foreign
@@ -78,6 +79,6 @@ PAGES["demographic/aging"] = {
     <p>In December 2026 the health ministry began talks on whether 65 should still mark "elderly"
     in its statistics. The line has no legal basis, and the report does not say pensions or care
     insurance are in scope. (D44) Moving it would make the ratios look better on paper without
-    changing how many people need care. The next care-worker count, due late December, will
-    show whether the number grows again or stays flat. (D45)</p>`
+    changing how many people need care. The next care-worker count, due in late 2027, will show whether the
+    rise continues. (D66)</p>`
 };

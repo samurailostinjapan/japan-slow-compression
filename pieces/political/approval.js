@@ -1,18 +1,18 @@
 PAGES["political/approval"] = {
   draft: true,
-  sources: ["P01", "P02", "P05", "P09", "P18", "P19", "P30", "P32", "F25"],
+  sources: ["P01", "P02", "P05", "P09", "P18", "P19", "P30", "P32", "F25", "P42"],
   status_note: "Kyodo's phone poll is flat (50.2% in August, 50.4% in November, P09) while Jiji's in-person poll slipped from 44.1% in September to 43.2% in December and its disapproval passed 30% for the first time since October 2025 (30.9%, P01, P30), so the two polls disagree on direction.",
 
   trend: `
-    <p><b>Holding, with a small drift.</b> Kyodo's phone poll has the cabinet near 50% since
-    August; Jiji's in-person poll has it in the low 40s. Neither shows a sharp drop. What has grown
-    a little is the share who say they do not support the cabinet. (P09, P30)</p>`,
+    <p><b>Fell sharply by the summer, roughly flat since.</b> In Kyodo's phone poll, approval
+    went from 69.9% in November 2025 to 50.4% a year later. Every one of eight big polls hit a new low in July. Since August
+    it has mostly held. (P42, P09) What has grown a little is the share who say they do not support the cabinet. (P09, P30)</p>`,
 
   data: `
-    <img src="charts/political/approval-c1.svg" alt="Kyodo cabinet approval Aug-Nov 2026: 50.2, 53.4, 49.1, 50.4">
-    <p class="cap">Cabinet approval, %, Kyodo phone poll, August–November 2026. Only one pollster is
-    drawn, so the line compares like with like. Jiji asks face to face and usually comes out lower;
-    its two published figures are below, not on the chart. (P02, P09)</p>
+    <img src="charts/political/approval-c1.svg" alt="Kyodo cabinet approval: 69.9 in November 2025, 50.4 in November 2026">
+    <p class="cap">The share of people who say they support the cabinet, one year apart. Kyodo phone poll, %. Only one pollster
+    is drawn, so the bars compare like with like. Jiji asks face to face and usually comes out lower;
+    its two published figures are below, not on the chart. (P42, P09)</p>
     <p><b>Kyodo (phone):</b> about half since August. October's 49.1% was the lowest since the prime
     minister took office; November's 50.4% Kyodo calls flat. (P02, P09)</p>
     <p><b>Jiji (in person):</b> 44.1% in September, 43.2% in December. Disapproval 30.9%, over 30% for
@@ -20,8 +20,8 @@ PAGES["political/approval"] = {
     <p><b>Women (Jiji):</b> 65.9% approval when she took office, 42.9% in October. (P05)</p>
     <p><b>The main policy, the food-tax cut:</b> 63.5% expect only a small effect on prices (Kyodo,
     November); 54.1% call it ineffective (Jiji, December). (P09, P30)</p>
-    <p class="cap">Four months of one poll and two readings of the other is a short window: enough
-    to see a direction this year, not to say where the mood will be in 2028.</p>`,
+    <p class="cap">New cabinets often start high and then lose support, so part of this fall is normal. It says little about
+    where the mood will be in 2028.</p>`,
 
   affects: ["political/2028-election", "political/split-diet", "fiscal/food-tax-cut",
             "household/fuel-subsidies", "household/power-subsidies"],
@@ -33,12 +33,13 @@ PAGES["political/approval"] = {
     in different ways. Kyodo calls people by landline and mobile phone. (P09) Jiji sends interviewers
     to meet people face to face. (P30) Face-to-face polls usually come out lower than phone polls, so
     Jiji in the low 40s and Kyodo near 50 do not contradict each other. That is also why the chart
-    shows only Kyodo: two lines on one chart invite a comparison the methods do not allow.</p>
+    shows only Kyodo: two pollsters on one chart invite a comparison the methods do not allow.</p>
 
-    <h4>Kyodo: no longer rising, no sharp drop</h4>
-    <p>Kyodo's line peaked in September and dipped under 50% in October for the first time. That month
+    <h4>Kyodo: a big fall, then flat</h4>
+    <p>Most of the fall came by July. (P42) After that, Kyodo's figure rose to 53.4% in September and dipped under 50% in October
+    for the first time. (P09) That month
     a farm minister resigned and the government was questioned over how fast it responded. (P02)
-    November won a little back. So support has stopped rising, but it has not dropped sharply.</p>
+    November won a little back. So the sharp drop is behind it for now, but the lost support has not come back.</p>
 
     <h4>Jiji: the "no" side is filling up</h4>
     <p>Jiji's September figure was down from the month before, after posts went to politicians linked
@@ -68,13 +69,12 @@ PAGES["political/approval"] = {
     <p><b>Measured:</b> power and gas subsidies now run through March, and the gasoline price target is
     held at ¥175 into early spring instead of rising each month. (P32) <b>A reading:</b> that drifting
     support is one reason. There is a strong non-political reason too: Middle East oil risk is real.
-    (P32) This page has only a few months of polls, so the link from approval to policy is a reading,
+    (P32) The polls and the subsidies moved in the same year, which proves nothing by itself, so the link from approval to policy is a reading,
     not a measured effect.</p>
 
     <h4>Where it pushes next</h4>
     <p><b>The 2028 upper-house election</b> (a reading, and a weak one): if the drift continued, the
-    coalition would go in with a weaker mood where it already starts short. Four months of polls
-    cannot say whether it will; a year and a half is a long time in polling. <b>The split Diet</b> (a reading): less goodwill when outside votes are needed.
+    coalition would go in with a weaker mood where it already starts short. The polls so far cannot say whether it will; a year and a half is a long time in polling. <b>The split Diet</b> (a reading): less goodwill when outside votes are needed.
     <b>The food tax</b> (fixed in law, the timing a reading): it goes to 1% in April 2027 and is written
     to return in April 2029; how hard that step feels depends on the mood then. (F25)</p>
 

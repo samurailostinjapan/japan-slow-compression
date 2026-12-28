@@ -17,7 +17,7 @@ window.SOURCES = {
 "D04": {
 "title": "University of Tokyo Institute of Social Science panel survey on accepting foreign residents",
 "date": "",
-"url": ""
+"url": "https://csrda.iss.u-tokyo.ac.jp/socialresearch/pr/26PressRelease_2.pdf"
 },
 "D05": {
 "title": "Ministry of Internal Affairs and Communications elderly-population estimate",
@@ -258,6 +258,11 @@ window.SOURCES = {
 "title": "Tokyo Brief, Dec 25, 2026: Toyama plan keeps all 93.2km of regional railway, with public help on upkeep",
 "date": "2026-12-25",
 "url": "https://tokyobrief.com/articles/toyamachiho-railroad-full-line-public-upkeep-plan"
+},
+"D66": {
+"title": "MHLW, Dec 25, 2026: care workers 2.152M in Oct 2025, up 26,000; about 248,000 short of the FY2026 need",
+"date": "2026-12-25",
+"url": "https://www.mhlw.go.jp/stf/newpage_78204.html"
 },
 "D67": {
 "title": "MHLW facility survey 2025 and prefecture papers: Shimane down 21% in hospitals since 2005; Ota and Hamada stop births in spring 2027",
@@ -889,6 +894,11 @@ window.SOURCES = {
 "date": "2019-03-05",
 "url": "https://www.rieti.go.jp/jp/papers/contribution/morikawa/12.html"
 },
+"H96": {
+"title": "JF, Hot Pepper, household survey, JFC, TSR, Dec 2026: residents eat out about as often; chains and fast food gain, small restaurants lose customers",
+"date": "2026-12-25",
+"url": "https://www.jfnet.or.jp/industry_report/"
+},
 "H98": {
 "title": "Japan Productivity Center, Dec 23, 2026: $62.5 an hour in 2025, 31st of 38, the lowest rank since 1970; US figures revised",
 "date": "2026-12-23",
@@ -1338,6 +1348,16 @@ window.SOURCES = {
 "title": "Jiji, Dec 23, 2026: 31-seat proportional cut enacted; extraordinary Diet session closes",
 "date": "2026-12-23",
 "url": "https://www.jiji.com/jc/article?k=2026122300969&g=pol&m=rss"
+},
+"P41": {
+"title": "Jiji / AP, Dec 28, 2026: Education Minister Seki resigns over fundraising parties, second minister out; Takagai succeeds",
+"date": "2026-12-28",
+"url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol"
+},
+"P42": {
+"title": "Nippon.com poll round-ups: Kyodo approval 69.9% in Nov 2025; all eight pollsters at new lows in July 2026",
+"date": "2026-07-31",
+"url": "https://www.nippon.com/ja/japan-data/h30018/"
 },
 "R13": {
 "title": "Statistics Bureau 2025-base CPI weights: actual rent 2.27% vs imputed owner rent 16.34%",

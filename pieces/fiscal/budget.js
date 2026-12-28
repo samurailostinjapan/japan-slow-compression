@@ -41,7 +41,8 @@ PAGES["fiscal/budget"] = {
     stop leaning on extra budgets. (F29) That makes the first budget look bigger even if the year's total
     does not grow as much.</p>
     <p>Part of it is real. Against this year's first budget, defense rises by ¥3.9T, grants to local
-    governments by ¥4.9T and interest on the debt by about ¥2.9T. (F74) These are hard to cut once they are there.</p>
+    governments by ¥4.9T and interest on the debt by about ¥2.9T. (F74) Defense and interest are hard to cut once they are there. The grants
+    mostly follow tax by law, so they would shrink if tax did (a reading).</p>
 
     <h4>This year's cushions ran down</h4>
     <p>A budget carries reserves for things nobody planned. This year there were two: a general reserve and

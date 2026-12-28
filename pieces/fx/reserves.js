@@ -1,6 +1,6 @@
 PAGES["fx/reserves"] = {
   draft: true,
-  sources: ["M11", "M38", "M39", "M80", "F47", "F49", "M81"],
+  sources: ["M11", "M38", "M39", "M80", "F47", "F49", "M81", "M35"],
   status_note: "Reserves fell a record $79.6 billion in August and have not come back, sitting at $1,168.5 billion at end-November with only $151.6 billion of ready cash, about one and a half July-sized defenses (M11, M38, M39).",
 
   trend: `
@@ -42,8 +42,8 @@ PAGES["fx/reserves"] = {
 
     <h4>Why the cash part matters most</h4>
     <p>Deposits are what MOF can use quickly, and they cover about one and a half rounds the size of
-    July's. (M39, M38) They have stayed between about $150 and $155 billion since September, which means
-    no new spending since summer. (M38) Beyond that cash, MOF must sell US government bonds, which
+    July's. (M39, M38) They have stayed between about $150 and $155 billion since September, and the ministry's own monthly reports show no
+    yen-buying from August 27 to November 26. (M38, M35) Beyond that cash, MOF must sell US government bonds, which
     touches the US bond market, or borrow dollars against them, which costs interest. (M38, F49)</p>
 
     <h4>Did Japan sell US bonds?</h4>

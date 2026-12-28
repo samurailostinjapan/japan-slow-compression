@@ -12,16 +12,18 @@ PAGES["fiscal/food-tax-cut"] = {
     <img src="charts/fiscal/food-tax-cut-c1.svg" alt="Food-tax cut: revenue given up vs worker benefit by year">
     <p class="cap">Yearly cost to the state, trillion yen. FY = fiscal year, April to March. The first
     year is smaller in the budget than a full year of the cut; from FY2029 the benefit is an estimate
-    (F74, F06, F25, F43, F53).</p>
+    (F74, F06, F25, F43, F53). Some of the lost tax may only reach the budget after the cut ends in March 2029;
+    the chart does not show that.</p>
     <p><b>In plain terms:</b> on a thousand yen of groceries, the tax falls from eighty yen to ten for
     two years. (F25)</p>
     <p><b>The cut:</b> about ¥4.3T a year in lost tax, about ¥10T over two years with early benefits. Passed
     the upper house 126 to 117 on December 14. (F06, F47, P28)</p>
-    <p><b>In the FY2027 budget draft:</b> ¥2.0T of lost tax and ¥0.6T for the early worker benefit. A full year of the
-    cut costs about ¥4T, so more of the bill arrives in FY2028. (F74)</p>
+    <p><b>In the FY2027 budget draft:</b> ¥2.0T of lost tax and ¥0.6T for the early worker benefit. A full year costs
+    about ¥4T or a little more, depending on how it is counted, so more of the bill arrives in FY2028. (F74, F06)</p>
     <p><b>The benefit that stays:</b> from FY2029, up to ¥100,000 a worker plus ¥40,000 a child, for about
     34M workers, costing in the high ¥2T range every year. (F43, F53)</p>
-    <p><b>The money:</b> surplus from the foreign-exchange account. Only about ¥2T of it is new money; (F47, F49) the first ¥1.0T is in the FY2027 draft. (F74)</p>
+    <p><b>The money:</b> mainly surplus from the foreign-exchange account, plus higher tax revenue and spending reforms with
+    no amounts given. (F47) Only about ¥2T of the surplus is new money; (F49) the first ¥1.0T is in the FY2027 draft. (F74)</p>
     <p class="cap">Opinion is split: in a poll taken as it passed, 54.1% said the cut won't help against
     rising prices, while 41.6% said it would. (P30)</p>`,
 
@@ -47,7 +49,8 @@ PAGES["fiscal/food-tax-cut"] = {
     about 60% of workers, those earning from about ¥560k to about ¥4.8M a year. Pensioners and people
     without work get nothing. (F43)</p>
     <p>When the rate returns, the state gets about ¥4.3T a year back but keeps paying ¥2.5T to nearly ¥3T
-    in benefits: a net gain of only about ¥1.3–1.8T. (F43) The first full payment falls in April 2029, the month the tax goes back up. (F25)</p>
+    in benefits: a net gain of only about ¥1.3–1.8T. (F43) A payment of half the full amount falls
+    in April 2029, the month the tax goes back up; single full payments start in FY2030. (F25)</p>
 
     <h4>How it is paid for</h4>
     <p>The government named the source in December: the surplus of the account that holds Japan's dollar
