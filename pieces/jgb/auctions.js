@@ -78,6 +78,11 @@ PAGES["jgb/auctions"] = {
     two years. (F24) A new 2-year floating-rate bond starts from January 2027 onward. Its interest
     follows the 6-month bill rate and resets every six months. MOF's stated reason is demand from banks.
     (F24)</p>
+    <p>Shorter bonds come back to the market sooner, at whatever rate applies then. In the FY2027 plan, bills
+    of up to a year and 2-year bonds make up about 45% of regular auction sales. New market debt will run
+    6 years and 8 months on average, down from 9 years in FY2019. (F75) The whole stock of bonds changes more
+    slowly: it averages 9 years and 1 month, down from a peak of 9 and a half years in FY2024, and is still
+    long compared with around 2000. (F75)</p>
 
     <h4>Where it pushes next</h4>
     <p><b>The interest bill (a rough calculation, small for now).</b> The rates on short and floating
