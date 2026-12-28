@@ -67,7 +67,7 @@ PAGES["corporate/bankruptcies"] = {
     <h4>Where it pushes next</h4>
     <p><b>Zombie firms</b> (measured). About 36,000 firms lose money, carry heavy debt and owe more than
     they own, all at once: about three and a half years of bankruptcies at the 2025 pace. (H18)
-    <b>The BOJ</b> (a reading). The policy rate rose to 1.5% on December 21, and Governor Ueda said some
+    <b>The BOJ</b> (a reading). The BOJ decided on December 18 to raise its rate to 1.5%, from December 21, and Governor Ueda said some
     smaller firms report rising borrowing costs. (M85) Small firms employ most workers, so their strain
     could feed into pay and slow the BOJ. <b>The budget</b> (measured, small so far). Guarantee payouts
     were ¥549bn in fiscal year 2025, April to March. (H57)</p>

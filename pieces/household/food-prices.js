@@ -81,7 +81,7 @@ PAGES["household/food-prices"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. food inflation without fresh food falls below 2.1% (H74)<br>
     2. makers announce fewer than 20,000 by then (H08)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. From April 2027 the tax cut lowers the official rate by itself, so that effect has to be left out.</p>
+    <p class="cap">Our own cut-offs, not official ones. From April 2027 the tax cut lowers the official rate by itself, so that effect has to be left out.</p>
     <p>Also: the final count for March, which shows how hard makers push before the cut, and the October 2027
     round, usually announced in the summer. And the BOJ's surveys of how much prices feel higher, in January and
     after April. (H23)</p>`

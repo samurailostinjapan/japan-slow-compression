@@ -19,9 +19,8 @@ PAGES["fiscal/debt"] = {
     New government bonds in the first budget of each fiscal year (FY = April to March).
     FY2027 is the cabinet's draft (F57, F74).</p>
     <p><b>New borrowing:</b> ¥28.65T in FY2025, ¥29.58T in FY2026 and ¥39.51T in the FY2027 draft. (F57, F74)</p>
-    <p><b>Which comparison?</b> The Finance Ministry sets ¥39.5T against ¥41.3T, a total that includes last
-    winter's extra budget: a small fall. Count the bonds kept outside the headline and June's extra budget too,
-    and it is ¥46.7T against ¥44.2T: a rise, though which year June's budget belongs to is a choice. (F75)</p>
+    <p><b>So is borrowing up?</b> Yes, from one first budget to the next. Once extra budgets are counted too, it is about
+    the same as before. (F74, F75)</p>
     <p><b>The yardstick:</b> the FY2027 budget policy names no fiscal number: no target year, no debt
     level, no borrowing cap. The aim is only that debt-to-GDP should fall "steadily". (F29)</p>
     <p><b>Who holds the bonds (end-September 2026):</b> the BOJ a little under half, foreign investors
@@ -50,8 +49,8 @@ PAGES["fiscal/debt"] = {
     about a quarter of the FY2027 draft. (F74) The total debt is a different number: the state and local
     governments together owe close to twice what Japan's whole economy produces in a year. (F61) The old bonds
     being rolled over are separate again, and a much bigger flow. (F01) First budget to first
-    budget, FY2027 is up by about ¥10T. (F74) Against totals that include extra budgets, it is slightly down
-    or slightly up, depending on what is counted. (F75)</p>
+    budget, FY2027 is up by about ¥10T. (F74) Against totals that include extra budgets, it is slightly down or slightly up, depending on what is counted. The Finance Ministry's way is ¥39.5T against
+    ¥41.3T. Add the bonds kept outside the headline and June's extra budget, and it is ¥46.7T against ¥44.2T. (F75)</p>
 
     <h4>Why borrow more when tax is at a record?</h4>
     <p>There are two readings. In one, spending that used to come in extra budgets is moving into the first
@@ -115,10 +114,10 @@ PAGES["fiscal/debt"] = {
     <h4>What to watch</h4>
     <div class="marks">
     <p class="tighter"><b>Tighter if both happen</b><br>1. the debt ratio for FY2026 comes in above 188.4% of GDP (F61)<br>
-    2. new bonds for FY2027 end up above ¥39.51T once extra budgets are added (F74)</p>
+    2. new bonds for FY2027, with extra budgets, end up above ¥41.3T, the ministry's comparable total for the year before (F75)</p>
     <p class="easier"><b>Easier if both happen</b><br>1. the debt ratio comes in below 187.6%, what the Cabinet Office already projects (F61)<br>
     2. new bonds for FY2027 stay within ¥39.51T (F74)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The Cabinet Office usually updates the ratio in the summer. (F61)</p>
+    <p class="cap">Our own cut-offs, not official ones. The Cabinet Office usually updates the ratio in the summer. (F61)</p>
     <p>Also: monthly bond sales to households, against the roughly ¥1.29T a month the plan needs, and whether the law for the bridge bonds sets a repayment date. (F75)</p>`
 };

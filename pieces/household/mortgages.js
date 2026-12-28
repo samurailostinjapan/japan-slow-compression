@@ -82,7 +82,7 @@ PAGES["household/mortgages"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. the base rate stays where February's step leaves it (H78)<br>
     2. 0.7% of resets or fewer hit the ceiling (H28)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The share at the ceiling comes from the BOJ's financial report, out each April and October.</p>
+    <p class="cap">Our own cut-offs, not official ones. The share at the ceiling comes from the BOJ's financial report, out each April and October.</p>
     <p>Also: the share of late payments, in the same report, (H28) and where the BOJ stops: after December, analysts
     most often named 1.75% or 2%. (M86)</p>`
 };

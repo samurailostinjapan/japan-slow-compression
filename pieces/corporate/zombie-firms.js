@@ -48,8 +48,8 @@ PAGES["corporate/zombie-firms"] = {
     in its business changing. Many small firms have had thin
     cover for twenty years: at the midpoint of one survey, profit was no more than the interest bill. (H69) That is a different test from
     the zombie count, which needs three bad years in a row. TDB estimates that each 0.25-point rise adds about ¥460k a year in interest
-    per firm (about ¥38,000 a month) and pushes about 2,700 firms into loss. (H38) The policy rate reached
-    1.5% on December 21. (M85)</p>
+    per firm (about ¥38,000 a month) and pushes about 2,700 firms into loss. (H38) The BOJ's December 18 rise
+    took the policy rate to 1.5% from December 21. (M85)</p>
 
     <h4>The loans pushed forward</h4>
     <p>During COVID, banks lent firms money with no interest and no repayment for the first years,
@@ -68,8 +68,7 @@ PAGES["corporate/zombie-firms"] = {
     than the average one.</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>Bankruptcies</b> (measured). The 36,000 weakest firms are the pool most future failures come
-    from: about three and a half years of failures at the 2025 pace. (H18) <b>The budget</b> (measured
+    <p><b>Bankruptcies</b> (a reading). The 36,000 weakest firms are the likeliest to fail next: about three and a half years of failures at the 2025 pace. (H18) <b>The budget</b> (measured
     mechanism, size unknown). When a guaranteed loan fails, public money pays the bank. <b>Bank
     repayments around 2030–31</b> (a reading). Regional banks' fixed-rate pandemic loans, roughly ¥8–10T,
     mostly come due then and will be rolled at higher rates. (H56) <b>Local pay</b> (a reading). Zombies

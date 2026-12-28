@@ -105,6 +105,6 @@ PAGES["fiscal/taxes"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. FY2026 tax reaches ¥94.1T, known in summer 2027 (F74)<br>
     2. tax received so far stays above a year earlier; to October it was up 11.5% (F54)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear.</p>
+    <p class="cap">Our own cut-offs, not official ones.</p>
     <p>A cut to the estimate would be the first sign that the lift from prices is reversing. (F32)</p>`
 };

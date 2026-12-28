@@ -81,6 +81,6 @@ PAGES["household/rent"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. asking rents slow to about 2% a year, the forecast pace (H25)<br>
     2. the official rent line stays at +2.0% or less (H26)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. Tokyo only, like the rest of this page.</p>
+    <p class="cap">Our own cut-offs, not official ones. Tokyo only, like the rest of this page.</p>
     <p>Also: whether asking rents keep setting records into the spring moving season. (H26)</p>`
 };

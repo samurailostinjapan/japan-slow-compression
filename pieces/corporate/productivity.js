@@ -2,7 +2,7 @@ PAGES["corporate/productivity"] = {
   draft: true,
   status_as_of: "Dec 27, 2026",
   status_note: "Output per hour rose 1.4% after inflation in the year to March 2026, but 1.0 point of that came from shorter hours, and growth was almost zero in April–June 2026 (H87).",
-  sources: ["H98", "H87", "H88", "H89", "H90", "H91", "H18", "H85", "H43", "D50", "P34", "P35", "P36", "P37", "P38"],
+  sources: ["H98", "H87", "H88", "H89", "H90", "H91", "H18", "H85", "H43", "D50", "P34", "P35", "P36", "P37"],
 
   trend: `
     <p><b>Each hour of work produces more, but Japan sits low on the list.</b> It ranked 31st of 38 OECD
@@ -32,23 +32,6 @@ PAGES["corporate/productivity"] = {
             "demographic/foreign-workers"],
 
   commentary: `
-    <h4>Waiting for the stamp</h4>
-    <p>There is a story people told after the Kobe earthquake of 1995. The army trucks are loaded and lined
-    up at the gate. They are waiting for the governor's hanko, the red seal that makes a paper official.
-    The seal arrives, but it is stamped a little crooked, so the paper goes back to be stamped again. When
-    the trucks finally leave, they stop at every red light.</p>
-    <p>It is a joke, not a record. But people laughed because they knew the feeling, and parts of the real
-    timeline are not far off. The quake hit at 5:46 in the morning. The troops were called up at 6:00. The
-    governor's formal request came just after 10:00. Army vehicles did not count as emergency vehicles
-    then, and soldiers were not allowed to move abandoned cars out of the way. (P38) The quake
-    itself made it hard to see what was going on, so the stamp was never the only reason (a reading). No source we found ties a
-    number of deaths to the wait.</p>
-    <p>The second half is told less often. The law was changed within months. When the great
-    earthquake struck in 2011, the governor of Iwate's request came six minutes later. (P38) That is how
-    Japan often works (a reading): slow and careful the first time, then every point is discussed and
-    written down, and the second time it is excellent.</p>
-    <p>That pattern may explain a lot about the number on this page, and about the problem with it. An
-    earthquake comes again, but a slow squeeze gives no second time.</p>
 
     <h4>What this number is</h4>
     <p>Productivity here is the value a country produces, divided by the hours people work. It does not
@@ -119,7 +102,8 @@ PAGES["corporate/productivity"] = {
     <p>It also paid small firms to buy software: ¥146 billion over three years. When auditors looked at 342
     of the projects, 271 had reported wrong productivity figures. They concluded that the real effect could
     not be accurately known. (P35) So nobody can tell whether the software failed or helped.</p>
-    <p>Then there is the stamp itself. In 2020 one minister set out to remove the hanko from government
+    <p>Then there is the hanko, the red seal that makes a paper official, and that an approval often has to
+    wait for. In 2020 one minister set out to remove it from government
     paperwork. Of 14,992 procedures that asked for a seal, 14,909 were to drop it and only 83 kept it. (P36)
     When one office owned the rule and chose to change it, the decision came fast.</p>
 
@@ -138,10 +122,10 @@ PAGES["corporate/productivity"] = {
     that person an alert. They sign in, read one page, and stamp. The person still decides; only the waiting
     is gone.</p>
     <p>Japan has an advantage here. An assistant like this needs clear, written steps
-    to follow, and writing down every step is what careful Japanese firms do well. The same notebook that
-    makes the second time excellent could teach the machine (a reading).</p>
-    <p>Time and size work against this. The people who wrote those notebooks are retiring, and in many
-    small firms there is no notebook: the owner is the procedure (a reading). Half of small businesses with
+    to follow, and writing down every step is what careful Japanese firms do well. Those same notes
+    could teach the machine (a reading).</p>
+    <p>Time and size work against this. The people who wrote those notes are retiring, and in many
+    small firms nothing is written down: the owner is the procedure (a reading). Half of small businesses with
     employees still record attendance by hand on paper. Of the smaller firms that had not used AI, 63% said
     they could not picture which task it would do. Only 14% named the budget. (H89) More than money, they
     lack someone to show them where to start (a reading).</p>

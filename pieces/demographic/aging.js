@@ -34,13 +34,12 @@ PAGES["demographic/aging"] = {
     working age paying in.</p>
 
     <h4>The shape of the country</h4>
-    <p>The age chart shows two bulges and a narrowing base. The first bulge, people in their 70s,
+    <p>The age chart shows two large generations and a narrowing base. The first, people in their 70s,
     is the post-war baby boom. The largest group, about 18 million people in their 50s, is the
     boomers' children. Under 10 there are only about 8.5 million. (Statistics Bureau population
     estimates, Oct 2024)</p>
-    <p>The 70s bulge is moving into the ages of heavy care
-    need. The 50s bulge reaches 65 within ten to fifteen years. No bulge is coming up behind
-    them.</p>
+    <p>People now in their 70s are reaching the years when many need care. People now in their 50s
+    reach 65 within ten to fifteen years. No generation that size is coming up behind them.</p>
 
     <h4>Where the share goes</h4>
     <p>The official estimate puts people 65+ at 36.3% of the population in 2045. (D05) On the

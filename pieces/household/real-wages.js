@@ -23,7 +23,9 @@ PAGES["household/real-wages"] = {
     It moved sideways until 2013; most of the fall came in two price jumps, 2014 and 2022–2025. (H82)</p>
     <p><b>Hours:</b> full-time hours fell about 6% from 1997 to 2025, and hours across all workers about 15%
     from 1996. So most of the fall in monthly pay is shorter hours, not lower pay per hour. (H82, calculated)</p>
-    <p><b>All workers:</b> 116.5 in 1996, 98.0 in 2025 on MHLW's published index, about 16–18% lower.
+    <p><b>All workers:</b> 116.5 in 1996, about 96 in 2025 on the chart. MHLW's own published figure is
+    98.0; the chart is lower because it carries only the yearly changes across a 2024 survey update. Either way, about
+    16–18% lower.
     That bigger fall includes more part-time jobs and fewer hours. Year by year, the drops in 1998,
     2009 and 2014 stand out. (H82, H44)</p>
     <p><b>Right now:</b> September 2026 +2.2%, October +0.9%, the slowest since January. (H24, H58)</p>`,
@@ -47,11 +49,14 @@ PAGES["household/real-wages"] = {
     <h4>First the job mix, then prices</h4>
     <p>The first fall, 1997 to about 2013, was mostly about <i>who</i> was working. Full-time pay after
     prices moved sideways, even edging up to a high around 2005–06. The drop in the average came from
-    more part-time jobs and fewer hours. Prices barely moved, so daily life felt about the same. (H82)</p>
-    <p>The second fall has a different cause: prices. Full-time real pay fell in 2014, when a
-    consumption-tax rise lifted prices 3.3%, and again in 2022–2025. The part-time share has been flat at
+    more part-time jobs and fewer hours. Prices barely moved, so the average full-time paycheck held its value. (H82)
+    The average hides a lot: these were years of bank failures, job cuts and a hiring freeze that kept many young people out
+    of full-time work (background, not measured here).</p>
+    <p>The second fall has a different cause: prices. Full-time real pay fell in 2014, when prices rose 3.3%, partly from a
+    consumption-tax rise, and again in 2022–2025. The part-time share has been flat at
     about 31% since 2015, so this time the job mix is not the reason. Pay rose but prices rose faster,
-    and about 5% of buying power went in four years. This is the fall people can feel at the checkout.
+    and about 5% of buying power went in four years. This is the fall people can feel at the checkout. Shorter hours
+    worked underneath all of this, slowly, the whole time.
     (H82, H44, H24)</p>
 
     <h4>Why the 2026 rise doesn't feel like a rise</h4>
@@ -97,6 +102,6 @@ PAGES["household/real-wages"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. real wages keep rising after the energy support ends<br>
     2. the spring deal comes in at 5% or more (M56)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The first count of the spring deals is due in mid-March 2027.</p>
+    <p class="cap">Our own cut-offs, not official ones. The first count of the spring deals is due in mid-March 2027.</p>
     <p>Also: whether spending turns up, in GDP as well as in the household survey. (H58)</p>`
 };

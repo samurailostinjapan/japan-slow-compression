@@ -6,8 +6,9 @@ PAGES["fiscal/pensions"] = {
 
   trend: `
     <p><b>Built to pay less, relative to wages.</b> A model pension today replaces about 61% of an average
-    worker's take-home pay. In every official case that share falls, and pensions already rose less than prices this year. In the case closest to the last 30
-    years it ends near 50%, the level the law commits to keep; with today's low births, below it.</p>`,
+    worker's take-home pay. In every official case that share falls, and pensions already rose less than prices. In the case closest to the last 30
+    years it ends near 50%, the level the law commits to keep. Today's low births would
+    push it below that around FY2055; more people arriving from abroad would lift it. (F33)</p>`,
 
   data: `
     <img src="charts/fiscal/pensions-c1.svg" alt="Pension replacement rate today and final level by case">
@@ -19,7 +20,7 @@ PAGES["fiscal/pensions"] = {
     <p><b>Today:</b> 61.2%, against a take-home pay base of about ¥370k a month. (F33)</p>
     <p><b>The case like the last 30 years:</b> 50.4% by 2057. With fewer births, 46.8%. If the economy
     does not grow at all per person, the national pension's reserves run out in FY2059 and the rate drops to 33–37%. (F33)</p>
-    <p><b>This year:</b> pensions rose 1.9–2.0% while prices rose 3.2%. (H99)</p>
+    <p><b>This year:</b> pensions for FY2026 rose 1.9–2.0%, after prices rose 3.2% in 2025. (H99)</p>
     <p><b>In yen:</b> the model household gets about ¥226k a month now. In the 30-year case it gets about ¥211k by 2057, in 2024
     prices: about 7% less, while pay grows. The basic part falls more, from ¥134k to ¥107k, about 20%. (F33)</p>
     <p class="cap">Today's rate beats the last plan, while real wages, which the plan
@@ -82,6 +83,6 @@ PAGES["fiscal/pensions"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. births hold above 1.13 per woman (F33)<br>
     2. real wages grow by 0.5% a year or more, the pace in the 30-year case (F33)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. These two drive the official cases; they do not measure pensions themselves.</p>
+    <p class="cap">Our own cut-offs, not official ones. These two drive the official cases; they do not measure pensions themselves.</p>
     <p>Also: net migration, now running above plan, the next check in 2029, and any move from reviewing the age-65 line to changing when benefits start. (F33, D44)</p>`
 };

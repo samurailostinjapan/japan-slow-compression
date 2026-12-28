@@ -96,6 +96,6 @@ PAGES["fiscal/local-finances"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. fewer than 521 towns are "just getting by" (F64)<br>
     2. fewer than 388 have 95% or more of their income committed (F64)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The next counts are due around the end of 2027. (F59)</p>
+    <p class="cap">Our own cut-offs, not official ones. The next counts are due around the end of 2027. (F59)</p>
     <p>Also: the grant account's interest bill, and whether the bigger grants last if national tax slips. (F59)</p>`
 };

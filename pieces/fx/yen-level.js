@@ -62,8 +62,8 @@ PAGES["fx/yen-level"] = {
     <h4>Who is selling yen</h4>
     <p>Currency futures are bets on the yen, reported weekly by a US regulator. In the two weeks to
     December 8, big fund managers switched from betting on a stronger yen to betting on a
-    weaker one. Fast-moving hedge funds did not pile in. (M79) So this slide is ordinary money moving,
-    not a speculative attack.</p>
+    weaker one. Fast-moving hedge funds did not pile in. (M79) On this data the slide looks more like ordinary money
+    moving than a speculative attack (a reading).</p>
     <p>Trade adds steady selling: in November Japan paid 84% more for crude oil than a year before, for
     only 1% more oil, and importers need dollars to pay. (H72)</p>
 

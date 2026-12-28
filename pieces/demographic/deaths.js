@@ -14,7 +14,7 @@ PAGES["demographic/deaths"] = {
     year 2000–2025 (final); grey is the official 2023 projection, not data. Health ministry and
     national population institute (IPSS) (D52, D35).</p>
     <p><b>The long rise:</b> about 962,000 deaths in 2000, 1.59 million in 2025, up 65%. Deaths
-    first passed births in 2005. (D52)</p>
+    first passed births in 2005; births edged back ahead in 2006, and it has been deaths every year since 2007. (D52)</p>
     <p><b>2025:</b> 1,589,533 deaths, 671,270 births (final counts). Gap: about 918,000. (D52)</p>
     <p><b>Above the plan:</b> the projection expected about 1.52 million deaths in 2025; the real
     number was about 73,000 higher. (D35)</p>

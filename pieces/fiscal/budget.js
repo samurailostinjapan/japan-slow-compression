@@ -89,6 +89,6 @@ PAGES["fiscal/budget"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. that gap comes in at ¥5.1T or less (F74)<br>
     2. the FY2028 draft needs less than about ¥4.5T of one-off money (F74, calculated)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The FY2028 draft is due in December 2027.</p>
+    <p class="cap">Our own cut-offs, not official ones. The FY2028 draft is due in December 2027.</p>
     <p>Also: whether the Diet passes the draft before April, and whether extra budgets really shrink in FY2027. (F29)</p>`
 };

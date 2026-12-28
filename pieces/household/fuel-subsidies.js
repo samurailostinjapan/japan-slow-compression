@@ -87,7 +87,7 @@ PAGES["household/fuel-subsidies"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. that can costs less than a year earlier (H79)<br>
     2. the target is still ¥175, with a subsidy under ¥24 a litre (P32, P16)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear.</p>
+    <p class="cap">Our own cut-offs, not official ones.</p>
     <p>Also: kerosene stocks through February. The weekly stock figures were suspended in November, so stocks now show
     only in monthly government data, about six weeks late. (H49) And crude: November's import price was a record. (H72)</p>`
 };

@@ -18,7 +18,7 @@ PAGES["monetary/boj-rate"] = {
     ¥5,000 a month. (H28)</p>
     <p><b>Below zero first:</b> the rate sat at −0.1% from February 2016 until March 2024, when the BOJ
     left negative rates. (M93)</p>
-    <p><b>The steps:</b> six hikes since July 2024 took it to 1.5% in two and a half years, three of them in 2026.
+    <p><b>The steps:</b> six hikes since July 2024 (the chart's seventh step is the move out of negative rates in March 2024) took it to 1.5% in two and a half years, three of them in 2026.
     The last came on December 18. (M32, M85)</p>
     <p><b>Not everyone agrees:</b> the December vote was 7–2. (M85)</p>
     <p><b>Where it may stop (forecasts):</b> forecasters split about evenly between 1.75% and 2% or higher. (M56, M86)</p>

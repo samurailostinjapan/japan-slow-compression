@@ -89,11 +89,11 @@ PAGES["fiscal/interest-cost"] = {
 
     <h4>What to watch</h4>
     <div class="marks">
-    <p class="tighter"><b>Tighter if both happen</b><br>1. interest really paid in FY2026 takes more than one yen in nine of tax, the FY2025 share (F65, F54)<br>
+    <p class="tighter"><b>Tighter if both happen</b><br>1. interest really paid in FY2026 takes more than one yen in eight of tax, the latest estimate (F74)<br>
     2. the Finance Ministry's February projection puts FY2029 interest above ¥21.6T (F34)</p>
     <p class="easier"><b>Easier if both happen</b><br>1. interest really paid takes less than one yen in nine of tax (F65, F54)<br>
     2. the February projection puts FY2029 below ¥21.6T (F34)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The latest FY2026 estimates point to about one yen in eight. (F74)</p>
+    <p class="cap">Our own cut-offs, not official ones. In FY2025 it was one in nine. (F65, F54)</p>
     <p>Also: how big the new 2-year bond is. (F24)</p>`
 };

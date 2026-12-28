@@ -79,6 +79,6 @@ PAGES["household/power-subsidies"] = {
     <p class="easier"><b>Easier if both happen</b><br>1. energy prices are up 2.2% or less on a year earlier (H74)<br>
     2. they stay there after support ends (H74)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. A typical bill here means a home using 260 kilowatt-hours a month.</p>
+    <p class="cap">Our own cut-offs, not official ones. A typical bill here means a home using 260 kilowatt-hours a month.</p>
     <p>Also: whether support ends after March or is extended again, (P32) and how March is paid for. (F38)</p>`
 };

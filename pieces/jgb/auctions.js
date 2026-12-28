@@ -4,7 +4,8 @@ PAGES["jgb/auctions"] = {
   status_note: "The 10-year auctions got weaker in 2026, with the average tail widening from 1.1 to 1.9 basis points and three big tails, while the 20- and 30-year auctions got stronger (20-year tail 2.2 to 1.2 basis points, bids per bond 3.34 to 3.92) after they were made smaller (M91, F24).",
 
   trend: `
-    <p><b>Every auction sold; in November the weakest bids slipped.</b> None of the 108 10-, 20- and
+    <p><b>Every auction sold, though on some days the last buyers paid clearly less.</b> This matters at home because the 10-year
+    bond guides fixed home-loan rates and what the government pays to borrow. None of the 108 10-, 20- and
     30-year auctions since January 2024 failed. (M91) In November 2026 the lowest winning bids fell
     further below the average at all three, but bigger slips came on single days in 2025 and 2026.
     (M45, M91) Meanwhile the Ministry of Finance (MOF) is selling fewer long bonds and more short ones. (F24)</p>`,
@@ -19,14 +20,9 @@ PAGES["jgb/auctions"] = {
     our calculation. (M91)</p>
     <p><b>In plain terms:</b> buyers turned up for every one of the 108 long auctions since January 2024.
     What changed in November is how keen the last buyers were. (M91, M45)</p>
-    <p><b>Three years of auctions:</b> the worst was the 20-year on May 20, 2025, a tail of 8.7 basis
-    points with bids only 2.50 times the amount sold. At the 10-year, the widest was August 4, 2026, at
-    6.0. November 2026's 10-year tail was 3.2. (M91)</p>
-    <p><b>October to November, in yen:</b> tails were wider at all three long auctions in November,
-    widest at the 30-year (0.35 yen on each hundred yen of bonds). The 5-year stayed tight at 0.02 in both months.
-    (M45)</p>
-    <p><b>Bids per bond sold:</b> 3.76 → 3.21 times at the 10-year. The 20-year fell from 5.84 to 3.64,
-    but October's 5.84 was a record, so that drop starts from an unusual high. (M45)</p>
+    <p><b>The worst days:</b> May 20, 2025 for the 20-year bond, and August 4, 2026 for the 10-year. Both still sold in
+    full. (M91)</p>
+    
     <p><b>Smaller auctions:</b> each 30-year auction shrank from ¥900 billion to ¥600 billion, each
     20-year from ¥1 trillion to ¥700 billion. With less on offer, more bids per bond can mean a smaller
     sale, not stronger demand. (M91)</p>
@@ -55,8 +51,10 @@ PAGES["jgb/auctions"] = {
     record, so it is an unusual high, not a normal month. (M45)</p>
 
     <h4>November: three wide tails</h4>
-    <p>In November every long auction sold, but the low end of the bids spread out. The 10-year tail
-    widened to 0.25, the 30-year to 0.35, the 20-year to 0.29. Only the 5-year stayed tight. (M45)</p>
+    <p>In November every long auction sold, but the low end of the bids spread out. On each hundred yen of
+    bonds, the gap was 0.25 yen at the 10-year, 0.35 at the 30-year and 0.29 at the 20-year. Only the 5-year stayed tight, at
+    0.02. Bids for each bond on sale fell from 3.76 to 3.21 times at the 10-year. (M45) Measured in yield, the worst day of
+    the past three years was still May 20, 2025: 8.7 basis points at the 20-year, against 3.2 at November's 10-year. (M91)</p>
 
     <h4>Why: two readings</h4>
     <p>The first is timing. Between early October and early November the 10-year yield fell about 0.4

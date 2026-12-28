@@ -29,7 +29,8 @@ PAGES["demographic/food-self-sufficiency"] = {
     <h4>Counted in calories, counted in money</h4>
     <p>Food self-sufficiency on a calorie basis is the share of the calories people eat that Japan
     grows itself. Meat, milk and eggs count as Japanese only for the part raised on Japanese feed.
-    At 37%, roughly two of every three calories on a Japanese plate come from abroad. The figure
+    At 37%, roughly two of every three calories depend on imports, counting the feed for Japanese
+    meat, milk and eggs. The figure
     comes out each August as preliminary and is finalized the next year. (D46)</p>
     <p>Measured by money instead of calories, it is much higher, 66% in FY2025, because Japan grows a lot of
     high-value food such as vegetables and fruit, while the calories (wheat, soy, animal feed)

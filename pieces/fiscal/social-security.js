@@ -5,8 +5,8 @@ PAGES["fiscal/social-security"] = {
   status_as_of: "Dec 25, 2026",
 
   trend: `
-    <p><b>Squeezed at the edges, one slice at a time.</b> Working-age people have paid 30% of a medical bill
-    since 2003, and a law promises to keep it there. The changes come elsewhere: older people pay more,
+    <p><b>Squeezed at the edges, one slice at a time.</b> Working-age employees have paid 30% of a medical
+    bill since 2003, and a law promises to keep it there. The changes come elsewhere: older people pay more,
     caps on big bills rise, a new levy appears on payslips, and from March 2027 some drugs carry an extra charge. (H99)</p>`,
 
   data: `
@@ -88,11 +88,11 @@ PAGES["fiscal/social-security"] = {
 
     <h4>What to watch</h4>
     <div class="marks">
-    <p class="tighter"><b>Tighter if both happen</b><br>1. the second rise in the caps on big medical bills goes ahead in August 2027 (H62)<br>
-    2. the rate for ages 70–74 is set above 20% (H59)</p>
+    <p class="tighter"><b>Tighter if both happen</b><br>1. the caps on big medical bills rise by more than the step already planned for August 2027 (H62)<br>
+    2. the rate for ages 70–74 is set at 30% (H59)</p>
     <p class="easier"><b>Easier if both happen</b><br>1. the second rise is frozen, as the first plan was in 2025 (H62)<br>
     2. the rate for ages 70–74 stays at 20% (H59)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear.</p>
+    <p class="cap">Our own cut-offs, not official ones. "Tighter" here means for patients. For the budget it works the other way.</p>
     <p>Also: the reform plan came out on December 24 without a rate, an income line or a start year for higher charges on people 70 and over, so that decision is still to come. (H99) The clearest sign of a bigger shift would be the working-age share moving above 30%, which would break the 2002 promise in law. (H59)</p>`
 };

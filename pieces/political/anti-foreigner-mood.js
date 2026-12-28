@@ -4,7 +4,7 @@ PAGES["political/anti-foreigner-mood"] = {
   status_note: "Inside the year the rules got stricter (permanent-residence income guideline from October 1, 2026, D14; payment records sent to immigration checks, P10) and new business-manager entrants fell 80.9% in the first half of 2026 (D15), although the head count still hit a record 4,281,026 (D15).",
 
   trend: `
-    <p><b>The mood has shifted; the numbers have not, yet.</b> In one large survey, more than half of
+    <p><b>The mood has shifted, while the number of foreign residents keeps rising.</b> In one large survey, more than half of
     people now oppose accepting more foreign residents, about 20 points more than in 2024. The question was about more people
     coming, not about those already here. At the same time
     the number of foreign residents is at a record, and the rules for staying are getting stricter.</p>`,
@@ -46,9 +46,8 @@ PAGES["political/anti-foreigner-mood"] = {
     response to Sanseito's July 2025 gains. (P18)</p>
 
     <h4>The rules, one by one</h4>
-    <p><b>Permanent residence</b> (the right to stay with no time limit). From April 2027, applicants
-    need household income above the Japanese average, a pension record like 30 years in the employee
-    pension, and everyday Japanese (about level B1 on the international scale). It is an official
+    <p><b>Permanent residence</b> (the right to stay with no time limit). Household income above the Japanese
+    average already applies to anyone who applied from April 2026. (D74) From April 2027 applicants also need a pension record like 30 years in the employee pension and everyday Japanese (about level B1 on the international scale). It is an official
     guideline, not a law. (D14)</p>
     <p><b>Payment records.</b> Health-insurance and pension records go to the immigration agency and are
     used in screening from June 2027. (P10) The reason given: foreigners on the national pension paid

@@ -87,11 +87,11 @@ PAGES["fiscal/defense"] = {
 
     <h4>What to watch</h4>
     <div class="marks">
-    <p class="tighter"><b>Tighter if both happen</b><br>1. the FY2028 draft sets defense spending above ¥12.7T (F74)<br>
+    <p class="tighter"><b>Tighter if both happen</b><br>1. the FY2028 draft sets defense spending above ¥13.3T, the plan's own yearly average (F52)<br>
     2. new contracts in a year come in above ¥8.3T (F30)</p>
     <p class="easier"><b>Easier if both happen</b><br>1. the FY2028 draft holds it at ¥12.7T or less (F74)<br>
     2. new contracts come in at ¥8.3T or less (F30)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The plan itself averages about ¥13.3T a year, so it expects the first. (F52)</p>
+    <p class="cap">Our own cut-offs, not official ones. </p>
     <p>Also: whether the destroyer delay is confirmed, (F55) and whether budget reform really frees ¥7.5T. (F74)</p>`
 };

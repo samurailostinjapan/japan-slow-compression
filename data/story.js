@@ -49,8 +49,8 @@ window.STORY = {
   ],
   pushesBack: [
     ["fiscal/debt", "The debt has shrunk next to the economy: 188.4% of GDP, down from 202.8%"],
-    ["fiscal/debt", "Japan owns about ¥514T more abroad than it owes abroad"],
-    ["fiscal/debt", "Households hold ¥2,522T in savings and other financial assets"],
+    ["fiscal/debt", "Japan owns about ¥514T more abroad than it owes abroad, though most of that is private money"],
+    ["fiscal/debt", "Households hold ¥2,522T in savings and other financial assets, their own money rather than the state's"],
     ["fiscal/debt", "Jobs are plentiful: unemployment is 2.4–2.5%"],
     ["fiscal/debt", "Firms are sturdier: equity is 41.8% of assets, up from about 19% in 1990"],
     ["fiscal/taxes", "Inflation raises tax revenue and shrinks the debt relative to the economy, for now"],

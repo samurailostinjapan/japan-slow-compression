@@ -6,7 +6,7 @@ PAGES["fiscal/food-tax-cut"] = {
 
   trend: `
     <p><b>A two-year cut that leaves a permanent bill.</b> Consumption tax on food drops from 8% to 1% from
-    April 2027 to March 2029. When the rate goes back up, a yearly cash benefit for workers stays, and no lasting source of money for it has been named.</p>`,
+    April 2027 to March 2029. When the rate goes back up, a yearly cash benefit for people in work stays (pensioners are not included), and no lasting source of money for it has been named.</p>`,
 
   data: `
     <img src="charts/fiscal/food-tax-cut-c1.svg" alt="Food-tax cut: revenue given up vs worker benefit by year">
@@ -84,11 +84,11 @@ PAGES["fiscal/food-tax-cut"] = {
 
     <h4>What to watch</h4>
     <div class="marks">
-    <p class="tighter"><b>Tighter if both happen</b><br>1. the yearly cost grows from ¥2.0T to about ¥4T in the FY2028 draft (F74)<br>
+    <p class="tighter"><b>Tighter if both happen</b><br>1. the FY2028 draft puts the yearly cost above ¥5T, the full-year cost expected now (F06, F47)<br>
     2. the clearly new money stays near ¥1.0T a year (F74, F49)</p>
     <p class="easier"><b>Easier if both happen</b><br>1. a lasting source of money is named for the worker benefit (F25)<br>
     2. it covers the benefit's full cost, in the high ¥2T range every year (F43, F53)</p>
     </div>
-    <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear. The FY2028 draft is due in December 2027.</p>
+    <p class="cap">Our own cut-offs, not official ones. The FY2028 draft is due in December 2027.</p>
     <p>Also: whether the cut shows at the till after April 2027, and whether the return to 8% in April 2029 holds. (F25)</p>`
 };

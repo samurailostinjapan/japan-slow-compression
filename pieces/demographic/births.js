@@ -4,7 +4,7 @@ PAGES["demographic/births"] = {
   status_note: "2026 births are about flat so far, up 0.4% for Japanese nationals in January–June (320,458) but down 0.3% for January–September once foreign residents are counted (523,304), after a 2.2% fall to a record-low 671,270 in 2025 (D24, D52).",
 
   trend: `
-    <p><b>Down almost every year for ten years.</b> Children per woman fell from 1.45 in 2015 to
+    <p><b>Down every year for ten years.</b> Children per woman fell from 1.45 in 2015 to
     1.14 in 2025, and births hit a record low. A small rise in early 2026 came mostly from Tokyo
     and had faded by September. (D40, D22, D24)</p>`,
 
