@@ -10,7 +10,8 @@ PAGES["political/split-diet"] = {
 
   data: `
     <img src="charts/political/split-diet-c1.svg" alt="Upper-house votes 123-121 in July and 126-117 in December">
-    <p class="cap">Upper-house votes of the full house. House of Councillors records (P26, P28).</p>
+    <p class="cap">The closer the two bars, the fewer votes the bill had to spare.
+    Upper-house votes of the full house. House of Councillors records (P26, P28).</p>
     <p><b>The seats:</b> lower house 352 of 465, above two-thirds (310). Upper house 119 of 246,
     5 short of a majority. (P19)</p>
     <p><b>July:</b> the secondary-capital bill passed the upper house 123 to 121. (P26)</p>

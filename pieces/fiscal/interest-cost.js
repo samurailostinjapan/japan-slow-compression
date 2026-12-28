@@ -19,7 +19,8 @@ PAGES["fiscal/interest-cost"] = {
     <p><b>Budget vs paid:</b> for ten years, FY2015–2024, the money actually paid came in below the budget
     every year. In FY2025, ¥9.1T was paid against ¥10.52T budgeted. (F65)</p>
     <img src="charts/fiscal/interest-cost-c2.svg" alt="Interest and repayment, FY2026 budget and MOF projection to FY2029">
-    <p class="cap">FY2026 is the budget; later years are the Finance Ministry's February 2026 projection,
+    <p class="cap">Repayment is paying back what was borrowed; interest is the price of borrowing it.
+    FY2026 is the budget; later years are the Finance Ministry's February 2026 projection,
     not actual spending (F34).</p>
     <p><b>Interest:</b> ¥13.0T in FY2026, rising to ¥21.6T by FY2029 on MOF's path, which assumes the
     10-year yield climbs from 3.0% to 3.6%. (F34)</p>

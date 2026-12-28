@@ -10,7 +10,8 @@ PAGES["fx/reserves"] = {
 
   data: `
     <img src="charts/fx/reserves-c1.svg" alt="Japan's reserves fell sharply in August 2026 and stayed lower">
-    <p class="cap">Official reserves, billion US dollars, month-end 2026. End-July and end-September are
+    <p class="cap">Reserves are the dollars and other foreign assets Japan keeps. It sells some when it buys yen.
+    Official reserves, billion US dollars, month-end 2026. End-July and end-September are
     worked back from reported monthly changes. MOF (M11, M38).</p>
     <p><b>The ready cash:</b> only about one dollar in eight of the pile is cash ready to spend, about
     $152 billion. That covers about one and a half defenses the size of July's. (M38, M39)</p>

@@ -10,7 +10,9 @@ PAGES["corporate/production-overseas"] = {
 
   data: `
     <img src="charts/corporate/production-overseas-c1.svg" alt="2025: goods trade minus 0.6 trillion yen, income from what Japan owns abroad 41.8 trillion">
-    <p class="cap">Japan's earnings from the rest of the world, 2025, trillion yen. MOF via IIMA (M61).</p>
+    <p class="cap">The short bar is what was left from selling goods after paying for imports. The tall one is
+    profit, interest and dividends from companies and investments abroad.
+    Japan's earnings from the rest of the world, 2025, trillion yen. MOF via IIMA (M61).</p>
     <p><b>Where things are made:</b> about 36% of manufacturers' production is abroad, and a record
     41% of their sales. (H45)</p>
     <p><b>Where the money comes from:</b> almost all of what Japan earns from the world now comes from

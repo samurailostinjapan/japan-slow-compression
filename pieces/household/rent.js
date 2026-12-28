@@ -11,7 +11,9 @@ PAGES["household/rent"] = {
 
   data: `
     <img src="charts/household/rent-c1.svg" alt="Tokyo asking rents by size vs CPI rent, September 2026">
-    <p class="cap">Tokyo 23 wards only, September 2026; no comparable figures for Osaka or other cities
+    <p class="cap">Asking rents are what a new tenant is offered. The official index also counts people in older
+    leases, so it moves more slowly.
+    Tokyo 23 wards only, September 2026; no comparable figures for Osaka or other cities
     here. At Home asking rents; Tokyo ward CPI rent (secondary report). (H26)</p>
     <p><b>Per month:</b> a one-room flat in Tokyo is now listed about ¥10,000 a month higher than a
     year ago. (H26)</p>

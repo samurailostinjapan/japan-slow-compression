@@ -11,7 +11,9 @@ PAGES["jgb/bond-yields"] = {
 
   data: `
     <img src="charts/jgb/bond-yields-c1.svg" alt="10-year and 30-year JGB yields, month-end, January 2013 to December 2026: the 10-year below zero in 2016 and 2019, near zero until 2021, then up to about 3% in 2026">
-    <p class="cap">10-year and 30-year government bond yields, closing level on the last trading day of
+    <p class="cap">A bond's yield is the return investors get for lending to the government. Higher means borrowing
+    costs more.
+    10-year and 30-year government bond yields, closing level on the last trading day of
     each month, January 2013 to December 18, 2026. MOF's benchmark yields (M90). These come from MOF's
     own yield curve, not one particular bond, so they can differ by a few hundredths of a point from the
     quotes in news reports. From September 2016 the BOJ held the 10-year near zero on purpose,

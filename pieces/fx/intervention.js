@@ -10,7 +10,8 @@ PAGES["fx/intervention"] = {
 
   data: `
     <img src="charts/fx/intervention-c1.svg" alt="Yen bought per day in 2026, six days, about 27 trillion yen">
-    <p class="cap">Yen bought by the Ministry of Finance (MOF) on each day it acted, trillion yen, 2026.
+    <p class="cap">When the yen falls too fast, the ministry sells dollars and buys yen to hold it up.
+    Yen bought by the Ministry of Finance (MOF) on each day it acted, trillion yen, 2026.
     MOF quarterly reports (M35).</p>
     <p><b>The size:</b> about ¥27 trillion in one year, roughly a third of the national tax the
     government expects to collect in a whole year. (M35, F34)</p>

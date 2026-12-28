@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
 <rect width="1200" height="675" fill="#1f2335"/>
 <rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
-<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Debt ratio falls for now; in the baseline it turns back up</text>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Debt next to the economy falls for now, but may rise again</text>
 <text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">National + local debt, % of GDP, fiscal year. Actual to FY2025; FY2026 estimate; projection after</text>
 <line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
 <text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">100%</text>
@@ -35,9 +35,9 @@
 <circle cx="970.0" cy="337.1" r="5.5" fill="#bb9af7"/>
 <polyline points="630.5,275.9 653.2,278.7 675.8,294.8 698.4,299.6 721.1,303.1 743.7,304.5 766.3,304.5 788.9,303.4 811.6,301.4 834.2,298.6 856.8,294.8 879.5,290.7 902.1,285.9 924.7,280.4 947.4,274.5 970.0,268.3" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="970.0" cy="268.3" r="7" fill="#7dcfff"/>
-<text x="988.0" y="266.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Baseline</text>
+<text x="988.0" y="266.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">If trends hold</text>
 <text x="988.0" y="290.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">190.6%</text>
-<text x="988.0" y="335.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="normal">Growth case</text>
+<text x="988.0" y="335.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="normal">Faster growth</text>
 <text x="988.0" y="359.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="bold">170.6%</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: Cabinet Office medium-term projection, Jul 2026 (F61). Excludes reconstruction, GX, AI/chip support and bridge bonds</text>

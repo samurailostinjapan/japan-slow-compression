@@ -11,7 +11,8 @@ PAGES["fiscal/pensions"] = {
 
   data: `
     <img src="charts/fiscal/pensions-c1.svg" alt="Pension replacement rate today and final level by case">
-    <p class="cap">Model replacement rate, %. All but "today" are official projections from the 2024 review.
+    <p class="cap">The bar is how much of a worker's take-home pay the pension of a model couple comes to.
+    Model replacement rate, %. All but "today" are official projections from the 2024 review.
     "Some growth" is the review's growth-transition case. The dashed line is 50%, the level the law commits to keep (F33).</p>
     <p><b>In plain terms:</b> a model couple's pension is now about six-tenths of what an average worker
     takes home. In the case closest to the last 30 years it ends at about half. (F33)</p>

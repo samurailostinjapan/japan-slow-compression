@@ -22,7 +22,8 @@ PAGES["fiscal/taxes"] = {
     ¥83.74T to ¥94.1T in December. (F74)</p>
     <p><b>Next year:</b> ¥99.76T in the FY2027 draft, even with the food-tax cut. (F74)</p>
     <img src="charts/fiscal/taxes-c2.svg" alt="Index FY2012=100: firms' ordinary profits rise to 258 by FY2025 while the national corporate tax rate falls to 91">
-    <p class="cap">Index, FY2012 = 100, so two different units fit one chart. Ordinary profits of all firms
+    <p class="cap">Both lines start at the same point, so what matters is how far each one moves.
+    Index, FY2012 = 100, so two different units fit one chart. Ordinary profits of all firms
     outside finance, and the national corporate tax rate. Profits are not the same as taxable income
     (F63).</p>
     <p><b>Rate and profits:</b> the national corporate tax rate went from 30% to 25.5% in FY2012 and 23.2%

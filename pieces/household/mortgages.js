@@ -10,7 +10,8 @@ PAGES["household/mortgages"] = {
 
   data: `
     <img src="charts/household/mortgages-c1.svg" alt="Big banks' variable home-loan base rate flat at 2.475% from 2015 to September 2024, then five steps to 3.625% by December 2026, against the BOJ policy rate rising from minus 0.1% to 1.5%">
-    <p class="cap">MUFG and SMBC posted variable base rate against the BOJ policy rate, 2015 to the end
+    <p class="cap">The base rate is the list price banks start from for a variable-rate home loan.
+    MUFG and SMBC posted variable base rate against the BOJ policy rate, 2015 to the end
     of 2026. Borrowers pay the base minus a fixed discount, and payments lag behind the rate. The BOJ
     rate changed definition in March 2024. MUFG, SMBC (H78); BOJ (M93).</p>
     <p><b>Per household:</b> a typical variable-rate borrower whose payment was reset this year now

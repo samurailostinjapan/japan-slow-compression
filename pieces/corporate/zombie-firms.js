@@ -10,7 +10,8 @@ PAGES["corporate/zombie-firms"] = {
 
   data: `
     <img src="charts/corporate/zombie-firms-c1.svg" alt="Zombie firms: about 267,000 in FY2022, about 240,000 in FY2023, about 210,000 in FY2024">
-    <p class="cap">Estimated zombie firms, thousands. FY = Japan's fiscal year, April to March.
+    <p class="cap">A zombie firm has not earned enough to cover its interest for three years in a row.
+    Estimated zombie firms, thousands. FY = Japan's fiscal year, April to March.
     Teikoku Databank (H18). FY2023 is read from TDB's chart.</p>
     <p><b>The count:</b> about 267,000 at the peak in FY2022, about 210,000 in FY2024, or one firm in seven. (H18)</p>
     <p><b>The weakest core:</b> about 36,000 firms lose money, carry heavy debt and owe more than

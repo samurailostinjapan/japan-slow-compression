@@ -14,7 +14,9 @@ PAGES["fiscal/debt"] = {
     <p><b>In plain terms:</b> of every four yen in the FY2027 draft, about one is borrowed, much the same as in this year's first
     budget. (F74)</p>
     <img src="charts/fiscal/debt-c1.svg" alt="New bonds in initial budgets FY2025-2027">
-    <p class="cap">New government bonds in the first budget of each fiscal year (FY = April to March).
+    <p class="cap">What the government plans to borrow to cover the year. Bridge bonds, a separate kind of borrowing
+    for growth and crisis projects, and extra budgets are not counted.
+    New government bonds in the first budget of each fiscal year (FY = April to March).
     FY2027 is the cabinet's draft (F57, F74).</p>
     <p><b>New borrowing:</b> ¥28.65T in FY2025, ¥29.58T in FY2026 and ¥39.51T in the FY2027 draft. (F57, F74)</p>
     <p><b>Which comparison?</b> The Finance Ministry sets ¥39.5T against ¥41.3T, a total that includes last
@@ -25,14 +27,18 @@ PAGES["fiscal/debt"] = {
     <p><b>Who holds the bonds (end-September 2026):</b> the BOJ a little under half, foreign investors
     about one in thirteen, counting longer bonds only. (M84)</p>
     <img src="charts/fiscal/debt-c2.svg" alt="National and local debt as a share of GDP, FY2002-2040: actual to 188.4% in FY2025, then the Cabinet Office baseline rising to 190.6% by FY2040 and its growth case falling to 170.6%">
-    <p class="cap">National and local bonds and borrowing, % of GDP. FY2025 and earlier are actual, FY2026 is
+    <p class="cap">The size of the debt next to what the whole economy produces in a year. Blue assumes today's
+    trends hold (the official baseline); purple assumes faster growth.
+    National and local bonds and borrowing, % of GDP. FY2025 and earlier are actual, FY2026 is
     an estimate, later years are the Cabinet Office's July 2026 projection, not a forecast of what will
     happen. The measure leaves out some spending, such as the new bridge bonds (F61).</p>
     <p><b>The debt ratio:</b> 188.4% of GDP in FY2025, down from 202.8% in FY2020–22. In the Cabinet Office's
     growth case it keeps falling; in its baseline it stops falling near 180% around FY2030–31, then
     turns back up. (F61)</p>
     <img src="charts/fiscal/debt-c3.svg" alt="Baseline case, FY2025-2040: average interest rate on the debt rises from 0.9% to 2.5% and passes growth in yen from FY2033">
-    <p class="cap">Baseline case only. The average rate paid on all outstanding debt, not the market bond
+    <p class="cap">When the rate on the debt is higher than growth, the debt gets heavier next to the economy even
+    if the rest of the budget is balanced.
+    Baseline case only. The average rate paid on all outstanding debt, not the market bond
     yield. Projection after FY2025 (F61).</p>`,
 
   affects: ["fiscal/interest-cost", "fiscal/budget", "jgb/bond-yields", "jgb/auctions",

@@ -13,7 +13,8 @@ PAGES["household/real-wages"] = {
     <p><b>In yen:</b> full-time pay now averages about ¥466,000 a month, bonuses included. To buy what
     1997 pay bought, it would need to be roughly ¥30,000 a month higher. (H82)</p>
     <img src="charts/household/real-wages-c1.svg" alt="Real wages every year 1990-2025: full-time workers about 103.6 in 1997, a high near 105.6 in 2005-06, about 97 in 2025; all workers 116.5 in 1996 falling to about 96-98 in 2025">
-    <p class="cap">Real wage index (pay after prices), 2020 = 100, every year. MHLW Monthly Labour
+    <p class="cap">Real wages show what a paycheck can buy once price rises are taken out.
+    Real wage index (pay after prices), 2020 = 100, every year. MHLW Monthly Labour
     Survey, firms with five or more workers. Both lines are set to 100 in 2020, so compare how each line
     moves, not their heights. The full-time line is our own calculation from MHLW's full-time pay index
     and the price index MHLW uses; MHLW does not publish it. A 2024 survey update shifted the level, so

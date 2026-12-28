@@ -10,7 +10,8 @@ PAGES["household/power-subsidies"] = {
 
   data: `
     <img src="charts/household/power-subsidies-c1.svg" alt="Electricity CPI, October vs November 2026">
-    <p class="cap">Electricity in the consumer price index, change from a year earlier. Statistics Bureau (H74).</p>
+    <p class="cap">How much more electricity cost than in the same month a year before.
+    Electricity in the consumer price index, change from a year earlier. Statistics Bureau (H74).</p>
     <p><b>Per household:</b> January's support takes about ¥1,170 off the power bill of a home using
     260 kilowatt-hours a month. (H68)</p>
     <p><b>The jump:</b> electricity went from +1.6% in October to +10.2% in November; city gas was up

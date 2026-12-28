@@ -10,7 +10,8 @@ PAGES["political/2028-election"] = {
 
   data: `
     <img src="charts/political/2028-election-c1.svg" alt="LDP seats won in the Ibaraki assembly: 35 in 2022, 27 in 2026">
-    <p class="cap">Seats won on election night. An early local signal, not a national one. (P29)</p>
+    <p class="cap">The LDP is the ruling party; Ibaraki is a prefecture north-east of Tokyo.
+    Seats won on election night. An early local signal, not a national one. (P29)</p>
     <p><b>Ibaraki, December 13, 2026:</b> the LDP won 27 of 62 prefectural-assembly seats,
     below a majority. It won 35 in 2022 and held 41 just before this vote. Independents won 23, and some may join the LDP group. Sanseito won its first 2 seats there. (P29)</p>
     <p><b>Starting position:</b> the ruling coalition holds 119 of 246 upper-house seats; a majority

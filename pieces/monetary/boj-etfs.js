@@ -10,7 +10,9 @@ PAGES["monetary/boj-etfs"] = {
 
   data: `
     <img src="charts/monetary/boj-etfs-c1.svg" alt="BOJ planned stock-fund sales per year: ¥330bn until December 2026, ¥860bn from January 2027">
-    <p class="cap">Planned sales per year, at the price the BOJ paid. BOJ decision of October 30, 2026 (M32, M33).</p>
+    <p class="cap">These funds (ETFs) hold shares in many companies; the BOJ bought them for years to support the
+    economy.
+    Planned sales per year, at the price the BOJ paid. BOJ decision of October 30, 2026 (M32, M33).</p>
     <p><b>In plain terms:</b> from January the BOJ sells its stock funds about two and a half times as
     fast as before, and the government has already promised what the extra money will repay. (M32, F29)</p>
     <p><b>The pace:</b> about ¥330bn a year until now, about ¥860bn a year from January 2027,
