@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Foreigners' share of longer JGBs is near its 2013–2026 high</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Overseas share of Japanese government bonds, %, market value, quarter-end, Mar 2013 – Sep 2026</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0%</text>
+<line x1="110" y1="436.7" x2="970" y2="436.7" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="443.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">5%</text>
+<line x1="110" y1="293.3" x2="970" y2="293.3" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="300.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">10%</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">15%</text>
+<line x1="157.7" y1="580" x2="157.7" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="157.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2014</text>
+<line x1="285.1" y1="580" x2="285.1" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="285.1" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2016</text>
+<line x1="412.6" y1="580" x2="412.6" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="412.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2018</text>
+<line x1="540.0" y1="580" x2="540.0" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2020</text>
+<line x1="667.4" y1="580" x2="667.4" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="667.4" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2022</text>
+<line x1="794.9" y1="580" x2="794.9" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="794.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2024</text>
+<line x1="922.3" y1="580" x2="922.3" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="922.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2026</text>
+<line x1="938.3" y1="144" x2="938.3" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="938.3" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">High 7.9%</text>
+<polyline points="110.0,337.8 125.8,339.5 141.7,349.8 157.8,337.2 173.7,345.5 189.5,343.8 205.4,336.6 221.5,323.4 237.4,315.4 253.2,324.0 269.1,310.8 285.2,288.2 301.1,291.0 316.9,293.9 332.8,287.3 348.9,282.7 364.9,279.3 380.6,278.4 396.6,272.7 412.7,267.2 428.6,274.1 444.3,259.2 460.3,255.5 476.4,236.6 492.3,226.0 508.1,222.5 524.0,223.7 540.1,219.9 556.0,220.5 571.8,222.2 587.7,227.1 603.8,205.0 619.7,210.8 635.5,210.5 651.4,201.6 667.5,176.4 683.4,199.0 699.2,195.6 715.1,179.0 731.2,181.8 747.2,189.6 762.9,187.3 778.9,218.5 795.0,217.1 810.9,205.6 826.6,234.3 842.6,248.3 858.7,254.3 874.6,241.7 890.4,221.4 906.3,220.8 922.4,204.8 938.3,191.3 954.1,204.5 970.0,228.0" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="228.0" r="5.5" fill="#8f95ab"/>
+<polyline points="110.0,452.7 125.8,459.3 141.7,462.8 157.8,460.5 173.7,472.2 189.5,473.4 205.4,457.3 221.5,447.8 237.4,445.3 253.2,453.0 269.1,444.7 285.2,437.8 301.1,429.8 316.9,420.6 332.8,416.3 348.9,421.5 364.9,419.5 380.6,417.5 396.6,411.2 412.7,411.7 428.6,417.5 444.3,414.9 460.3,421.5 476.4,404.8 492.3,386.5 508.1,379.3 524.0,370.4 540.1,371.0 556.0,371.6 571.8,378.5 587.7,382.8 603.8,383.1 619.7,393.1 635.5,384.2 651.4,370.4 667.5,361.3 683.4,375.0 699.2,388.5 715.1,386.8 731.2,402.3 747.2,400.8 762.9,399.4 778.9,420.3 795.0,415.5 810.9,416.0 826.6,429.8 842.6,410.6 858.7,419.5 874.6,400.3 890.4,380.2 906.3,377.9 922.4,368.4 938.3,353.0 954.1,353.2 970.0,364.1" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="364.1" r="7" fill="#7dcfff"/>
+<text x="988.0" y="226.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="normal">Incl. short bills</text>
+<text x="988.0" y="250.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="bold">12.3%</text>
+<text x="988.0" y="362.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Longer bonds</text>
+<text x="988.0" y="386.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">7.5%</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: BOJ Flow of Funds (BOJ M94). Longer bonds = JGBs + FILP bonds, short bills left out. Sep 2026 preliminary</text>
+</svg>

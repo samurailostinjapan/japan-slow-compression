@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">The FY2027 draft is about ¥29T above this year's first budget</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">General account, trillion yen. Requests left out unpriced items; part of the rise moved in from extra budgets</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥0T</text>
+<line x1="110" y1="472.5" x2="970" y2="472.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="479.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥50T</text>
+<line x1="110" y1="365.0" x2="970" y2="365.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="372.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥100T</text>
+<line x1="110" y1="257.5" x2="970" y2="257.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="264.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥150T</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥200T</text>
+<text x="253.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2026 first budget</text>
+<text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027 requests</text>
+<text x="826.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027 draft</text>
+<rect x="153.0" y="317.1" width="184.6" height="262.9" fill="#7dcfff"/>
+<text x="245.3" y="307.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥122.3T</text>
+<rect x="439.7" y="272.3" width="184.6" height="307.7" fill="#7dcfff"/>
+<text x="532.0" y="262.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥143.1T</text>
+<rect x="726.3" y="253.8" width="184.6" height="326.2" fill="#7dcfff"/>
+<text x="818.6" y="243.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥151.7T</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF budget, request tally and FY2027 draft, Dec 25 2026 (F21, F74)</text>
+</svg>

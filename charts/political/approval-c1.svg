@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Kyodo: about half approve, four months running</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Cabinet approval, %, Kyodo phone poll only (one pollster, so the line compares like with like)</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0</text>
+<line x1="110" y1="436.7" x2="970" y2="436.7" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="443.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">20</text>
+<line x1="110" y1="293.3" x2="970" y2="293.3" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="300.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">40</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">60</text>
+<text x="110.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Aug 2026</text>
+<text x="396.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Sep 2026</text>
+<text x="683.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Oct 2026</text>
+<text x="970.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Nov 2026</text>
+<polyline points="110.0,220.2 396.7,197.3 683.3,228.1 970.0,218.8" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="218.8" r="7" fill="#7dcfff"/>
+<text x="988.0" y="216.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Kyodo (phone)</text>
+<text x="988.0" y="240.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">50.4</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: Kyodo (P02, P09). Every point is a published Kyodo figure</text>
+</svg>

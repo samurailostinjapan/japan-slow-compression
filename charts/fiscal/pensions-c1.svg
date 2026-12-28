@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">In every official case, a pension replaces less of a wage</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Model replacement rate, %: today vs final level in each 2024-review case</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0%</text>
+<line x1="110" y1="472.5" x2="970" y2="472.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="479.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">20%</text>
+<line x1="110" y1="365.0" x2="970" y2="365.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="372.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">40%</text>
+<line x1="110" y1="257.5" x2="970" y2="257.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="264.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">60%</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">80%</text>
+<text x="196.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Today (FY2024)</text>
+<text x="368.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">High growth</text>
+<text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Growth-transition</text>
+<text x="712.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Past 30 years</text>
+<text x="884.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Past 30 yrs + low births</text>
+<line x1="110" y1="311.2" x2="970" y2="311.2" stroke="#d5dcf7" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="118.0" y="301.2" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="start" font-weight="normal"></text>
+<rect x="135.8" y="251.1" width="110.8" height="328.9" fill="#7dcfff"/>
+<text x="191.2" y="241.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">61.2%</text>
+<rect x="307.8" y="274.2" width="110.8" height="305.8" fill="#7dcfff"/>
+<text x="363.2" y="264.2" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">56.9%</text>
+<rect x="479.8" y="270.4" width="110.8" height="309.6" fill="#7dcfff"/>
+<text x="535.2" y="260.4" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">57.6%</text>
+<rect x="651.8" y="309.1" width="110.8" height="270.9" fill="#7dcfff"/>
+<text x="707.2" y="299.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">50.4%</text>
+<rect x="823.8" y="328.5" width="110.8" height="251.5" fill="#7dcfff"/>
+<text x="879.2" y="318.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">46.8%</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MHLW 2024 pension review (F33). Dashed line = 50%, the level the 2004 law commits to keep</text>
+</svg>

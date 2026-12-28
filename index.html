@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which direction is Japan headed?</title>
+<style>
+  :root {
+
+    color-scheme: dark;
+    --navy: #d5dcf7; --ink: #cdd6f7; --sub: #a9b1d6; --grid: rgba(192,202,245,.2); --paper: #24283b;
+    --soft: #2b3047; --card: #2f354f; --bar: #1f2335; --land: #343b58; --coast: #7aa2f7; --red: #f7768e; --link: #7dcfff;
+    --tight: #f7768e; --ease: #9ece6a; --unclear: #e0af68; --notset: #8c94bd;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, "Noto Sans", "Hiragino Sans", system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  header { padding: 16px 28px 14px; background: var(--bar); color: var(--navy); border-bottom: 3px solid var(--red); display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; }
+  header h1 { margin: 0; font-size: 26px; letter-spacing: .5px; }
+  header h1 a { color: inherit; text-decoration: none; }
+  .crumbs { color: var(--sub); font-size: 15px; }
+  .crumbs a { color: var(--link); text-decoration: none; }
+  .legend { margin-left: auto; display: flex; gap: 14px; font-size: 13px; color: var(--sub); }
+  .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+  .s-tightening { background: var(--tight); } .s-easing { background: var(--ease); }
+  .s-unclear { background: var(--unclear); } .s-notset { background: var(--notset); }
+
+
+  .stage { position: relative; width: min(1100px, 100%); margin: 14px auto 30px; aspect-ratio: 11 / 9; }
+  .stage svg { position: absolute; left: 50%; top: 0; height: 100%; transform: translateX(-50%); }
+  .stage svg .land { fill: var(--land); stroke: var(--coast); stroke-width: 1.2; }
+  .stage svg .inset { fill: none; stroke: var(--grid); stroke-width: 1.5; }
+  .stage svg text { fill: var(--sub); font-size: 15px; }
+  .stage .title { position: absolute; left: 50%; top: 46%; transform: translateX(-50%); font-size: 30px; font-weight: 700;
+                  color: var(--navy); background: rgba(36,40,59,.88); padding: 4px 16px; border-radius: 4px; pointer-events: none; }
+  .card { position: absolute; width: 22%; padding: 10px 12px; background: var(--card); border: 1.5px solid var(--grid); border-left: 7px solid var(--notset);
+          border-radius: 6px; text-decoration: none; color: var(--ink); box-shadow: 0 2px 6px rgba(27,39,51,.08); transition: transform .1s; }
+  .card:hover { transform: translateY(-2px); border-color: var(--red); box-shadow: 0 18px 50px rgba(23,30,42,.08); }
+  .card b { display: block; font-size: 17px; }
+  .card small { color: var(--sub); font-size: 12.5px; }
+  .card.tightening { border-left-color: var(--tight); } .card.easing { border-left-color: var(--ease); }
+  .card.unclear { border-left-color: var(--unclear); }
+  .card.empty { opacity: .72; }
+
+  @media (max-width: 600px) {
+    .card { padding: 5px 2px 5px 5px; border-left-width: 5px; line-height: 1.2; }
+    .card b { font-size: 10.5px; letter-spacing: -.2px; overflow-wrap: break-word; } .card small { display: block; font-size: 10.5px; }
+    .stage .title { font-size: 20px; }
+  }
+
+
+  main.page { max-width: 860px; margin: 0 auto; padding: 10px 28px 60px; }
+  main.page h2 { font-size: 30px; margin: 18px 0 4px; }
+  .status-line { font-size: 15px; color: var(--sub); margin-bottom: 18px; }
+  .status-line .asof { font-size: 13px; }
+  section { border-top: 2px solid var(--grid); padding: 14px 0 6px; }
+  section h3 { margin: 0 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--sub); }
+  section p { font-size: 17px; line-height: 1.6; margin: 6px 0; }
+  section img { width: 100%; border: 1px solid var(--grid); margin: 8px 0 2px; }
+  .cap { font-size: 13px; color: var(--sub); }
+  .affects a { display: inline-block; margin: 4px 6px 4px 0; padding: 4px 10px; border: 1px solid var(--grid); border-radius: 14px;
+               color: var(--ink); text-decoration: none; font-size: 14px; }
+  .affects a:hover { border-color: var(--ink); }
+  .commentary h4 { margin: 16px 0 2px; font-size: 16px; color: var(--navy); }
+  .commentary { background: var(--soft); padding: 6px 18px 10px; border-radius: 6px; }
+
+  .marks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 22px; margin: 8px 0 4px; }
+  .marks p { margin: 0; padding: 8px 12px 4px 0; border-top: 4px solid var(--tight); font-size: 15px; line-height: 1.5; }
+  .marks .easier { border-top-color: var(--ease); }
+  @media (max-width: 600px) { .marks { grid-template-columns: 1fr; } }
+  .draft { background: var(--unclear); color: #1f2335; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 3px; margin-left: 8px; letter-spacing: 1px; }
+  .srcs { margin-left: 10px; font-size: 13px; }
+  a.sid { color: var(--link); text-decoration: none; border-bottom: 1px dotted var(--link); }
+  .src { padding: 8px 0; border-bottom: 1px solid var(--grid); font-size: 14px; line-height: 1.5; }
+  .src a { color: var(--link); font-size: 13px; }
+  .src.focus { background: #3b4261; }
+  .story { max-width: 980px; margin: 0 auto 40px; padding: 0 28px; }
+  .story h2 { font-size: 22px; color: var(--navy); margin: 26px 0 8px; border-bottom: 2px solid var(--red); padding-bottom: 4px; }
+  .story > p { font-size: 17px; line-height: 1.6; margin: 6px 0; }
+  .chain { margin: 14px 0; }
+  .chain h4 { margin: 0 0 6px; font-size: 15px; color: var(--sub); text-transform: uppercase; letter-spacing: 1px; }
+  .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
+  .step { flex: 1 1 150px; max-width: 200px; background: var(--card); border: 1.5px solid var(--grid); border-radius: 6px; padding: 8px 10px;
+          font-size: 14px; color: var(--ink); text-decoration: none; line-height: 1.35; }
+  .step:hover { border-color: var(--red); }
+  .step small { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .8px; color: var(--link); margin-bottom: 3px; }
+  .arrow { align-self: center; font-size: 22px; color: var(--navy); }
+  .arrow.reading { color: var(--unclear); }
+  .arrowkey { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; color: var(--ink); margin: 4px 0 10px; }
+  .arrowkey b { font-size: 20px; color: var(--navy); margin-right: 6px; vertical-align: -2px; }
+  .arrowkey b.reading { color: var(--unclear); }
+  .pushback { background: var(--soft); border-left: 5px solid var(--ease); padding: 10px 14px 12px; margin: 22px 0 14px; border-radius: 6px; }
+  .pushback h4 { margin: 0 0 4px; font-size: 15px; color: var(--ease); text-transform: uppercase; letter-spacing: 1px; }
+  .pushback p { margin: 0 0 8px; font-size: 14px; color: var(--sub); }
+  .pushback .step { border-color: rgba(158,206,106,.45); }
+  .pushback .step small { color: var(--ease); }
+  .notes { margin: 10px 0 2px; padding: 6px 0 0; border-top: 1px dashed var(--grid); list-style: none; font-size: 12.5px; line-height: 1.45; color: var(--sub); }
+  .notes li { margin: 2px 0; }
+  .notes a { color: var(--link); text-decoration: none; font-weight: 600; margin-right: 4px; }
+  .placeholder { color: var(--notset); font-style: italic; }
+  footer { text-align: center; font-size: 12px; color: var(--notset); padding: 20px; }
+
+
+  body{overflow-x:clip} body.home header{display:none}
+  .hero{background:var(--bar);padding:26px 16px 22px;text-align:center}
+  .hero h1{margin:0;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;color:var(--navy);text-wrap:balance}
+  .hero p{margin:8px 0 0;font-size:clamp(18px,2vw,22px);color:var(--sub)}
+  .wrap{max-width:1180px;margin:auto;padding:0 max(3vw,16px) 30px}
+  .key{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 26px;margin:18px 0 8px;font-size:15px;color:var(--sub)}
+  .dials{display:grid;gap:16px 12px;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"a m m b" "c m m d" "e m m f" "g h i j";align-items:start}
+  .dials .map{display:block;width:100%;max-height:500px}
+  .map .land{fill:#3d4668;stroke:var(--coast);stroke-width:1.3}.map .inset{fill:none;stroke:var(--grid);stroke-width:1.5}.map text{fill:var(--sub);font-size:36px}
+  .dial{display:block;padding:12px 6px;border:1.5px solid transparent;border-radius:10px;text-align:center;text-decoration:none;color:var(--ink);min-width:0}
+  .dial:hover{background:var(--card);border-color:var(--coast)}.dial:focus-visible{outline:3px solid var(--coast)}
+  .dial svg,.big svg{display:block;width:min(100%,150px);margin:0 auto 6px}
+  .dial b{display:block;font-size:17px;line-height:1.2}.dial small{display:block;margin-top:4px;font-size:13px;line-height:1.35;color:var(--sub)}
+  .small{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin-top:10px}.small .dial svg{width:min(100%,112px)}
+  .big{display:flex;align-items:center;gap:22px;margin:24px 0 10px}.big svg{width:130px;flex:none;margin:0}.big h2{margin:0;font-size:32px;line-height:1.1}.big p{margin:6px 0 0;color:var(--sub);max-width:60ch}
+  .page table{border-collapse:collapse;margin:8px 0 12px}.page th,.page td{padding:5px 22px 5px 0;text-align:left;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums}.page th{font-size:14px;color:var(--sub)}
+  .note{max-width:68ch;margin:18px auto 0;font-size:15px;color:var(--sub);text-align:center}
+  .mapbox{grid-area:m;align-self:center;text-decoration:none;color:var(--link);text-align:center;border-radius:10px;padding:6px}.mapbox:hover{background:var(--soft)}.mapbox b{font-size:16px;text-decoration:underline;text-underline-offset:3px}
+  .pmap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:center}
+  .pmap svg.map{width:100%;height:auto;display:block}.pmap h2{font-size:32px;line-height:1.1;margin:0 0 10px}.pmap p{margin:0 0 12px}
+  .pref{stroke:var(--paper);stroke-width:1.4;cursor:pointer}.pref:hover,a:focus-visible .pref{stroke:#fff;stroke-width:3}.pref.oki{stroke:var(--coast);stroke-width:2.5}
+  .scale{display:flex;gap:3px;margin:6px 0 4px}.scale i{flex:1;height:16px}.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin-bottom:14px}
+  .sort{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 4px}.sort button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:8px;border:1.5px solid var(--grid);background:var(--card);color:var(--ink);cursor:pointer}.sort button[aria-pressed=true]{border-color:var(--coast);background:#3b4261}
+  .region{font-size:18px;margin:20px 0 0;color:var(--navy)}
+  .tiny{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}.tiny .dial{padding:8px 4px}.tiny .dial svg{width:76px}.tiny .dial b{font-size:15px}
+  .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.trio .dial:hover{background:none;border-color:transparent}.trio .dial svg{width:min(100%,112px)}
+  .signs{list-style:none;padding:0;margin:8px 0}.signs li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--grid)}.signs b{white-space:nowrap}.signs .yes b{color:#c9b0ff}.signs small{color:var(--sub)}
+  @media(max-width:760px){.pmap{grid-template-columns:minmax(0,1fr)}.tiny{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  main.page{overflow-wrap:break-word}
+  @media(max-width:860px){.dials{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"m m m" "a b c" "d e f" "g h i" ". j ."}.dials .map{max-height:380px}}
+  @media(max-width:560px){.dials{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"m m" "a b" "c d" "e f" "g h" "i j"}.small{grid-template-columns:repeat(2,minmax(0,1fr))}.big{gap:14px}.big svg{width:92px}.big h2{font-size:26px}main.page{padding-inline:16px}.story{padding:0 16px}header{padding-inline:16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="#/">Which direction is Japan headed?</a></h1>
+  <span class="crumbs" id="crumbs"></span>
+  <span class="legend">
+    <span><i class="dot s-tightening"></i>tightening</span>
+    <span><i class="dot s-easing"></i>easing</span>
+    <span><i class="dot s-unclear"></i>unclear</span>
+    <span><i class="dot s-notset"></i>not set</span>
+  </span>
+</header>
+<div id="view"></div>
+<footer><a href="#/sources" style="color:inherit">Sources</a> · Map: Natural Earth (public domain). Updated December 27, 2026.</footer>
+
+<script src="data/japan.js"></script>
+<script src="data/pieces.js"></script>
+<script src="data/sources.js"></script>
+<script src="data/story.js"></script>
+<script src="data/prefectures.js"></script>
+<script src="data/pref-notes.js"></script>
+<script>
+window.PAGES = window.PAGES || {};
+const view = document.getElementById('view');
+const crumbs = document.getElementById('crumbs');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const keyOf = (b, s) => s.key || b.id + '/' + s.id;
+const PREV = { 'fiscal/budget': 'tightening', 'fiscal/local-finances': 'unclear' };
+const VAL = { tightening: 1, easing: -1, unclear: 0 }, WORD = { tightening: 'Tightening', easing: 'Easing', unclear: 'Unclear', notset: 'Not set yet' };
+const mean = l => { const n = l.filter(x => x in VAL); return n.length ? n.reduce((a, x) => a + VAL[x], 0) / n.length : null; };
+const pt = (d, r) => { const a = d * Math.PI / 180; return (60 + r * Math.sin(a)).toFixed(1) + ' ' + (60 - r * Math.cos(a)).toFixed(1); };
+const arc = (a, b, c) => `<path d="M${pt(a, 53)}A53 53 0 0 1 ${pt(b, 53)}" fill="none" stroke="var(--${c})" stroke-width="5" stroke-linecap="round"/>`;
+function dial(now, old, full) {
+  const g = (s, x) => `<g transform="rotate(${(s * full).toFixed(1)} 60 60)" ${x}>`;
+  return `<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="53" fill="var(--bar)" stroke="var(--grid)" stroke-width="2"/>${arc(-90,-34,'ease')}${arc(-26,26,'unclear')}${arc(34,90,'tight')}` +
+    (old !== null && old !== now ? g(old, 'opacity=".38"') + '<path d="M60 17L66 60H54Z" fill="var(--sub)"/></g>' : '') +
+    (now === null ? '' : g(now, '') + '<path d="M60 14L67 60H53Z" fill="var(--ink)"/><path d="M60 98L67 60H53Z" fill="var(--coast)" opacity=".55"/></g>') +
+    `<circle cx="60" cy="60" r="5" fill="var(--bar)" stroke="var(--ink)" stroke-width="2"/></svg>`;
+}
+const boxDial = b => dial(mean(b.subs.map(s => s.status)), mean(b.subs.map(s => PREV[keyOf(b, s)] || s.status)), 90);
+const pieceDial = (b, s) => { const v = x => x in VAL ? VAL[x] : null; return dial(v(s.status), v(PREV[keyOf(b, s)] || s.status), 62); };
+const counts = b => { const n = k => b.subs.filter(s => s.status === k).length; return `${n('tightening')} tightening<br>${n('easing')} easing, ${n('unclear')} unclear`; };
+const KEY = `<div class="key"><span><b style="color:var(--ease)">Left</b>: easing</span><span><b style="color:var(--unclear)">Up</b>: mixed or unclear</span><span><b style="color:var(--tight)">Right</b>: tightening</span><span>Faint needle: the last reading, if it moved</span></div>`;
+
+function mapSvg() {
+  const J = window.JAPAN, [ix, iy, iw, ih] = J.inset;
+  return `<svg class="map" viewBox="0 0 ${J.w} ${J.h}" role="img" aria-label="Map of Japan">
+    <rect class="inset" x="${ix}" y="${iy}" width="${iw}" height="${ih}" rx="6"/><text x="${ix}" y="${iy - 14}">Okinawa</text>
+    <path class="land" d="${J.okinawa}"/><path class="land" d="${J.main}"/></svg>`;
+}
+
+function renderHome() {
+  view.innerHTML = `<div class="hero"><h1>Which direction is Japan headed?</h1><p>Japan's Slow Compression <span class="draft">DRAFT</span></p></div><div class="wrap">${KEY}<div class="dials"><a class="mapbox" href="#/prefectures">${mapSvg()}<b>See all 47 prefectures</b></a>` +
+    PIECES.map((b, i) => `<a class="dial" style="grid-area:${'abcdefghij'[i]}" href="#/${b.id}">${boxDial(b)}<b>${esc(b.label)}</b><small>${counts(b)}</small></a>`).join('') +
+    `</div><p class="note">Open a compass to see the smaller ones inside it. Each needle counts its pieces with the same weight, over the last 12 months. It shows a heading, not an arrival date.</p></div>` + storyHtml();
+}
+
+function storyHtml() {
+  const S = window.STORY; if (!S) return '';
+  const name = id => { const [b, s] = findSub(id); return s ? s.label : id; };
+  const step = (id, text) => `<a class="step" href="#/${id}"><small>${esc(name(id))}</small>${esc(text)}</a>`;
+  const chain = c => `<div class="chain"><h4>${esc(c.title)}</h4><div class="flow">` + c.steps.map(([id, text, link], i) =>
+      (i ? `<span class="arrow ${link}" title="${link === 'reading' ? 'a reading, not yet measured' : 'the pages show numbers for this step'}">${link === 'reading' ? '⇢' : '→'}</span>` : '') +
+      step(id, text)).join('') + `</div></div>`;
+  const push = `<div class="pushback"><h4>What pushes back</h4><p>The other side, from the same pages. These slow the squeeze or soften it.</p>` +
+    `<div class="flow">` + S.pushesBack.map(([id, text]) => step(id, text)).join('') + `</div></div>`;
+  return `<section class="story"><h2>The story in one minute</h2>` + S.oneMinute.map(t => `<p>${esc(t)}</p>`).join('') +
+    `<h2>How the pieces connect</h2>` +
+    `<div class="arrowkey"><span><b>→</b>solid arrow = the pages show numbers for this step</span>` +
+    `<span><b class="reading">⇢</b>dotted arrow = a reading, not yet measured</span></div>` +
+    `<p class="cap">Click any step for its page.</p>` +
+    S.chains.slice(0, 2).map(chain).join('') + push + S.chains.slice(2).map(chain).join('') + `</section>`;
+}
+
+function renderBox(b) {
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › ${esc(b.label)}`;
+  view.innerHTML = `<div class="wrap"><div class="big">${boxDial(b)}<div><h2>${esc(b.label)}</h2><p>${b.line ? esc(b.line) + ' ' : ''}Open a compass to read its data.</p></div></div><div class="small">` +
+    b.subs.map(s => { const o = PREV[keyOf(b, s)];
+      return `<a class="dial" href="#/${keyOf(b, s)}">${pieceDial(b, s)}<b>${esc(s.label)}</b><small>${WORD[s.status]}${o ? `, was ${o}` : ''}</small></a>`; }).join('') + `</div></div>`;
+}
+const REGIONS = [['Hokkaido and Tohoku', 0, 7], ['Kanto', 7, 14], ['Chubu', 14, 23], ['Kansai', 23, 30], ['Chugoku and Shikoku', 30, 39], ['Kyushu and Okinawa', 39, 47]];
+const SHADE = ['#343b58', '#454270', '#574b88', '#6b56a0', '#8263b9', '#9d77d6', '#c9b0ff'];
+const NEEDLES = {
+  pop: ['Population', '%', 'change over five years', 'Shrinking faster', 'Shrinking more slowly'], aging: ['Aged 65 and over', '%', 'share of people'], working: ['Working age', '%', 'share aged 15 to 64'],
+  own: ['Own income', '%', 'share of basic needs it covers'], room: ['Income already committed', '%', 'of regular income'], debt: ['Debt payments', '%', 'share of regular budget'] };
+const SAYS = { aging: ['larger share than before', 'smaller share than before'], working: ['smaller share than before', 'larger share than before'], own: ['covers less than five years ago', 'covers more than five years ago'],
+  room: ['less room than five years ago', 'more room than five years ago'], debt: ['paying more than five years ago', 'paying less than five years ago'] };
+const says = (k, x) => x.s === 'unclear' ? 'Little change' : `${WORD[x.s]}: ` + (k === 'pop' ? (x.b > 0 ? 'growing more slowly' : x.a > 0 ? 'growth turned to loss' : x.s === 'tightening' ? 'shrinking faster' : 'shrinking more slowly') : SAYS[k][x.s === 'tightening' ? 0 : 1]);
+const prefMean = p => mean(Object.values(p.r).map(x => x.s));
+const prefDial = p => dial(prefMean(p), null, 90);
+const signs = n => n === 0 ? 'no warning signs' : n === 1 ? '1 warning sign' : `${n} warning signs`;
+const num = (x, k) => { const s = Math.abs(k === 'own' ? x * 100 : x).toFixed(1); return (x < 0 && +s ? '−' : '') + s + NEEDLES[k][1]; };
+function prefMap() {
+  const P = window.PREF, [x, y, w, h] = P.inset;
+  return `<svg class="map" viewBox="0 0 ${P.w} ${P.h}" role="group" aria-label="Map of the 47 prefectures"><a href="#/prefectures/okinawa" aria-hidden="true" tabindex="-1"><rect class="inset" style="fill:transparent" x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/><text x="${x}" y="${y - 12}">Okinawa</text></a>` +
+    P.list.map(p => `<a href="#/prefectures/${p.id}" aria-label="${p.en}, ${signs(p.fails.length)}"><path class="pref${p.id === 'okinawa' ? ' oki' : ''}" fill="${SHADE[p.fails.length]}" d="${p.d}"><title>${p.en}: ${signs(p.fails.length)}</title></path></a>`).join('') + `</svg>`;
+}
+let prefSort = 'region';
+function prefList() {
+  const L = window.PREF.list, d = p => `<a class="dial" href="#prefectures--${p.id}">${prefDial(p)}<b>${p.en}</b><small>${signs(p.fails.length)}</small></a>`;
+  if (prefSort === 'region') return REGIONS.map(([n, a, b]) => `<h3 class="region">${n}</h3><div class="tiny">${L.slice(a, b).map(d).join('')}</div>`).join('');
+  const f = prefSort === 'needle' ? (a, b) => prefMean(b) - prefMean(a) || b.fails.length - a.fails.length : (a, b) => a.fails.length - b.fails.length || prefMean(a) - prefMean(b);
+  return `<div class="tiny">${[...L].sort(f).map(d).join('')}</div>`;
+}
+function renderPrefs() {
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › Prefectures`;
+  view.innerHTML = `<div class="wrap" style="padding-top:22px"><div class="pmap">${prefMap()}<div><h2>Same country, different places</h2>
+    <p>The <b>color</b> shows where a prefecture stands now: how many of six warning signs it has.</p>
+    <div class="scale">${SHADE.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="ends"><span>none</span><span>all six</span></div>
+    <p>The <b>compass</b> shows which way it is heading. A place can stand well and still be tightening, or stand badly and be easing.</p>
+    <p style="color:var(--sub);font-size:15px">Every prefecture gets the same tests and the same cut-offs. Open one on the map or below. (F81, D72)</p></div></div>
+    <div class="sort" role="group" aria-label="Order"><button id="s-region">By region</button><button id="s-needle">Most tightening first</button><button id="s-signs">Fewest warning signs first</button></div>${KEY.replace(/<span>Faint.*?<\/span>/, '')}
+    <div id="plist"></div></div>`;
+  view.firstChild.querySelector('.pmap p:last-child').innerHTML = linkIds(view.querySelector('.pmap p:last-child').innerHTML);
+  const draw = () => { document.getElementById('plist').innerHTML = prefList(); for (const k of ['region', 'needle', 'signs']) document.getElementById('s-' + k).setAttribute('aria-pressed', prefSort === k); };
+  for (const k of ['region', 'needle', 'signs']) document.getElementById('s-' + k).onclick = () => { prefSort = k; draw(); };
+  draw();
+}
+function renderPref(p) {
+  const P = window.PREF, i = P.list.indexOf(p), go = q => `<a href="#/prefectures/${q.id}" style="color:var(--link)">${q.en}</a>`;
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › <a href="#/prefectures">Prefectures</a> › ${p.en}`;
+  const one = k => { const x = p.r[k], n = NEEDLES[k]; return `<div class="dial">${dial(VAL[x.s], null, 62)}<b>${n[0]}</b><small>${n[2]}<br><span style="color:var(--ink);font-size:15px">${num(x.a, k)} → ${num(x.b, k)}</span><br>${'y' in x ? `last year ${num(x.y, k)}, ` : ''}Japan ${num(P.nat[k].b, k)}<br><b style="font-size:14px;margin-top:4px">${says(k, x)}</b>${x.s !== 'tightening' && p.fails.includes(k === 'aging' ? 'old' : k) ? '<span style="color:#c9b0ff">but still a warning sign</span>' : ''}</small></div>`; };
+  const sg = [['pop', 'Lost 5% or more of its people in five years', num(p.r.pop.b, 'pop')], ['old', '34% or more aged 65 and over', num(p.r.aging.b, 'aging')], ['y2050', 'Projected to keep 75% or less of its 2020 population by 2050', p.y2050.toFixed(0) + '%'],
+    ['towns', 'Half or more of its towns officially depopulated', p.towns.toFixed(0) + '%'], ['own', 'Own income covers under 40% of basic needs', num(p.r.own.b, 'own')], ['room', '90% or more of regular income already committed', num(p.r.room.b, 'room')]];
+  const note = (window.PREF_NOTES || {})[p.id];
+  view.innerHTML = `<main class="page"><div class="big">${prefDial(p)}<div><h2>${p.en}</h2><p>${p.n.toLocaleString('en-US')} people in 2025. ${signs(p.fails.length).replace(/^./, c => c.toUpperCase())} of six.</p></div></div>
+    <p class="cap" style="font-size:15px">Each needle shows the change since the last reading, not whether the number is good. All six look back about five years.</p>
+    <section><h3>People: 2015–20 or 2020, then 2025</h3><div class="trio">${['pop', 'aging', 'working'].map(one).join('')}</div></section>
+    <section><h3>Money: FY2020, then FY2025</h3><div class="trio">${['own', 'room', 'debt'].map(one).join('')}</div></section>
+    <section><h3>Where it stands: six warning signs</h3><ul class="signs">${sg.map(([k, t, v]) => `<li class="${p.fails.includes(k) ? 'yes' : ''}"><span>${t} <small>(${v})</small></span><b>${p.fails.includes(k) ? 'Yes' : 'No'}</b></li>`).join('')}</ul></section>
+    ${note ? `<section><h3>What we have read here</h3>${cite(note)}</section>` : ''}
+    <section><p class="cap">${linkIds('A needle leans only if the reading moved far enough: half a point for population pace, working age and debt payments, one point for age 65 and over, own income and committed income. The population needle compares the pace of 2020–25 with 2015–20. The money needles compare FY2025 with FY2020, a pandemic year, so some of the easing in committed income is recovery. The 2050 projection and the list of depopulated towns come from secondary copies of official data. (D72, F81)')}</p>
+    <p>${i ? '← ' + go(P.list[i - 1]) : ''}${i && i < 46 ? ' · ' : ''}${i < 46 ? go(P.list[i + 1]) + ' →' : ''}</p></section></main>`;
+}
+
+function findSub(id) {
+  for (const b of PIECES) for (const s of b.subs) if (keyOf(b, s) === id) return [b, s];
+  return [null, null];
+}
+
+function renderSub(b, s) {
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › <a href="#/${b.id}">${esc(b.label)}</a> › ${esc(s.label)}`;
+  const p = window.PAGES[keyOf(b, s)];
+  const ph = t => `<p class="placeholder">${t}</p>`;
+  const statusWord = WORD[s.status];
+  let html = `<main class="page"><div class="big">${pieceDial(b, s)}<h2>${esc(s.label)}</h2></div>
+    <div class="status-line"><i class="dot s-${s.status}"></i>${statusWord}${s.status !== 'notset' && window.STATUS_AS_OF ? ` <span class="asof">(last 12 months, as of ${esc(p && p.status_as_of || window.STATUS_AS_OF)})</span>` : ''}${p && p.status_note ? ' · ' + linkIds(esc(p.status_note)) : ''}${p && p.draft ? ' <span class="draft">DRAFT</span>' : ''}${p && p.sources ? ` <span class="srcs">sources: ${linkIds(p.sources.map(esc).join(', '))}</span>` : ''}</div>`;
+  html += `<section><h3>The trend</h3>${p && p.trend ? cite(p.trend) : ph('Not filled yet.')}</section>`;
+  html += `<section><h3>The data</h3>${p && p.data ? cite(p.data) : ph('Not filled yet.')}</section>`;
+  const aff = (p && p.affects || []).map(id => { const [ab, as] = findSub(id);
+    return ab ? `<a href="#/${id}">${esc(as.label)} <small style="color:var(--sub)">· ${esc(ab.label)}</small></a>` : ''; }).join('');
+  html += `<section class="affects"><h3>What it affects</h3>${aff || ph('Not filled yet.')}</section>`;
+  html += `<section><h3>Commentary</h3><div class="commentary">${p && p.commentary ? cite(p.commentary) : ph('Not filled yet.')}</div></section>`;
+  view.innerHTML = html + `</main>`;
+  window.scrollTo(0, 0);
+}
+const ID_RE = /(?<![\w\/.-])([FMHDPR]\d{1,3})(?![\w.-])/g;
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function srcDate(v) {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(v.date || ''); if (!m) return '';
+  const mon = MON[+m[2] - 1], out = m[3] ? `${mon} ${+m[3]}, ${m[1]}` : `${mon} ${m[1]}`;
+  return (v.title.includes(m[1]) && v.title.includes(mon)) ? '' : out;
+}
+function srcShort(v) {
+  let t = v.title.replace(/\.$/, '');
+  if (t.length > 130) t = t.slice(0, 130).replace(/\s+\S*$/, '') + '…';
+  const d = srcDate(v); return d ? `${t} (${d})` : t;
+}
+function srcTip(v) { const d = srcDate(v); return v.title + (d ? ` (${d})` : ''); }
+function linkIds(html) {
+  return html.replace(ID_RE, (m, id) => { const v = (window.SOURCES || {})[id];
+    return v ? `<a class="sid" href="#/sources/${id}" title="${esc(srcTip(v))}">${id}</a>` : m; });
+}
+function cite(html) {
+  const S = window.SOURCES || {}, ids = [];
+  html.replace(/<[^>]*>/g, ' ').replace(ID_RE, (m, id) => { if (S[id] && !ids.includes(id)) ids.push(id); return m; });
+  if (!ids.length) return html;
+  return linkIds(html) + `<ul class="notes">` + ids.map(id => `<li><a href="#/sources/${id}">${id}</a>${esc(srcShort(S[id]))}</li>`).join('') + `</ul>`;
+}
+
+function renderSources(focus) {
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › Sources`;
+  const S = window.SOURCES || {};
+  view.innerHTML = `<main class="page"><h2>Sources</h2>
+    <p class="cap">Every number on this site carries a source id like (H44). This list gives each source's
+    publisher and title, release date, and a link where one is public.</p>` +
+    Object.entries(S).map(([id, v]) => `<div class="src${id === focus ? ' focus' : ''}" id="src-${id}">
+      <b>${id}</b> ${esc(v.title)}${v.date ? ` <span class="cap">· ${esc(v.date)}</span>` : ''}
+      ${v.url ? `<br><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url.replace(/^https?:\/\//, '').slice(0, 80))}</a>` : ''}</div>`).join('') + `</main>`;
+  const el = focus && document.getElementById('src-' + focus);
+  if (el) el.scrollIntoView({ block: 'center' }); else window.scrollTo(0, 0);
+}
+
+function loadPage(key, done) {
+  if (PAGES[key]) return done();
+  const sc = document.createElement('script');
+  sc.src = `pieces/${key}.js`; sc.onload = sc.onerror = done;
+  document.head.appendChild(sc);
+}
+function shareable() {
+  document.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', '#' + (a.getAttribute('href').slice(2).replace('/', '--') || 'home')));
+}
+function route() {
+  const here = location.hash, parts = here.replace(/^#\/?/, '').split(/\/|--/).filter(Boolean);
+  document.body.className = '';
+  const b = PIECES.find(x => x.id === parts[0]), [sb, s] = findSub(parts.join('/'));
+  const pf = parts[0] === 'prefectures' && window.PREF.list.find(p => p.id === parts[1]);
+  if (parts[0] === 'sources') renderSources(parts[1]);
+  else if (pf) { renderPref(pf); window.scrollTo(0, 0); }
+  else if (parts[0] === 'prefectures') { renderPrefs(); window.scrollTo(0, 0); }
+  else if (s) loadPage(keyOf(sb, s), () => { if (location.hash === here) { renderSub(sb, s); shareable(); } });
+  else if (b) { renderBox(b); window.scrollTo(0, 0); }
+  else { document.body.className = 'home'; renderHome(); window.scrollTo(0, 0); }
+  shareable();
+}
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>

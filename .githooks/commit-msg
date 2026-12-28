@@ -1,0 +1,4 @@
+#!/bin/sh
+# Keep private words and privilege-setup talk out of public commit messages (natto-dots/bin/public-guard).
+command -v public-guard >/dev/null 2>&1 || exit 0
+exec public-guard --msg "$1"

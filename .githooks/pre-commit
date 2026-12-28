@@ -1,0 +1,12 @@
+#!/bin/sh
+# Checks before each commit. The scripts come from natto-dots/bin (deployed to ~/.local/bin):
+#   git-checks    config syntax (shellcheck, python, json/jsonc/toml, sway -C)
+#   public-guard  secrets, credential files, private words (this repo is public)
+# Skip once (you know better): git commit --no-verify
+for c in git-checks public-guard; do
+    if command -v "$c" >/dev/null 2>&1; then
+        "$c" || exit 1
+    else
+        echo "pre-commit: $c not installed, skipped" >&2
+    fi
+done

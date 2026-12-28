@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">An hour of work: Japan's gap with the US has grown</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Output per hour worked, US dollars, adjusted for each country's price level</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$0</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="501.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$25</text>
+<line x1="110" y1="408.0" x2="970" y2="408.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="415.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$50</text>
+<line x1="110" y1="322.0" x2="970" y2="322.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="329.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$75</text>
+<line x1="110" y1="236.0" x2="970" y2="236.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="243.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$100</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">$125</text>
+<text x="167.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2011</text>
+<text x="282.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2013</text>
+<text x="396.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2015</text>
+<text x="511.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2017</text>
+<text x="626.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2019</text>
+<text x="740.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2021</text>
+<text x="855.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2023</text>
+<text x="970.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2025</text>
+<polyline points="110.0,371.5 167.3,367.8 224.7,362.6 282.0,357.8 339.3,352.3 396.7,347.5 454.0,343.7 511.3,336.8 568.7,328.5 626.0,319.9 683.3,304.5 740.7,286.9 798.0,267.6 855.3,251.1 912.7,235.7 970.0,219.5" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="219.5" r="5.5" fill="#8f95ab"/>
+<polyline points="110.0,416.3 167.3,413.5 224.7,409.4 282.0,403.2 339.3,399.1 396.7,394.9 454.0,389.8 511.3,383.2 568.7,376.7 626.0,367.8 683.3,361.6 740.7,353.0 798.0,333.7 855.3,322.7 912.7,312.7 970.0,303.8" fill="none" stroke="#bb9af7" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="303.8" r="5.5" fill="#bb9af7"/>
+<polyline points="110.0,441.7 167.3,437.9 224.7,432.8 282.0,425.2 339.3,424.2 396.7,418.0 454.0,420.0 511.3,417.6 568.7,415.2 626.0,410.8 683.3,406.3 740.7,398.7 798.0,387.7 855.3,376.0 912.7,371.5 970.0,365.0" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="365.0" r="7" fill="#7dcfff"/>
+<text x="988.0" y="217.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="normal">United States</text>
+<text x="988.0" y="241.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="bold">$104.8</text>
+<text x="988.0" y="301.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="normal">OECD average</text>
+<text x="988.0" y="325.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="bold">$80.3</text>
+<text x="988.0" y="363.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Japan</text>
+<text x="988.0" y="387.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">$62.5</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: Japan Productivity Center, Dec 2026, from OECD data (H98). Not adjusted for inflation over time.</text>
+</svg>

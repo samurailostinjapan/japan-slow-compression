@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Weak auctions come as one-day spikes; the worst was May 2025</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Auction "tail" in basis points (higher = weaker bottom bids), every 10/20/30-year auction, Jan 2024 – Dec 2026</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0bp</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="501.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">2bp</text>
+<line x1="110" y1="408.0" x2="970" y2="408.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="415.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">4bp</text>
+<line x1="110" y1="322.0" x2="970" y2="322.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="329.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">6bp</text>
+<line x1="110" y1="236.0" x2="970" y2="236.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="243.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">8bp</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">10bp</text>
+<text x="110.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Jan 2024</text>
+<text x="232.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Jun 2024</text>
+<text x="355.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Nov 2024</text>
+<text x="478.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Apr 2025</text>
+<text x="601.4" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Sep 2025</text>
+<text x="724.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Feb 2026</text>
+<text x="847.1" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Jul 2026</text>
+<text x="970.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Dec 2026</text>
+<line x1="478.6" y1="144" x2="478.6" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="478.6" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Cut</text>
+<line x1="552.3" y1="144" x2="552.3" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="552.3" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Cut</text>
+<line x1="773.4" y1="144" x2="773.4" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="773.4" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Cut</text>
+<polyline points="110.0,494.0 134.6,541.3 159.1,494.0 183.7,549.9 208.3,511.2 232.9,558.5 257.4,562.8 282.0,537.0 306.6,537.0 331.2,558.5 355.7,541.3 380.3,549.9 404.8,575.7 429.4,562.8 454.0,545.6 478.6,395.1 503.1,494.0 527.7,433.8 552.3,498.3 576.9,537.0 601.4,524.1 626.0,532.7 650.6,506.9 675.2,549.9 699.7,537.0 724.3,545.6 748.8,545.6 773.4,524.1 798.0,511.2 822.6,459.6 847.1,567.1 871.7,515.5 896.3,489.7 920.9,528.4 945.4,476.8 970.0,524.1" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="524.1" r="5.5" fill="#8f95ab"/>
+<polyline points="110.0,511.2 134.6,567.1 159.1,468.2 183.7,468.2 208.3,545.6 232.9,554.2 257.4,562.8 282.0,532.7 306.6,524.1 331.2,494.0 355.7,541.3 380.3,562.8 404.8,571.4 429.4,412.3 454.0,511.2 478.6,472.5 503.1,205.9 527.7,489.7 552.3,519.8 576.9,537.0 601.4,545.6 626.0,537.0 650.6,476.8 675.2,567.1 699.7,489.7 724.3,532.7 748.8,558.5 773.4,571.4 798.0,562.8 822.6,485.4 847.1,580.0 871.7,515.5 896.3,524.1 920.9,554.2 945.4,468.2 970.0,498.3" fill="none" stroke="#bb9af7" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="498.3" r="5.5" fill="#bb9af7"/>
+<polyline points="110.0,524.1 134.6,549.9 159.1,562.8 183.7,571.4 208.3,558.5 232.9,567.1 257.4,571.4 282.0,343.5 306.6,537.0 331.2,571.4 355.7,558.5 380.3,558.5 404.8,575.7 429.4,567.1 454.0,472.5 478.6,524.1 503.1,494.0 527.7,575.7 552.3,562.8 576.9,506.9 601.4,549.9 626.0,485.4 650.6,511.2 675.2,558.5 699.7,554.2 724.3,549.9 748.8,549.9 773.4,386.5 798.0,562.8 822.6,549.9 847.1,468.2 871.7,322.0 896.3,511.2 920.9,571.4 945.4,442.4 970.0,502.6" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="502.6" r="7" fill="#7dcfff"/>
+<text x="988.0" y="472.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="normal">20-year</text>
+<text x="988.0" y="496.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="bold">1.9bp</text>
+<text x="988.0" y="520.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">10-year</text>
+<text x="988.0" y="544.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">1.8bp</text>
+<text x="988.0" y="568.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="normal">30-year</text>
+<text x="988.0" y="592.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="bold">1.3bp</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF auction results (MOF M91). "Cut" = MOF made the 20y and/or 30y auctions smaller. No auction failed</text>
+</svg>

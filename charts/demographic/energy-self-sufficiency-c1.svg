@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Japan makes about a sixth of its own energy</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Energy self-sufficiency, %, FY1990–FY2025 (FY2025 preliminary). Nuclear counted as domestic</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0%</text>
+<line x1="110" y1="472.5" x2="970" y2="472.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="479.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">10%</text>
+<line x1="110" y1="365.0" x2="970" y2="365.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="372.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">20%</text>
+<line x1="110" y1="257.5" x2="970" y2="257.5" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="264.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">30%</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">40%</text>
+<text x="159.1" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">1992</text>
+<text x="232.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">1995</text>
+<text x="306.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">1998</text>
+<text x="380.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2001</text>
+<text x="454.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2004</text>
+<text x="527.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2007</text>
+<text x="601.4" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2010</text>
+<text x="675.1" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2013</text>
+<text x="748.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2016</text>
+<text x="822.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2019</text>
+<text x="896.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2022</text>
+<text x="970.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="110" y1="257.5" x2="970" y2="257.5" stroke="#d5dcf7" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="118.0" y="247.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="start" font-weight="normal">FY2040 outlook 30–40% (government plan)</text>
+<line x1="699.7" y1="144" x2="699.7" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="699.7" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">FY2014 low, no reactors</text>
+<line x1="970.0" y1="144" x2="970.0" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="970.0" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Prelim.</text>
+<polyline points="110.0,527.3 134.6,525.2 159.1,530.5 183.7,528.4 208.3,537.0 232.9,533.8 257.4,533.8 282.0,533.8 306.6,534.9 331.1,535.9 355.7,538.1 380.3,538.1 404.9,537.0 429.4,532.7 454.0,533.8 478.6,533.8 503.1,530.5 527.7,531.6 552.3,529.5 576.9,526.2 601.4,524.1 626.0,518.7 650.6,518.7 675.1,516.6 699.7,512.3 724.3,508.0 748.9,505.8 773.4,500.4 798.0,497.2 822.6,494.0 847.1,487.6 871.7,486.5 896.3,484.3 920.9,477.9 945.4,474.6 970.0,474.6" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="474.6" r="5.5" fill="#8f95ab"/>
+<polyline points="110.0,397.2 134.6,389.7 159.1,391.9 183.7,374.7 208.3,379.0 232.9,367.1 257.4,365.0 282.0,357.5 306.6,347.8 331.1,360.7 355.7,362.9 380.3,361.8 404.9,373.6 429.4,399.4 454.0,382.2 478.6,369.3 503.1,367.1 527.7,387.6 552.3,383.3 576.9,361.8 601.4,362.9 626.0,456.4 650.6,509.1 675.1,511.2 699.7,512.3 724.3,501.5 748.9,494.0 773.4,478.9 798.0,454.2 822.6,449.9 847.1,459.6 871.7,437.0 896.3,444.6 920.9,416.6 945.4,404.8 970.0,401.5" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="401.5" r="7" fill="#7dcfff"/>
+<text x="988.0" y="399.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Self-sufficiency</text>
+<text x="988.0" y="423.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">16.6%</text>
+<text x="988.0" y="472.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="normal">Without nuclear</text>
+<text x="988.0" y="496.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="start" font-weight="bold">9.8%</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: ANRE energy statistics, Dec 2026 (D56); 7th Strategic Energy Plan (D60)</text>
+</svg>

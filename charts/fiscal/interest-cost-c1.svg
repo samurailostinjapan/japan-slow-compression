@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Interest paid sat below budget; now the bill climbs</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Interest only, trillion yen. Paid to FY2025; first budget to FY2027 (draft); MOF projection from Feb 2026</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥0T</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="501.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥5T</text>
+<line x1="110" y1="408.0" x2="970" y2="408.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="415.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥10T</text>
+<line x1="110" y1="322.0" x2="970" y2="322.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="329.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥15T</text>
+<line x1="110" y1="236.0" x2="970" y2="236.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="243.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥20T</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥25T</text>
+<text x="110.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2015</text>
+<text x="232.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2017</text>
+<text x="355.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2019</text>
+<text x="478.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2021</text>
+<text x="601.4" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2023</text>
+<text x="724.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2025</text>
+<text x="847.1" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027</text>
+<text x="970.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2029</text>
+<polyline points="110.0,405.9 171.4,410.2 232.9,423.0 294.3,425.2 355.7,428.3 417.1,435.7 478.6,433.8 540.0,438.1 601.4,434.3 662.9,413.3 724.3,399.1 785.7,355.7 847.1,306.5" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="847.1" cy="306.5" r="5.5" fill="#8f95ab"/>
+<text x="835.1" y="268.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="normal">Budget</text>
+<text x="835.1" y="292.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="bold">¥15.9T</text>
+<polyline points="847.1,313.4 908.6,261.8 970.0,208.5" fill="none" stroke="#bb9af7" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="208.5" r="5.5" fill="#bb9af7"/>
+<polyline points="110.0,437.2 171.4,439.0 232.9,444.1 294.3,445.8 355.7,449.3 417.1,452.7 478.6,456.2 540.0,457.9 601.4,452.7 662.9,444.1 724.3,423.5" fill="none" stroke="#f7768e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="724.3" cy="423.5" r="7" fill="#f7768e"/>
+<text x="712.3" y="385.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#f7768e" text-anchor="end" font-weight="bold">Actually paid</text>
+<text x="712.3" y="409.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#f7768e" text-anchor="end" font-weight="bold">¥9.1T</text>
+<text x="988.0" y="206.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="normal">MOF projection</text>
+<text x="988.0" y="230.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#bb9af7" text-anchor="start" font-weight="bold">¥21.6T</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF budgets and settled accounts (F65); FY2027 draft (F74); MOF future-year estimates, Feb 2026 (F34)</text>
+</svg>
