@@ -1,7 +1,7 @@
 PAGES["political/2028-election"] = {
   draft: true,
   sources: ["P18", "P19", "P29", "P21", "P14", "P31", "P32", "F25", "P30", "P05", "P09"],
-  status_note: "In the latest real vote the LDP fell from 41 to 27 of 62 seats in the Ibaraki assembly on December 13, 2026 (P29), while the coalition is still 5 short in the upper house (119 of 246, P19) and Jiji disapproval passed 30% (30.9%, P30).",
+  status_note: "In the latest real vote the LDP won 27 of 62 seats in the Ibaraki assembly on December 13, 2026, against 35 on election night in 2022 (P29), while the coalition is still 5 short in the upper house (119 of 246, P19) and Jiji disapproval passed 30% (30.9%, P30).",
 
   trend: `
     <p><b>The next big test, about a year and a half away.</b> The upper house votes in summer 2028,
@@ -9,10 +9,10 @@ PAGES["political/2028-election"] = {
     Several other big decisions land in the same months.</p>`,
 
   data: `
-    <img src="charts/political/2028-election-c1.svg" alt="LDP seats in the Ibaraki assembly fell from 41 to 27">
-    <p class="cap">An early local signal, not a national one. Jiji Press (P29).</p>
-    <p><b>Ibaraki, December 13, 2026:</b> the LDP fell from 41 to 27 of 62 prefectural-assembly seats,
-    below a majority. Sanseito won its first 2 seats there. (P29)</p>
+    <img src="charts/political/2028-election-c1.svg" alt="LDP seats won in the Ibaraki assembly: 35 in 2022, 27 in 2026">
+    <p class="cap">Seats won on election night. An early local signal, not a national one. (P29)</p>
+    <p><b>Ibaraki, December 13, 2026:</b> the LDP won 27 of 62 prefectural-assembly seats,
+    below a majority. It won 35 in 2022 and held 41 just before this vote. Independents won 23, and some may join the LDP group. Sanseito won its first 2 seats there. (P29)</p>
     <p><b>Starting position:</b> the ruling coalition holds 119 of 246 upper-house seats; a majority
     is 124, so it starts 5 short. (P19)</p>
     <p><b>Around the same time:</b> the BOJ governor's term ends in April 2028 (P31); the food tax is
@@ -35,11 +35,13 @@ PAGES["political/2028-election"] = {
     (P21)</p>
 
     <h4>Ibaraki: an early local reading</h4>
-    <p>In a conservative prefecture north of Tokyo, the LDP lost its own assembly majority: 10 of its 37
-    candidates lost. Sanseito, a newer party that gained ground in the July 2025 upper-house election, won 2 of the 3 races it entered. (P29) Parties sent senior officials, treating it as a warm-up for the April 2027 unified
+    <p>In a conservative prefecture northeast of Tokyo, the LDP won fewer than half the assembly seats: 10 of its 37
+    candidates lost, to independents or to each other. The main opposition gained nothing. Sanseito, a newer party that gained ground in the July 2025 upper-house election, won 2 of the 3 races it entered. (P29) Parties sent senior officials, treating it as a warm-up for the April 2027 unified
     local elections, when most of Japan's local assemblies and mayors are chosen on the same days. (P29)
     The vote came the day before the food-tax cut passed, so it shows the mood before the relief.
-    One local result is not a national trend.</p>
+    One local result is not a national trend. In December 2022 the LDP also lost 10 people here, and
+    four months later it still won more than half of all prefectural seats decided across Japan. (P29) Ibaraki is
+    partly Tokyo commuter country, so it says little about the deep countryside.</p>
 
     <h4>What works for the government</h4>
     <p>The other side is strong. The February 2026 landslide gave the LDP 316 of 465 lower-house seats
@@ -73,7 +75,8 @@ PAGES["political/2028-election"] = {
     pressure on the food-tax restoration and, through the governor's appointment, the BOJ.</p>
 
     <h4>What to watch</h4>
-    <p>The April 2027 unified local elections. The LDP leadership vote in September 2027. Whether a third
+    <p>The unified local elections on April 11, 2027, and above all the prefectures that are shrinking fast and
+    have long been LDP ground. The LDP leadership vote in September 2027. Whether a third
     party joins before summer 2028. And whether restoring the food tax becomes a campaign issue, or stays
     on schedule.</p>`
 };

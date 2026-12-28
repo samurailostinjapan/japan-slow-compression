@@ -1282,7 +1282,7 @@ window.SOURCES = {
 "P29": {
 "title": "Jiji, Dec 14, 2026: Ibaraki prefectural assembly election: LDP falls from 41 to 27 of 62 seats (10 of 37 candidates lose); Sanseito wins its first 2 seats; turnout 39.69%, second-lowest on record",
 "date": "2026-12-14",
-"url": ""
+"url": "https://seijiyama.jp/article/news/el20221212-39.html"
 },
 "P30": {
 "title": "Jiji, Dec 17, 2026: cabinet approval 43.2% (flat), disapproval 30.9% (first time over 30%); 54.1% see the food-tax cut as ineffective; 49.8% oppose ¥10M per third child; women harsher than men on the PM's makeup costs",
