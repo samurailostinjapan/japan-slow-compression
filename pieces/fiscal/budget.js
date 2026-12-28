@@ -32,8 +32,8 @@ PAGES["fiscal/budget"] = {
     <p>Every August, each ministry sends the Finance Ministry its wish list. The Finance Ministry trims it,
     and a draft comes out in late December. During the year, "extra budgets" (supplementary budgets) are
     often added on top, usually in autumn. For FY2027 the ministries asked for ¥143.07T, (F21) and the draft came out higher, at ¥151.66T. (F74)
-    Asks are usually trimmed. This time some of the biggest had been sent in with no amount, and the draft filled
-    them in. (F21)</p>
+    Requests are usually trimmed, but this time some of the biggest had been sent in with no amount, and the
+    draft filled them in. (F21)</p>
 
     <h4>Why the total is so big</h4>
     <p>Part of it is a change of habit. The Foreign Ministry asked for 48.9% more, because it moved money
@@ -52,7 +52,7 @@ PAGES["fiscal/budget"] = {
     <h4>The extra budget that wasn't going to happen</h4>
     <p>In September the government said the reserves would cover disasters, so no second extra budget was
     needed. (F05) As the reserves emptied, the extra budget came back: on November 24 the prime minister
-    ordered one. (F29) It came to ¥14.1T: ¥2.0T for a new Middle East reserve, ¥1.66T for fuel prices, ¥3.68T moved
+    ordered one. (F29) It came to ¥14.1T, including ¥2.0T for a new Middle East reserve, ¥1.66T for fuel prices, ¥3.68T moved
     into a defense fund, ¥4.28T for local governments and ¥1.30T to repay debt. It was paid for with
     higher tax and last year's surplus. (F73) The government's private advisers also asked it to be ready to "swiftly review"
     policy, which usually reads as room to spend more. (F40)</p>
@@ -66,8 +66,7 @@ PAGES["fiscal/budget"] = {
     years; it does not make it smaller.</p>
 
     <h4>The other side</h4>
-    <p>Tax keeps beating the plan. From FY2021 to FY2025 the money that came in beat the first estimate every
-    year (measured). (F32) That windfall is what has paid for extra budgets so far, so a bigger first
+    <p>From FY2021 to FY2025, tax came in above the first estimate every year (measured). (F32) That windfall is what has paid for extra budgets so far, so a bigger first
     budget is not the same as a bigger hole (a reading). The draft also counts on that: it expects ¥99.76T of tax, against ¥94.1T now
     expected for FY2026. (F74)</p>
 
@@ -75,8 +74,8 @@ PAGES["fiscal/budget"] = {
     <p>The headline total matters less than what is left after fixed costs. Interest is the cost that grows:
     ¥13.04T in this year's first budget, ¥15.90T in the draft, (F74) and ¥21.6T by FY2029 on the
     Finance Ministry's February path. (F34) One reading is that the budget becomes truly hard when
-    interest and social security together take most of the tax. Then schools, roads and defense have to be
-    paid for by harder choices.</p>
+    interest and social security together take most of the tax. Paying for schools, roads and defense then
+    means harder choices.</p>
 
     <h4>Where it pushes next</h4>
     <p>More borrowing: ¥39.51T of new bonds, against ¥29.58T in this year's first budget. (F74) Fewer choices in

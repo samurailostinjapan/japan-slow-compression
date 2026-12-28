@@ -1,6 +1,6 @@
 PAGES["jgb/bond-yields"] = {
   draft: true,
-  sources: ["M90", "M05", "M06", "F21", "M29", "M46", "M85", "M82", "M77", "F09", "F14", "F34", "M49"],
+  sources: ["M90", "M05", "M06", "F21", "M29", "M46", "M85", "M82", "M77", "F09", "F14", "F34", "F74", "M49"],
   status_note: "Over the past year the 10-year yield rose from 2.066% to 2.733% and the 30-year from 3.354% to 3.953% (month-end Dec 2025 to the Dec 18, 2026 close), even after the 10-year eased back from its 3.111% peak on Oct 7 (M90).",
 
   trend: `
@@ -22,7 +22,8 @@ PAGES["jgb/bond-yields"] = {
     <p><b>High and low:</b> 3.111% on October 7, 2026 was the highest close in these years; the lowest
     was −0.297% on July 27, 2016. In 2026 so far it has averaged 2.624%, against 0.715% in 2013. (M90)</p>
     <p><b>What the government planned on:</b> for this fiscal year, MOF assumed a 10-year rate of 2.3%
-    back in 2024. By 2026 it used 3.0%, and for next year's budget request 3.8%. (F34, F14)</p>
+    back in 2024. By 2026 it used 3.0%, for next year's budget request 3.8%, and in the draft a
+    reported 3.9%. (F34, F14, F74)</p>
     <p><b>The 30-year:</b> a record of about 4.2% in October; 3.953% at the close on December 18. (F09, M90)</p>
     <p class="cap">Two numbers for the peak: a press report puts the 10-year high at 3.115% in September
     (M82); MOF's daily closes give 3.111% on October 7 (M46). The first is likely a high during the day,
@@ -32,11 +33,11 @@ PAGES["jgb/bond-yields"] = {
             "monetary/boj-rate", "jgb/auctions", "jgb/foreign-buyers"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>The 10-year yield is what the state pays to borrow for ten years, now a little
-    under 3% a year after years near zero. (M90) A bond yield is the yearly return a buyer gets for lending to the government at today's price.
-    When bond prices fall, yields rise. The 10-year yield is Japan's main long-term rate: fixed
-    mortgages and company loans tend to follow it. Moves are often counted in "basis points": one
+    <h4>What the state pays to borrow</h4>
+    <p>A bond yield is the yearly return a buyer gets for lending to the government at today's price.
+    When bond prices fall, yields rise. The 10-year yield is Japan's main long-term rate: fixed mortgages
+    and company loans tend to follow it. For the state, the 10-year yield is the price of borrowing for ten years, now a
+    little under 3% a year after years near zero. (M90) Moves are often counted in "basis points": one
     basis point is a hundredth of a percentage point. (M46)</p>
 
     <h4>The climb to 3%</h4>
@@ -57,9 +58,9 @@ PAGES["jgb/bond-yields"] = {
     its rate to 1.5% on December 18, long yields barely moved. The hike was expected. (M85)</p>
 
     <h4>What the government planned on</h4>
-    <p>The rate MOF plans on has moved up twice in two years. The 3.8% used for next year's
-    request is a cushion set above the market, so the budget line is likely higher than the interest
-    that will actually be paid. (F14)</p>
+    <p>The rate MOF plans on keeps moving up. The 3.8% used for next year's request, now a reported 3.9% in
+    the draft, is a cushion set above the market, so the budget line is likely higher than the interest
+    that will actually be paid. (F14, F74)</p>
 
     <h4>Why higher yields arrive slowly</h4>
     <p>A higher yield applies only to new bonds. Old bonds with low rates are replaced a slice at a
@@ -69,9 +70,9 @@ PAGES["jgb/bond-yields"] = {
     FY2029: from about one yen in six of tax revenue to more than one in five. (F34)</p>
 
     <h4>What pushes the other way</h4>
-    <p>There is still demand. Foreign investors bought a record net ¥17.3 trillion of long-term
-    Japanese bonds in the year to December 5. (M82) Even so, Japan's 10-year still pays about half the
-    US rate. (M77) And the yield has fallen back from its high instead of climbing step by step.</p>
+    <p>Foreign investors bought a record net ¥17.3 trillion of long-term Japanese bonds in the year to
+    December 5, so there is still demand. (M82) Even so, Japan's 10-year still pays about half the US
+    rate. (M77) And the yield has fallen back from its high instead of climbing step by step.</p>
 
     <h4>Where it pushes next</h4>
     <p><b>The budget (in MOF's own numbers).</b> Each year more cheap old debt is replaced at today's rates,

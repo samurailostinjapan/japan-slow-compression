@@ -26,7 +26,7 @@ PAGES["household/power-subsidies"] = {
             "demographic/energy-self-sufficiency", "household/fuel-subsidies", "political/approval"],
 
   commentary: `
-    <h4>What the support is</h4>
+    <h4>A discount on each unit</h4>
     <p>The government pays power and gas companies to take a set amount off each unit on the bill.
     For electricity it is ¥1.0 per kilowatt-hour (the unit on your meter) for December use, and ¥4.5
     for January and February. For a home using 260 kilowatt-hours a month, January's discount comes to
@@ -50,7 +50,7 @@ PAGES["household/power-subsidies"] = {
     a further delay. (H68) November's imported crude hit a record price in yen. By the same formula, that feeds
     bills from about February to April 2027, while support is still on. (H68, H72)</p>
 
-    <h4>The money behind it</h4>
+    <h4>Paying for March</h4>
     <p>With ¥84 billion left in the Middle East reserve (F38), March is not yet paid for. A March at
     January–February strength would cost roughly ¥235 billion, by a rough estimate, about three times
     what is left. The options are a smaller March, the general reserve normally kept for disasters,

@@ -186,7 +186,7 @@ function mapSvg() {
 function renderHome() {
   view.innerHTML = `<div class="hero"><h1>Which direction is Japan headed?</h1><p>Japan's Slow Compression <span class="draft">DRAFT</span></p></div><div class="wrap">${KEY}<div class="dials"><a class="mapbox" href="#/prefectures">${mapSvg()}<b>See all 47 prefectures</b></a>` +
     PIECES.map((b, i) => `<a class="dial" style="grid-area:${'abcdefghij'[i]}" href="#/${b.id}">${boxDial(b)}<b>${esc(b.label)}</b><small>${counts(b)}</small></a>`).join('') +
-    `</div><p class="note">Open a compass to see the smaller ones inside it. Each needle counts its pieces with the same weight, over the last 12 months. It shows a heading, not an arrival date.</p></div>` + storyHtml();
+    `</div><p class="note">Open a compass to see the smaller ones inside it. Each needle gives all its pieces the same weight and covers the last 12 months. It shows which way things are heading, not when they will get there.</p></div>` + storyHtml();
 }
 
 function storyHtml() {
@@ -196,7 +196,7 @@ function storyHtml() {
   const chain = c => `<div class="chain"><h4>${esc(c.title)}</h4><div class="flow">` + c.steps.map(([id, text, link], i) =>
       (i ? `<span class="arrow ${link}" title="${link === 'reading' ? 'a reading, not yet measured' : 'the pages show numbers for this step'}">${link === 'reading' ? '⇢' : '→'}</span>` : '') +
       step(id, text)).join('') + `</div></div>`;
-  const push = `<div class="pushback"><h4>What pushes back</h4><p>The other side, from the same pages. These slow the squeeze or soften it.</p>` +
+  const push = `<div class="pushback"><h4>What pushes back</h4><p>The same pages also show the other side: things that slow the squeeze or soften it.</p>` +
     `<div class="flow">` + S.pushesBack.map(([id, text]) => step(id, text)).join('') + `</div></div>`;
   return `<section class="story"><h2>The story in one minute</h2>` + S.oneMinute.map(t => `<p>${esc(t)}</p>`).join('') +
     `<h2>How the pieces connect</h2>` +
@@ -241,7 +241,7 @@ function renderPrefs() {
   view.innerHTML = `<div class="wrap" style="padding-top:22px"><div class="pmap">${prefMap()}<div><h2>Same country, different places</h2>
     <p>The <b>color</b> shows where a prefecture stands now: how many of six warning signs it has.</p>
     <div class="scale">${SHADE.map(c => `<i style="background:${c}"></i>`).join('')}</div><div class="ends"><span>none</span><span>all six</span></div>
-    <p>The <b>compass</b> shows which way it is heading. A place can stand well and still be tightening, or stand badly and be easing.</p>
+    <p>The <b>compass</b> shows which way it is heading. A place can be in good shape and still be tightening, or in bad shape and easing.</p>
     <p style="color:var(--sub);font-size:15px">Every prefecture gets the same tests and the same cut-offs. Open one on the map or below. (F81, D72)</p></div></div>
     <div class="sort" role="group" aria-label="Order"><button id="s-region">By region</button><button id="s-needle">Most tightening first</button><button id="s-signs">Fewest warning signs first</button></div>${KEY.replace(/<span>Faint.*?<\/span>/, '')}
     <div id="plist"></div></div>`;
@@ -257,7 +257,7 @@ function renderPref(p) {
   const sg = [['pop', 'Lost 5% or more of its people in five years', num(p.r.pop.b, 'pop')], ['old', '34% or more aged 65 and over', num(p.r.aging.b, 'aging')], ['y2050', 'Projected to keep 75% or less of its 2020 population by 2050', p.y2050.toFixed(0) + '%'],
     ['towns', 'Half or more of its towns officially depopulated', p.towns.toFixed(0) + '%'], ['own', 'Own income covers under 40% of basic needs', num(p.r.own.b, 'own')], ['room', '90% or more of regular income already committed', num(p.r.room.b, 'room')]];
   const note = (window.PREF_NOTES || {})[p.id];
-  view.innerHTML = `<main class="page"><div class="big">${prefDial(p)}<div><h2>${p.en}</h2><p>${p.n.toLocaleString('en-US')} people in 2025. ${signs(p.fails.length).replace(/^./, c => c.toUpperCase())} of six.</p></div></div>
+  view.innerHTML = `<main class="page"><div class="big">${prefDial(p)}<div><h2>${p.en}</h2><p>${p.n.toLocaleString('en-US')} people in 2025. ${signs(p.fails.length).replace(/^./, c => c.toUpperCase())} out of six.</p></div></div>
     <p class="cap" style="font-size:15px">Each needle shows the change since the last reading, not whether the number is good. All six look back about five years.</p>
     <section><h3>People: 2015–20 or 2020, then 2025</h3><div class="trio">${['pop', 'aging', 'working'].map(one).join('')}</div></section>
     <section><h3>Money: FY2020, then FY2025</h3><div class="trio">${['own', 'room', 'debt'].map(one).join('')}</div></section>

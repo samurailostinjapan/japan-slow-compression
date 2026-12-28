@@ -1,9 +1,9 @@
 window.STORY = {
   oneMinute: [
-    "Japan is not facing one problem. It is facing many pressures at once, and they feed each other.",
+    "Japan is facing many pressures at once, not one problem, and they feed each other.",
     "A weak yen makes food and energy dearer. The government cushions that with subsidies and tax cuts, paid for with more borrowing, just as interest rates rise.",
     "Pay has not kept up with prices for years. Fewer young people marry or have children, so there are fewer workers to carry the costs of an older country.",
-    "Each fix buys time but leaves less room for the next one. Nothing collapses. The squeeze just gets tighter, slowly, and gets harder to turn around.",
+    "Each fix buys time but leaves less room for the next one. Nothing collapses, but the squeeze slowly gets tighter and harder to turn around.",
     "Today the data is messy: some months look better, some worse. Each page shows both, and says which way it thinks the path is narrowing."
   ],
   chains: [
@@ -33,7 +33,7 @@ window.STORY = {
         ["household/real-wages", "Pay buys less than it did", null],
         ["demographic/marriage", "which may mean fewer young people marry", "reading"],
         ["demographic/births", "fewer children are born", "measured"],
-        ["corporate/labor-shortage", "fewer workers in every industry", "measured"],
+        ["corporate/labor-shortage", "there are fewer workers in every industry", "measured"],
         ["fiscal/pensions", "and fewer people paying for pensions and care", "measured"]
       ]
     },

@@ -19,13 +19,13 @@ PAGES["demographic/marriage"] = {
     four years earlier. (D25)</p>
     <p><b>The yearly count:</b> about 489,000 marriages in 2025, up 0.8%; the first half of 2026
     was down 0.3%. (D10, D24)</p>
-    <p class="cap">The count barely moves from year to year, while the surveys
+    <p class="cap">The count barely moves from year to year. It is the surveys that
     show fewer people heading toward marriage.</p>`,
 
   affects: ["demographic/births", "demographic/aging"],
 
   commentary: `
-    <h4>Why marriage is the first door</h4>
+    <h4>Why marriage matters for births</h4>
     <p>In Japan almost all children are born to married couples. So the number of people marrying
     today is a rough guide to births a few years from now. The government's population institute
     names the falling first-marriage rate as a main reason births are running below its
@@ -39,13 +39,13 @@ PAGES["demographic/marriage"] = {
     <p>The drop is bigger for men, and job security seems to be part of it. An older figure from a
     secondary source, around 2017, found that among men aged 30–34, 59.0% of regular (full-time,
     permanent) employees had a wife, against 22.3% of non-regular workers on contract or part-time.
-    (D11) That is a link, not proof of cause.</p>
+    (D11) The two go together, but this does not prove that one causes the other.</p>
 
     <h4>Fewer plan to, fewer date</h4>
     <p>The national fertility survey asks single people aged 18–34 whether they will marry some
     day. In 2025 fewer than 8 in 10 said yes, a first. About 1 in 4 men and 1 in 5 women said
     never. (D02, D25) A separate government survey with a wider age range gives a different number,
-    so the two should not be mixed. (D01)</p>
+    and the two should not be compared directly. (D01)</p>
     <p>Dating itself is also becoming less common. Among 18- and 19-year-olds, more than half have
     never had a partner, the biggest jump of any age. About 1 in 3 young singles say they don't want
     to date. (D25)</p>
@@ -74,12 +74,12 @@ PAGES["demographic/marriage"] = {
     principle, though the survey measures intentions, not what people go on to do.</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>Births (strong link):</b> fewer couples means fewer first children, then fewer second
-    ones; the population institute already names this. (D35) <b>Aging (a reading, slower):</b> each
-    smaller generation of children later supports a larger older one.</p>
+    <p>The link to births is strong: fewer couples means fewer first children, then fewer second
+    ones, and the population institute already names this. (D35) The effect on aging is slower (a
+    reading): each smaller generation of children later supports a larger older one.</p>
 
     <h4>What to watch</h4>
-    <p>The full 2026 marriage count, around June 2027: does the first half's small fall hold for the
-    year? (D24) Then the next national fertility survey, around 2030: does "never dated" keep
+    <p>The full 2026 marriage count, around June 2027, will show whether the first half's small fall
+    holds for the year. (D24) Then the next national fertility survey, around 2030: does "never dated" keep
     rising, and do as many of those who say "never" to marriage still say they might change their mind? (D25)</p>`
 };

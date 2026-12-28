@@ -26,14 +26,14 @@ PAGES["demographic/deaths"] = {
             "corporate/labor-shortage"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Who is counted</h4>
     <p>These are deaths of Japanese nationals living in Japan, from the health ministry's yearly
     vital statistics (the count of births, deaths and marriages). Deaths minus births is called
     "natural decrease": the people gone in a year before anyone moves in or out. In 2025 it was
-    about 918,000, a little under 1% of all Japanese, gone in one year. It is the
+    about 918,000, a little under 1% of all Japanese. It is the
     19th year in a row with more deaths than births. (D22)</p>
     <p>A second count adds foreign residents and Japanese living abroad, and gives a slightly
-    smaller gap. Both are right; they measure different groups, so they should not be mixed.
+    smaller gap. Each is right for the group it measures, but the two should be kept apart.
     (D22)</p>
 
     <h4>Why deaths are high</h4>
@@ -66,14 +66,14 @@ PAGES["demographic/deaths"] = {
     estimate. (D22) So the headline total hides part of the Japanese decline.</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>The gap passing one million (projected):</b> on the low births path, the yearly gap
-    passes 1 million in the early 2030s; with deaths above plan it could come sooner. (D35)
-    <b>Local finances (a reading):</b> fewer residents paying for the same roads and water pipes,
-    most of all in rural towns. <b>Immigration (measured today):</b> foreign arrivals are what keeps
-    the total from falling as fast as the Japanese population. (D22)</p>
+    <p>On the low births path, the yearly gap passes 1 million in the early 2030s (projected); with
+    deaths above plan it could come sooner. (D35) For local finances, that means fewer residents
+    paying for the same roads and water pipes, most of all in rural towns (a reading). Foreign
+    arrivals are what keeps the total from falling as fast as the Japanese population (measured
+    today). (D22)</p>
 
     <h4>What to watch</h4>
-    <p>Each June's vital statistics. First, whether deaths turn up again after the dip. Second,
-    when the yearly gap passes 1 million: a round number that may change how the public and the
+    <p>Each June's vital statistics will show whether deaths turn up again after the dip, and
+    when the yearly gap passes 1 million, a round number that may change how the public and the
     government talk about population. (D22)</p>`
 };

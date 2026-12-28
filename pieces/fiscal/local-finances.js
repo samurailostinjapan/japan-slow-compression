@@ -7,7 +7,7 @@ PAGES["fiscal/local-finances"] = {
   trend: `
     <p><b>Few failures, many just getting by.</b> Only one city, Yubari, is officially failing. But about
     three in ten towns and cities, and 20 of 47 prefectures, depend on outside money and have almost no
-    room left. In parts of the countryside it is most towns.</p>`,
+    room left. In parts of the countryside that describes most towns.</p>`,
 
   data: `
     <img src="charts/fiscal/local-finances-c1.svg" alt="Share of towns just getting by, five highest prefectures vs all Japan, FY2025">
@@ -31,21 +31,21 @@ PAGES["fiscal/local-finances"] = {
   commentary: `
     <h4>What "just getting by" means</h4>
     <p>About three towns and cities in ten raise less than half of what their basic
-    services cost and have almost nothing left after fixed bills. (F59) Japan has no official word for a town that is not failing but has no room left. This page puts two
+    services cost and have almost nothing left after fixed bills. (F59) Japan has no official word for a town that is not failing but has no room left, so this page puts two
     official measures together. The first is a "fiscal strength index": below 0.5, a town raises less than
     half of what it needs for standard services and relies on grants from Tokyo for the rest. The second is
     how much of its regular income already goes to fixed costs such as pay, welfare and debt. At 90% or
-    more, less than a tenth is free for anything new: fixing a bridge, keeping a bus line. Both together:
+    more, less than a tenth is free for anything new: fixing a bridge, keeping a bus line. A town where both are true is
     "just getting by". Many places sit within a point or two of the line. (F59)</p>
 
     <h4>Who is in it</h4>
-    <p>The highest shares are in the countryside. In Akita, 16 of 25 towns are in it; in Oita, 14 of 18. (F59)
+    <p>The highest shares are in the countryside. In Akita, 16 of 25 towns are in this group; in Oita, 14 of 18. (F59)
     In those places the town office, the school and the clinic run on money raised elsewhere. It is not only
     rural: Yokosuka, an older city near Tokyo, raises most of its own money but has 98.2% of income committed,
     and lost about 6% of its people in five years. (F59)</p>
 
     <h4>A swing on top of a fixed floor</h4>
-    <p>Twelve years of counts show two different things. The weak-revenue part barely moves: 966 towns
+    <p>In twelve years of counts, the weak-revenue part barely moves: 966 towns
     raised less than half of their needs in FY2014, 982 in FY2025, about 57% every year. What swings is how
     much income is already committed, and that follows the money from Tokyo each year. The FY2021 low was
     not a recovery: large COVID-era grants and special local bonds swelled the income side. FY2022–24 was
@@ -54,14 +54,14 @@ PAGES["fiscal/local-finances"] = {
 
     <h4>Why so few fail</h4>
     <p>Officially, only Yubari is in rebuilding, and no place is on early warning. (F59) Part of that is real
-    health. Part is the system: the official test looks at deficits and debt, so a town that closes a school
+    health, and part is how the system works: the official test looks at deficits and debt, so a town that closes a school
     or cuts a bus line still passes. About half of local future burdens are counted against grants the
     center has promised but not yet paid. (F59)</p>
 
     <h4>What has improved</h4>
     <p>Local tax is at a record, local debt has fallen by about a sixth, and reserves have grown by about a
     third. No new emergency local bonds were needed in FY2025 or FY2026, (F59) and none are planned for FY2027. The
-    FY2027 plan also repays ¥3.3T of shared debt early and sets aside ¥1.6T for old emergency bonds. (F74) Today's books look better, while the room inside them is thin.</p>
+    FY2027 plan also repays ¥3.3T of shared debt early and sets aside ¥1.6T for old emergency bonds. (F74) The books look better today, but the room inside them is still thin.</p>
 
     <h4>Why the pressure builds</h4>
     <p>Fewer people means less tax but the same roads, pipes and schools. In the 2025 census every prefecture
@@ -70,8 +70,8 @@ PAGES["fiscal/local-finances"] = {
 
     <h4>Tokyo pays more</h4>
     <p>From FY2029, about ¥480bn more a year of Tokyo's business tax goes to the other 46 prefectures, phased
-    in from FY2028. (F31) Against ¥20.2T of local grants, that is about 2.4%. (F59) It moves money
-    between prefectures; it adds none.</p>
+    in from FY2028. (F31) Against ¥20.2T of local grants, that is about 2.4%. (F59) The change moves money
+    between prefectures and adds none.</p>
 
     <h4>How past squeezes were covered</h4>
     <p>In the 2009 slump the center covered the shortfall. The real cut came in calmer years: grants fell
@@ -85,8 +85,8 @@ PAGES["fiscal/local-finances"] = {
     staying strong (a reading).</p>
 
     <h4>Where it pushes next</h4>
-    <p>Services where people are aging and leaving (a reading: the count shows room, not cuts). Local
-    elections (a reading). The grant account's interest bill (measured). (F59)</p>
+    <p>The pressure moves on to services in places where people are aging and leaving (a reading: the count shows room, not cuts),
+    to local elections (a reading), and to the grant account's interest bill (measured). (F59)</p>
 
     <h4>What to watch</h4>
     <div class="marks">

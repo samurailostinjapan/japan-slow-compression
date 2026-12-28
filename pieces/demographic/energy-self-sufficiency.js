@@ -34,7 +34,7 @@ PAGES["demographic/energy-self-sufficiency"] = {
   affects: ["fx/yen-level", "household/fuel-subsidies", "household/power-subsidies", "fiscal/budget"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>What counts as home-made</h4>
     <p>Of every six units of energy Japan uses, about one is made at home. (D56)
     Energy self-sufficiency is the share of all the energy Japan uses that it produces itself:
     hydro, solar, wind, the little coal, oil and gas still found at home, and nuclear. Nuclear counts
@@ -74,14 +74,15 @@ PAGES["demographic/energy-self-sufficiency"] = {
     making about 20% of electricity, roughly double today's share. (D60) It is an outlook worked back from
     the plan's climate goal, not a forecast: "not a cap or upper limit", reached "if a certain level of
     technical progress is achieved". (D60) From 16.6%,
-    it needs roughly one to one and a half points a year; the pace since FY2014 has been about
-    0.9, much of it from restarts (a reading).</p>
+    it needs roughly 0.9 to 1.6 points a year. The pace since FY2014 has been about 0.9, much of it from
+    restarts, so the low end needs that pace to hold and the high end needs a much faster one (a reading).
+    (D60)</p>
 
     <h4>The other side</h4>
     <p>The direction is better than it looks (a reading the numbers below support). The rate has more than doubled since FY2014. (D56)
     Fossil fuels' share, 79.9%, is the lowest since FY1998, and oil's share fell from 75.5% in FY1973
-    to 34.4%. (D57) Japan also uses about a quarter less energy than at its FY2004 peak. (D57) And a
-    plan with numbers exists. (D60)</p>
+    to 34.4%. (D57) Japan also uses about a quarter less energy than at its FY2004 peak. (D57) There
+    is also a plan with numbers in it. (D60)</p>
 
     <h4>Where it pushes next</h4>
     <p><b>The yen (measured):</b> the fuel bill rises with a weaker yen, as in 2022. (D59)
@@ -90,6 +91,6 @@ PAGES["demographic/energy-self-sufficiency"] = {
     and those are paid from the state budget.</p>
 
     <h4>What to watch</h4>
-    <p>The final FY2025 figure next spring. (D56) The Middle East share once shipments settle. (H68)
-    And the kerosene index through the winter. (H80)</p>`
+    <p>The final FY2025 figure comes out next spring. (D56) The Middle East share will be worth
+    checking once shipments settle, (H68) and the kerosene index through the winter. (H80)</p>`
 };

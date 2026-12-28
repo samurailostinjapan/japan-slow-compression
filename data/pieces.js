@@ -233,7 +233,7 @@ window.PIECES = [
     "status": "easing"
    }
   ],
-  "line": "Easing this year, inside a long decline."
+  "line": "The pressure is easing this year, but within a long decline."
  },
  {
   "id": "supply",

@@ -29,27 +29,25 @@ PAGES["household/mortgages"] = {
   affects: ["monetary/boj-rate", "household/rent", "household/real-wages"],
 
   commentary: `
-    <h4>What the chart compares</h4>
-    <p>For a typical borrower whose payment was reset this year, the bill went up about ¥5,000 a month.
-    (H28) The chart shows why more steps are coming. The purple line is the BOJ's policy rate; the red line is the posted base rate on variable home
+    <h4>The rate moves first, the payment later</h4>
+    <p>Monthly payments went up by about ¥5,000 for a typical borrower whose payment was reset this year.
+    (H28) More steps are coming, and the chart shows why. The purple line is the BOJ's policy rate; the red line is the posted base rate on variable home
     loans at MUFG and SMBC. The base is the banks' short-term prime rate plus one point, and it moved
     two to two and a half months after each BOJ decision. (H78) For almost ten years nothing moved: the
     base stayed at 2.475% even when the BOJ went below zero in 2016. (H78, M93) Since October 2024 it
     has risen 1.15 points in five steps, one for each hike from July 2024 to September 2026. (H78) Borrowers pay the base minus a
-    discount fixed for the life of the loan, so each step reaches their rate in full. (H78) The rate
-    follows quickly, but the payment does not.</p>
+    discount fixed for the life of the loan, so each step reaches their rate in full. (H78)</p>
 
     <h4>Why payments move slowly: two rules</h4>
     <p>Many banks add two rules to variable loans. Under the five-year rule, the monthly payment stays
     the same for five years even when the rate changes; inside the payment, more goes to interest and
     less to paying down the loan. Under the 125% rule, a new payment can be at most a quarter higher
     than the old one. (H35) Not every lender uses them: at PayPay Bank and SBI Shinsei, payments move
-    every six months. (H30) Where the rules apply, the rise is not cancelled. It is stored up and
-    arrives later, in steps.</p>
+    every six months. (H30) Where the rules apply, the rise still comes, but later and in steps.</p>
 
     <h4>What a step looks like</h4>
-    <p>The BOJ looked at the loans reset this year. The typical step was about ¥5,000 a month, and
-    0.7% of loans hit the 125% ceiling. Loan length matters: for a one-point rise on a loan taken out
+    <p>Among the loans reset this year, the BOJ found a typical step of about ¥5,000 a month, and 0.7%
+    of loans hit the 125% ceiling. Loan length matters: for a one-point rise on a loan taken out
     in early 2026, the step is roughly ¥12,000–13,000 a month on loans of 35 years or less, and about
     ¥20,000 on loans over 40 years. (H28) Very long loans are now common: 57.5% of lenders offer
     50-year terms. (H27)</p>
@@ -61,7 +59,7 @@ PAGES["household/mortgages"] = {
     flowing, and the BOJ still calls conditions loose. (H35) Some borrowers are adjusting: the share
     taking loans of 30 years or less rose from 28.7% to 37.7%. (H27)</p>
 
-    <h4>A staircase still to come</h4>
+    <h4>When the recent hikes arrive</h4>
     <p>The 2026 hikes are only starting to reach borrowers. The posted rate follows each hike within
     about two months (H78), but under the five-year rule most monthly payments stay the same and more
     of each payment goes to interest. At MUFG, the

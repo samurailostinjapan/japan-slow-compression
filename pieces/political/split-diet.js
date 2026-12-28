@@ -1,6 +1,6 @@
 PAGES["political/split-diet"] = {
   draft: true,
-  sources: ["P19", "P26", "P28", "P23", "P25", "P20", "P21", "P08", "P22", "F51", "F16", "P24", "P18", "P31"],
+  sources: ["P19", "P26", "P28", "P23", "P25", "P20", "P21", "P08", "P22", "F51", "F16", "P24", "P18", "P31", "P39"],
   status_note: "The coalition still holds 119 of 246 upper-house seats, 5 short (P19), and the year's two big floor votes, 123–121 in July and 126–117 in December, were different bills that both passed only with outside votes (P26, P28).",
 
   trend: `
@@ -70,7 +70,7 @@ PAGES["political/split-diet"] = {
     or trimming pensions. That reaches the budget, taxes and the 2028 election.</p>
 
     <h4>What to watch</h4>
-    <p>The FY2027 budget's path through the upper house (Japan's fiscal year runs April to March). The
-    bill to cut 31 lower-house seats, which has no upper-house debate in sight. (P23) And whether a third
-    party joins the coalition, which two political scientists see as one way out. (P21, P18)</p>`
+    <p>The FY2027 budget's path through the upper house (Japan's fiscal year runs April to March), and whether a third
+    party joins the coalition, which two political scientists see as one way out. (P21, P18) The bill to cut 31
+    lower-house seats is settled: it passed on December 23, again with votes from outside the coalition. (P39)</p>`
 };

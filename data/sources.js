@@ -254,6 +254,11 @@ window.SOURCES = {
 "date": "2025-02-18",
 "url": "https://www.enecho.meti.go.jp/category/others/basic_plan/"
 },
+"D64": {
+"title": "Tokyo Brief, Dec 25, 2026: Toyama plan keeps all 93.2km of regional railway, with public help on upkeep",
+"date": "2026-12-25",
+"url": "https://tokyobrief.com/articles/toyamachiho-railroad-full-line-public-upkeep-plan"
+},
 "D67": {
 "title": "MHLW facility survey 2025 and prefecture papers: Shimane down 21% in hospitals since 2005; Ota and Hamada stop births in spring 2027",
 "date": "2026-12-27",
@@ -889,6 +894,11 @@ window.SOURCES = {
 "date": "2026-12-23",
 "url": "https://www.jpc-net.jp/research/assets/pdf/report2026.pdf"
 },
+"H99": {
+"title": "LDP-JIP, Dec 24, 2026, and MOF, Dec 25: co-pay rise for people 70+ postponed; FY2027 reforms save ¥120bn; pensions",
+"date": "2026-12-25",
+"url": "https://www.nikkei.com/article/DGXZQOUA239KQ0T21C26A2000000/"
+},
 "H100": {
 "title": "Prefecture accounts and JTA, 2026: visitors matter to Okinawa, little to Toyama and Shimane; most Okinawa spending is Japanese",
 "date": "2026-08-06",
@@ -1323,6 +1333,11 @@ window.SOURCES = {
 "title": "Kobe Shimbun and others: 1995 quake at 5:46, governor's request for troops just after 10:00; in 2011 Iwate's request came six minutes after the quake",
 "date": "2019-11",
 "url": "https://www.kobe-np.co.jp/rentoku/sinsai/25/rensai/201911/0012842075.shtml"
+},
+"P39": {
+"title": "Jiji, Dec 23, 2026: 31-seat proportional cut enacted; extraordinary Diet session closes",
+"date": "2026-12-23",
+"url": "https://www.jiji.com/jc/article?k=2026122300969&g=pol&m=rss"
 },
 "R13": {
 "title": "Statistics Bureau 2025-base CPI weights: actual rent 2.27% vs imputed owner rent 16.34%",

@@ -33,24 +33,23 @@ PAGES["fiscal/debt"] = {
     turns back up. (F61)</p>
     <img src="charts/fiscal/debt-c3.svg" alt="Baseline case, FY2015-2040: average interest rate on the debt rises from 0.9% to 2.5% and passes growth in yen from FY2033">
     <p class="cap">Baseline case only. The average rate paid on all outstanding debt, not the market bond
-    yield. Projection after FY2025 (F61).</p>
-    <p class="cap">Record tax and more borrowing are both true at once.</p>`,
+    yield. Projection after FY2025 (F61).</p>`,
 
   affects: ["fiscal/interest-cost", "fiscal/budget", "jgb/bond-yields", "jgb/auctions",
             "jgb/foreign-buyers", "monetary/boj-bond-holdings"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>The state and local governments together owe close to twice what Japan's whole
-    economy produces in a year, and about a quarter of the FY2027 draft is paid with new borrowing.
-    (F61, F74) "New bonds" is that yearly borrowing, the gap between spending and income. It is not
-    the total debt, and not the old bonds being rolled over, which is a much bigger flow. (F01) First budget to first
+    <h4>Yearly borrowing and total debt</h4>
+    <p>"New bonds" is what the state borrows in a year to fill the gap between spending and income. It pays for
+    about a quarter of the FY2027 draft. (F74) The total debt is a different number: the state and local
+    governments together owe close to twice what Japan's whole economy produces in a year. (F61) The old bonds
+    being rolled over are separate again, and a much bigger flow. (F01) First budget to first
     budget, FY2027 is up by about ¥10T. (F74) Against totals that include extra budgets, it is slightly down
-    or slightly up, depending on what is counted. (F75) The comparisons measure different things.</p>
+    or slightly up, depending on what is counted. (F75)</p>
 
     <h4>Why borrow more when tax is at a record?</h4>
-    <p>Two readings. One is a change of habit: spending that used to come in extra budgets is moving
-    into the first budget, which makes it look bigger. The other is simpler: the year now costs more than
+    <p>There are two readings. In one, spending that used to come in extra budgets is moving into the first
+    budget, which makes it look bigger. The other is simpler: the year now costs more than
     tax covers, even at a record. The draft does not settle it: the Finance Ministry does not say how much spending was moved in. (F74)</p>
 
     <h4>What makes the debt heavier or lighter</h4>
@@ -93,7 +92,7 @@ PAGES["fiscal/debt"] = {
     so the target needs a faster pace. (F75)</p>
 
     <h4>What argues against alarm</h4>
-    <p>The strongest counterweights can be measured. Japan owns far more abroad than it owes: net
+    <p>Japan owns far more abroad than it owes: net
     external assets of about ¥514T, among the largest in the world. (M80, M66) Households hold ¥2,522T in
     financial assets, ¥1,122T of it in cash and deposits. (H73) Firms are far sturdier than in 1990: equity
     was about 19% of assets then, 41.8% now. (H69) Jobs are not the strain either: unemployment was 2.5% in

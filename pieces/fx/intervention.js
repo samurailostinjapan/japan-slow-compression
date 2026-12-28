@@ -26,12 +26,12 @@ PAGES["fx/intervention"] = {
   affects: ["fx/yen-level", "fx/reserves", "fx/us-pressure", "monetary/boj-rate", "fiscal/food-tax-cut"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>In 2026 the government spent about a third of a year's tax revenue holding up the yen. (M35, F34)
-    "Intervention" means the government trades in the currency market itself. MOF decides; the Bank
-    of Japan (BOJ) carries out the trades for it. To hold the yen up, it sells dollars from Japan's
-    reserves, the foreign money kept for emergencies, and buys yen. In 2026 it did this without
-    announcing it; the amounts appeared later in MOF's quarterly reports. (M35)</p>
+    <h4>How the government bought yen in 2026</h4>
+    <p>"Intervention" means the government trades in the currency market itself. MOF decides; the Bank of
+    Japan (BOJ) carries out the trades for it. To hold the yen up, MOF sells dollars from Japan's
+    reserves, the foreign money kept for emergencies, and buys yen. In 2026 it spent about a third of a
+    year's tax revenue this way. (M35, F34) It did so without announcing it; the amounts appeared later
+    in MOF's quarterly reports. (M35)</p>
 
     <h4>Two rounds in one year</h4>
     <p>The spring round, over the Golden Week holidays, began with the dollar near 160.7 yen. It did not
@@ -50,18 +50,17 @@ PAGES["fx/intervention"] = {
     the market but cannot close that gap, so once the shock wears off, the same forces pull the yen back.</p>
 
     <h4>Why there has been none since August</h4>
-    <p>MOF's test is speed, not a fixed level: it acts against "disorderly", meaning sudden, moves. July
-    was a sharp fall; now the yen is grinding down slowly. In a Reuters report, an
-    unnamed official called that "hard to deal with" and said it does "not require immediate action".
-    (M73) Yet the finance
+    <p>MOF's test is speed, not a fixed level: it acts against "disorderly", meaning sudden, moves.
+    July's fall was sharp; now the yen is sliding slowly. In a Reuters report, an unnamed official called
+    that "hard to deal with" and said it does "not require immediate action". (M73) Yet the finance
     minister still says Japan is ready for "decisive action". (M83)</p>
 
     <h4>What it costs, and what it earns</h4>
     <p>The dollars sit in MOF's foreign-exchange fund, a separate government account that earns interest,
-    mostly on US government bonds. Part of that yearly surplus goes into the budget, and it is now meant to
-    help pay for the food-tax cut. (F47) Selling dollars leaves fewer assets earning interest. A research
-    institute, JRI, estimates that selling about $150 billion cuts them by 10% or more, rebuilt only over
-    four to five years. (F49)</p>
+    mostly on US government bonds. Part of that yearly surplus goes into the budget, and it is now meant
+    to help pay for the food-tax cut. (F47) Selling dollars leaves fewer assets earning interest. A
+    research institute, JRI, estimates that selling about $150 billion cuts them by 10% or more, and that
+    they are rebuilt only over four to five years. (F49)</p>
     <p>The other side <i>(JRI's estimate)</i>: most of those dollars were bought long ago, far cheaper.
     JRI puts the break-even near 115 yen per dollar, so selling near 160 locks in a gain, about ¥6–7
     trillion so far. That gain pays down the fund's short-term borrowing rather than going into the

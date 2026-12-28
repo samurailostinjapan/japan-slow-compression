@@ -31,25 +31,27 @@ PAGES["jgb/foreign-buyers"] = {
             "monetary/boj-bond-holdings", "fx/yen-level"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>Foreigners hold only about one in thirteen of the longer bonds, yet they do close
-    to half the day-to-day trading, so they often set the price. (M84, M65) The share is the part of Japan's longer-term government bonds held by investors abroad. It comes
+    <h4>How the share is counted</h4>
+    <p>The share is the part of Japan's longer-term government bonds held by investors abroad. It comes
     from the BOJ's "Flow of Funds", a quarterly count of who owns what, at market value, so price moves
     are mixed in. (M65, M84) It leaves out Treasury bills, short loans to the government that are repaid
     within a year. Count those too and the picture shifts: foreigners about 12% and the BOJ about 41% in
     September, against 7.5% and 45% without bills. Both are right; they measure different things. Much of
     the foreign bill money is short-term and moves fast. (M84, M65)</p>
+    <p>Foreigners hold only about one in thirteen of the longer bonds, yet they do close to half the
+    day-to-day trading, so they often set the price. (M84, M65)</p>
 
     <h4>Two years of rising</h4>
     <p>From June 2024 to June 2026 the foreign share rose from 5.24% to 7.91%. Over the same two years
-    the BOJ's share fell from 53.22% to 46.70%, as it bought fewer bonds. Japanese banks rose the most at
-    home. So as the BOJ stepped back, banks and foreigners filled most of the space. (M65, M84)</p>
+    the BOJ's share fell from 53.22% to 46.70%, as it bought fewer bonds. At home, Japanese banks' share
+    rose the most. So as the BOJ stepped back, banks and foreigners filled most of the space. (M65,
+    M84)</p>
 
     <h4>The latest quarter dipped</h4>
     <p>At the end of September the foreign share was 7.53%, and the BOJ fell again, to 45.19%. This time
     Japanese banks, public pensions and households took up the gap. (M84) MOF's own count shows foreign
-    holdings of government debt fell ¥12.6 trillion in the quarter, mostly in short bills. (M80) One
-    quarter only, and it ends before most of the autumn buying. (M84)</p>
+    holdings of government debt fell ¥12.6 trillion in the quarter, mostly in short bills. (M80) This is
+    one quarter only, and it ends before most of the autumn buying. (M84)</p>
 
     <h4>Record buying since then</h4>
     <p>Foreigners bought a net ¥17.3 trillion of long-term bonds in the year to December 5, with a
@@ -64,11 +66,11 @@ PAGES["jgb/foreign-buyers"] = {
     foreign investors, about three times as many as when rates were below zero. (M77)</p>
 
     <h4>Why they are coming, and what holds them back</h4>
-    <p>The reasons given: higher yields, a BOJ stepping back, and Japan's debt compared to its economy
-    falling while the US, France and the UK worsen. One bank analyst said investors trust the fiscal
-    discipline message "for now". (M77) Others are cautious. The 10-year pays about half the US rate.
-    (M77) European buyers who protect themselves against currency swings gain about 1.4–1.5 points, and
-    that shrinks if the BOJ raises rates faster than others. Some avoid bonds of 20 years or longer. (M82)</p>
+    <p>The reasons given are higher yields, a BOJ that is stepping back, and debt that is falling compared to the economy in Japan while it worsens in the US, France and the UK. One bank
+    analyst said investors trust the fiscal discipline message "for now". (M77) Others are cautious. The
+    10-year pays about half the US rate. (M77) European buyers who protect themselves against currency
+    swings gain about 1.4–1.5 points, and that shrinks if the BOJ raises rates faster than others. Some
+    avoid bonds of 20 years or longer. (M82)</p>
 
     <h4>What pushes the other way</h4>
     <p>Most of the debt is still held at home: the BOJ alone holds about 45%, Japanese banks about 15%.
@@ -79,14 +81,13 @@ PAGES["jgb/foreign-buyers"] = {
     <p><b>Bond yields and auctions (MOF's own view).</b> Money from abroad can leave more easily than
     money at home. MOF itself says more foreign holding means being more conscious of how markets view
     its fiscal management. (M65)</p>
-    <p><b>The budget (a reading).</b> Foreigners don't need a majority to matter. Holding enough, and
-    trading most, means a bad news day can swing the market more than in past decades. When borrowing
-    needs grow, the buyer the government needs can ask for a higher return.</p>
+    <p><b>The budget (a reading).</b> Foreigners don't need a majority to matter. Because they hold
+    enough and trade the most, a day of bad news can swing the market more than in past decades. When
+    borrowing needs grow, the buyer the government needs can ask for a higher return.</p>
     <p><b>The yen (a reading).</b> Foreign buyers weigh currency swings and the cost of protecting
     against them before they buy, so the yen and bond demand now move together more. (M82)</p>
 
     <h4>What to watch</h4>
-    <p>The December foreign share, due around March 2027. (M84) Whether Japanese insurers and banks
-    return to buying in 2027. (M82) And whether yields fall all the way back after a bad day, or
-    stay a little higher each time.</p>`
+    <p>Whether yields fall all the way back after a bad day, or stay a little higher each time.
+    Then the December foreign share, due around March 2027. (M84) And whether Japanese insurers and banks return to buying in 2027. (M82)</p>`
 };

@@ -29,37 +29,37 @@ PAGES["household/real-wages"] = {
             "monetary/boj-rate", "household/mortgages", "political/approval"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>What a month's pay buys</h4>
     <p>"Real wages" is pay after prices: what a month's pay actually buys. For a full-time worker today
     that is about 6% less than in 1997, roughly ¥30,000 a month at today's prices. (H82) The survey
     covers firms with five or more workers, all industries, and counts everything paid: base pay,
     overtime and bonuses, before tax. Its headline is an average across full-time and part-time workers
-    together, and that detail matters for reading the long fall. (H44)</p>
+    together, which matters when reading the long fall. (H44)</p>
 
     <h4>Why 1996 is the top</h4>
     <p>The all-worker peak, 116.5, came just before Japan's banking crisis of 1997–98. After that, firms
     protected jobs but stopped raising pay, and they hired more part-time workers instead of full-time
     ones. The part-time share was 14.4% in 1993 and doubled to about 30% by 2015. (H44)</p>
 
-    <h4>Two different falls</h4>
+    <h4>First the job mix, then prices</h4>
     <p>The first fall, 1997 to about 2013, was mostly about <i>who</i> was working. Full-time pay after
     prices moved sideways, even edging up to a high around 2005–06. The drop in the average came from
     more part-time jobs and fewer hours. Prices barely moved, so daily life felt about the same. (H82)</p>
     <p>The second fall has a different cause: prices. Full-time real pay fell in 2014, when a
     consumption-tax rise lifted prices 3.3%, and again in 2022–2025. The part-time share has been flat at
-    about 31% since 2015, so this time the job mix is not the reason. Pay rose, prices rose faster, and
-    about 5% of buying power went in four years. This is the fall people can feel at the checkout.
+    about 31% since 2015, so this time the job mix is not the reason. Pay rose but prices rose faster,
+    and about 5% of buying power went in four years. This is the fall people can feel at the checkout.
     (H82, H44, H24)</p>
 
     <h4>Why the 2026 rise doesn't feel like a rise</h4>
-    <p>The headline is good. In September, total pay was up 4.6% and real wages up 2.2%, the ninth rise
+    <p>The headline numbers are good: in September, total pay was up 4.6% and real wages up 2.2%, the ninth rise
     in a row. (H24) But people do not feel prices the way the index measures them. In the Bank of
     Japan's (BOJ) October survey, the typical person said prices felt about 10% higher than a year
     ago, while the official rate was 2.1%. Asked whether daily living had got easier or harder, the
     balance came out at −49.9: far more said harder. (H23)</p>
     <p>Part of the gap is what people buy most often: food and energy, the items that rose most.
-    And part of the 2026 gain is borrowed. Energy subsidies held down measured prices, which made
-    real wages look better, and the rise was already slowing by October. (H58)</p>
+    And part of the 2026 gain is borrowed: energy subsidies held down measured prices, which made real
+    wages look better. The rise was already slowing by October. (H58)</p>
 
     <h4>Pay up, spending soft</h4>
     <p>The household spending survey has shown spending after prices lower than a year earlier for 11
@@ -76,7 +76,7 @@ PAGES["household/real-wages"] = {
     <h4>Where it pushes next</h4>
     <p><b>Families</b> <i>(a reading)</i>. Among parents with one child, 79.3% say raising a child is a cost
     burden, and the share who want a second child fell from 33.3% in 2025 to 28.2% in 2026. (D09) Pay that
-    doesn't feel like enough may show up first in plans that don't happen.</p>
+    doesn't feel like enough may show up first in family plans that don't happen.</p>
     <p><b>The BOJ</b> <i>(measured)</i>. Governor Ueda has said wages and prices should rise "moderately
     together", and named the 2027 spring wage talks, when big firms and unions set the year's raises, as
     a key factor for policy. (M36) Forecasters expect those talks to land near 5.00% again, a fourth year

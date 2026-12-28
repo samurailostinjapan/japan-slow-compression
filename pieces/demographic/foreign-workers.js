@@ -4,8 +4,8 @@ PAGES["demographic/foreign-workers"] = {
   status_note: "Foreign workers rose 11.7% to about 2.57 million in the October 2025 count, and foreign farm workers on the skilled visa grew 18% in the six months to June 2026, to 46,437 (D53, D48).",
 
   trend: `
-    <p><b>Rising fast, more than 10% a year.</b> About 2.57 million foreign workers in October
-    2025, roughly four times the 2010 count. Growth is shifting from Vietnam toward Indonesia,
+    <p><b>Rising fast, more than 10% a year.</b> Employers reported about 2.57 million foreign
+    workers in October 2025, roughly four times the 2010 count. Growth is shifting from Vietnam toward Indonesia,
     Myanmar and Nepal. (D53, D28)</p>`,
 
   data: `
@@ -20,14 +20,14 @@ PAGES["demographic/foreign-workers"] = {
     <p><b>Where from:</b> Vietnam is still the largest group, but growing only 6.2%. Indonesia
     grew 34.6%, Myanmar 42.5%. (D28)</p>
     <p><b>Farms:</b> about 68,000 foreign farm workers at end-2025. (D48)</p>
-    <p class="cap">Two signals: the numbers still climb fast, while recruiters say the old
+    <p class="cap">The numbers still climb fast, but recruiters say the old
     source countries are getting harder to hire from (a claim, not data; D26).</p>`,
 
   affects: ["corporate/labor-shortage", "demographic/immigration",
             "demographic/food-self-sufficiency", "fiscal/pensions", "political/anti-foreigner-mood"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Who is in the total</h4>
     <p>Each October, employers report the foreign workers they employ to the health ministry. The
     total mixes very different people. About a fifth are "technical interns", on a training
     program that ties them to one employer. About a sixth are mostly students working part-time.
@@ -43,14 +43,14 @@ PAGES["demographic/foreign-workers"] = {
     <h4>The skilled-worker route</h4>
     <p>The "specified skilled worker" visa was created for named shortage jobs: people who
     pass a skills test and a Japanese test and arrive ready to work. Its holders grew about tenfold
-    in four years. (D28) It has become the main door for ready workers.</p>
+    in four years. (D28) It has become the main way in for workers who are ready to start.</p>
     <p>Visa labels can mislead about skill. The "engineer and office" visa has grown sixfold since
     2010, but the share of its holders working in IT fell from about 1 in 4 to about 1 in 7. It
     grew mostly in hotels, shops and offices. (D32)</p>
 
     <h4>Where they come from, and pay</h4>
     <p>Growth has moved from Vietnam to Indonesia, Myanmar and Nepal. (D28) Recruiters say rising
-    wages in Vietnam and the Philippines make hiring there harder. That is a claim, not data. (D26)
+    wages in Vietnam and the Philippines make hiring there harder, though that is their claim, not data. (D26)
     Skilled-visa workers earn about ¥221,000 a month in base pay, before overtime and bonuses, up
     from about ¥175,000 in 2020. This is from press summaries of the wage survey, not yet confirmed
     against the full table. (D27) A weaker yen also shrinks what that pay is worth back home.</p>
@@ -61,8 +61,8 @@ PAGES["demographic/foreign-workers"] = {
     end-2025 there were about 68,000 foreign farm workers in the two main visa types. (D48)</p>
 
     <h4>The other side</h4>
-    <p>Two calmer facts. First, foreign workers are still a small part of farming: about 68,000
-    against roughly 1.04 million core Japanese farmers, around 6 to 7%. (D48) Second, the trainee
+    <p>Foreign workers are still a small part of farming: about 68,000
+    against roughly 1.04 million core Japanese farmers, around 6 to 7%. (D48) And the trainee
     system's worst signs are easing. Interns who left their workplace without notice ("runaways" in
     the official data) fell by about 40% in 2025, to 0.6% of interns. (D30) But labour inspectors
     still found violations at 73.2% of inspected intern employers. (D30)</p>

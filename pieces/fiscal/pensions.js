@@ -26,10 +26,9 @@ PAGES["fiscal/pensions"] = {
             "demographic/foreign-workers", "household/real-wages", "political/2028-election"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>For every ten yen an average worker takes home, a model couple's pension pays about
-    six. (F33) The "replacement rate" behind that compares a model pension with the average take-home pay
-    of people working today. The model is a couple: one partner worked four decades as an employee at average pay, the other
+    <h4>What the replacement rate compares</h4>
+    <p>The "replacement rate" compares a model pension with the average take-home pay of people working
+    today: about six yen of pension for every ten yen of pay. (F33) The model is a couple: one partner worked four decades as an employee at average pay, the other
     receives the basic pension. In FY2024 it was 61.2%: 36.2% from the basic pension everyone gets and
     25.0% from the earnings-related part. (F33)</p>
 
@@ -43,7 +42,7 @@ PAGES["fiscal/pensions"] = {
     (F33)</p>
 
     <h4>The cases</h4>
-    <p>The 2024 check ran cases by how fast real wages grow. With strong growth the rate settles near 57%
+    <p>The cases in the 2024 check differ by how fast real wages grow. With strong growth the rate settles near 57%
     by the late 2030s. In the case closest to the last 30 years, with real wages up 0.5% a year, it keeps
     falling until 2057 and ends at 50.4%. (F33) Inside that case, the basic pension, the part everyone gets,
     including the self-employed and low-paid, takes most of the cut, from 36.2% to 25.5%. (F33)</p>
@@ -62,7 +61,7 @@ PAGES["fiscal/pensions"] = {
 
     <h4>Why "better" needs a careful read</h4>
     <p>The rate compares pensions to current pay. When pay is weak, the ratio can look better than the life
-    it buys. Real wages fell in 2022–25, so part of today's better result may come from weak pay, not strong
+    it buys. Real wages fell in 2022–25, so part of today's better result may come from weak pay rather than strong
     pensions. That reading is not yet confirmed. (F33)</p>
 
     <h4>Where it pushes next</h4>

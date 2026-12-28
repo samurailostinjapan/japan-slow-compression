@@ -1,6 +1,6 @@
 PAGES["jgb/auctions"] = {
   draft: true,
-  sources: ["M91", "M45", "F24", "M29", "M46", "M05", "M06", "M77", "M82"],
+  sources: ["M91", "M45", "F24", "M29", "M46", "M05", "M06", "M77", "M82", "F75"],
   status_note: "The 10-year auctions got weaker in 2026, with the average tail widening from 1.1 to 1.9 basis points and three big tails, while the 20- and 30-year auctions got stronger (20-year tail 2.2 to 1.2 basis points, bids per bond 3.34 to 3.92) after they were made smaller (M91, F24).",
 
   trend: `
@@ -39,13 +39,13 @@ PAGES["jgb/auctions"] = {
 
   commentary: `
     <h4>What an auction is</h4>
-    <p>The state sells new bonds several times a month, and every long sale since 2024
-    has found buyers; the question is only how keen the last of them are. (M91) MOF raises most of its borrowing at these auctions. Banks,
-    insurers and other buyers each say what price they will pay, and MOF sells from the highest price
-    down until the amount is filled. Two plain measures show how it went. The "tail" is the gap between
-    the average winning price and the lowest one: small means the bids were bunched together; wide means
-    the last buyers needed a cheaper price to step in. "Bid-to-cover" is how many yen were bid for each
-    yen of bonds sold. Neither is a failure signal on its own. (M45)</p>
+    <p>The state sells new bonds several times a month, and MOF raises most of its borrowing at these
+    auctions. Banks, insurers and other buyers each say what price they will pay, and MOF sells from the
+    highest price down until the amount is filled. Every long sale since 2024 has found buyers; the
+    question is only how keen the last of them are. (M91) Two plain measures show how it went. The "tail"
+    is the gap between the average winning price and the lowest one: small means the bids were bunched
+    together; wide means the last buyers needed a cheaper price to step in. "Bid-to-cover" is how many
+    yen were bid for each yen of bonds sold. Neither is a failure signal on its own. (M45)</p>
 
     <h4>October: a calm month</h4>
     <p>The 10-year auction on October 6 sold at an average yield of 3.101%, with a tail of just 0.02.
@@ -54,8 +54,7 @@ PAGES["jgb/auctions"] = {
 
     <h4>November: three wide tails</h4>
     <p>In November every long auction sold, but the low end of the bids spread out. The 10-year tail
-    widened to 0.25, the 30-year to 0.35, the 20-year to 0.29. Only the 5-year stayed tight. Three wide
-    tails out of three long auctions, and no failure. (M45)</p>
+    widened to 0.25, the 30-year to 0.35, the 20-year to 0.29. Only the 5-year stayed tight. (M45)</p>
 
     <h4>Why: two readings</h4>
     <p>The first is timing. Between early October and early November the 10-year yield fell about 0.4
@@ -82,16 +81,18 @@ PAGES["jgb/auctions"] = {
 
     <h4>Where it pushes next</h4>
     <p><b>The interest bill (a rough calculation, small for now).</b> The rates on short and floating
-    bonds reset sooner, so each BOJ rate rise reaches the budget faster. A rough sum: about ¥10 billion a year of
-    extra interest for each ¥1 trillion of floating bonds, per one-point rise. Next to next year's
-    interest request, that is small at likely sizes. (F24)</p>
+    bonds reset sooner, so each BOJ rate rise reaches the budget faster. As a rough sum, each ¥1 trillion
+    of floating bonds adds about ¥10 billion a year of interest for every one-point rise. At likely
+    sizes, that is small beside next year's interest bill. (F24)</p>
     <p><b>Bond yields and foreign buyers (a reading).</b> When home buyers of long bonds step back,
     someone else has to fill the gap. Over the last 12 months, foreign investors were by far the largest
     net buyers. (M77) The buyer the government needs most usually has the most say on price.</p>
 
     <h4>What to watch</h4>
-    <p>The bond sale plan for next fiscal year, due in late December: how big the floating-rate bond is,
-    and whether long-bond sizes keep falling. Then the next auctions: over three years, wide tails have
+    <p>The bond plan for next fiscal year came out on December 25. After two years of cuts, sales of 20-,
+    30- and 40-year bonds stay the same size as in this year's first plan. Sales of 2-year bonds shrink, and
+    sales of short bills grow. The size of the floating-rate bond is still open: MOF will settle it after
+    talks with the market around June. (F75) Then the next auctions: over three years, wide tails have
     come and gone, so one weak month is not yet a trend. If tails stay wide even when yields rise again,
     that would point to weaker demand, not just timing. (F24, M45, M91)</p>`
 };

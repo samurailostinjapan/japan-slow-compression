@@ -17,14 +17,14 @@ PAGES["corporate/labor-shortage"] = {
     from rising pay costs. (H43)</p>
     <p><b>How short:</b> in the BOJ's December survey, small firms short of staff outnumbered those
     with too many by 42 points. (H71)</p>
-    <p class="cap">Not one direction: overall bankruptcies dipped in September and October, while
+    <p class="cap">Overall bankruptcies dipped in September and October, while
     this kind kept climbing. (H21, H43)</p>`,
 
   affects: ["household/real-wages", "demographic/foreign-workers", "demographic/aging",
             "corporate/bankruptcies", "monetary/boj-rate", "demographic/immigration"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>What puts a firm in this count</h4>
     <p>A "labor-shortage bankruptcy" is a failure where the credit bureau names staff as the main cause:
     the firm could not hire, its workers left, or it could not pay enough to keep them. Two private
     bureaus count them, Tokyo Shoko Research (TSR) and Teikoku Databank (TDB), with different rules, so
@@ -51,11 +51,11 @@ PAGES["corporate/labor-shortage"] = {
     4.2% in a year, the fastest since 1990, while what households pay for services rose only 1.4%.
     (H42, H36) A firm that pays more and cannot charge more loses margin, and then staff.</p>
 
-    <h4>Where the shortage bites first</h4>
-    <p>It shows first in jobs that cannot be moved abroad or done from a desk: building, trucking,
-    trains, care. JR East says the labor shortage from a shrinking working-age population is now
-    permanent, and aims to run the Yamanote Line with no driver on board by around 2035. (D43) Care
-    workers fell for the first time in 2023, to about 2.1 million, while the need for FY2026 (the year
+    <h4>Where the shortage is felt first</h4>
+    <p>Jobs that cannot be moved abroad or done from a desk come first: building, trucking, trains,
+    care. JR East says the labor shortage from a shrinking working-age population is now
+    permanent, and aims to run the Yamanote Line with no driver on board by around 2035. (D43) The number
+    of care workers fell for the first time in 2023, to about 2.1 million, while the need for FY2026 (the year
     to March 2027) is put at 2.4 million. (D45)</p>
 
     <h4>The other side</h4>
@@ -68,7 +68,7 @@ PAGES["corporate/labor-shortage"] = {
     <p><b>Pay</b> (a reading). Wages likely rise unevenly: up where firms can pay, while the small firm
     left behind gets shorter still. <b>Foreign workers</b> (a reading). Each failure of this kind is a
     cost of any sharp cut in foreign intake. <b>Rates</b> (a reading). Governor Ueda has said some smaller
-    firms report rising borrowing costs; higher rates land on the same firms already losing the pay race.
+    firms report rising borrowing costs; higher rates land on the same firms already falling behind on pay.
     (M85)</p>
 
     <h4>What to watch</h4>

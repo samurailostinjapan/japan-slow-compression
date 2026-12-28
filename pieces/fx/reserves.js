@@ -25,13 +25,12 @@ PAGES["fx/reserves"] = {
   affects: ["fx/intervention", "fx/yen-level", "fx/us-pressure", "fiscal/food-tax-cut", "fiscal/budget"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>Only about one dollar in eight of Japan's reserves is cash that can be spent at once. (M38)
-    "Reserves" are the foreign money the government keeps for emergencies, mostly in dollars. They sit
-    in the Ministry of Finance's (MOF) foreign-exchange fund, a separate government account. Much of it was
-    bought long ago, when Japan sold yen to stop it getting too strong. (F47) Now the same pile is used the
-    other way: selling dollars to hold the yen up.</p>
-    <p>The pile has layers. Of the $1,168.5 billion at end-November, about $831 billion was securities,
+    <h4>What the reserves are made of</h4>
+    <p>"Reserves" are the foreign money the government keeps for emergencies, mostly in dollars. They sit
+    in the Ministry of Finance's (MOF) foreign-exchange fund, a separate government account. Much of this
+    money was bought long ago, when Japan sold yen to stop it getting too strong. (F47) Now the same pile
+    is used the other way: selling dollars to hold the yen up.</p>
+    <p>The pile has layers, and only about one dollar in eight is cash that can be spent at once. (M38) Of the $1,168.5 billion at end-November, about $831 billion was securities,
     mostly US government bonds, and about $152 billion was deposits: cash in the bank. (M38)</p>
 
     <h4>The August drop</h4>
@@ -41,12 +40,10 @@ PAGES["fx/reserves"] = {
     the pile changes even if nothing is spent. (M11)</p>
 
     <h4>Why the cash part matters most</h4>
-    <p>Deposits are what MOF can spend at once. They have stayed between about $150 and $155 billion since
-    September, which means no new spending since summer. (M38) Beyond that cash, MOF must sell US
-    government bonds, which touches the US bond market, or borrow dollars against them, which costs
-    interest. (M38, F49)</p>
-    <p>So the pile looks huge, but the part usable quickly covers about one and a half rounds the size of
-    July's. (M39, M38)</p>
+    <p>Deposits are what MOF can use quickly, and they cover about one and a half rounds the size of
+    July's. (M39, M38) They have stayed between about $150 and $155 billion since September, which means
+    no new spending since summer. (M38) Beyond that cash, MOF must sell US government bonds, which
+    touches the US bond market, or borrow dollars against them, which costs interest. (M38, F49)</p>
 
     <h4>Did Japan sell US bonds?</h4>
     <p>US figures show Japan's holdings of US government bonds dipped from about $1,115 billion in June to
@@ -78,6 +75,6 @@ PAGES["fx/reserves"] = {
 
     <h4>What to watch</h4>
     <p>The deposits line in MOF's monthly release, early each month: a sharp fall there means spending. A
-    sharp fall in bond holdings instead would be the first defense paid for by selling US bonds. And the
-    US data on Japan's holdings, next due on January 19, 2027. (M38)</p>`
+    sharp fall in bond holdings instead would be the first defense paid for by selling US bonds. The US
+    data on Japan's holdings is next due on January 19, 2027. (M38)</p>`
 };

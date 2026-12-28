@@ -1,6 +1,6 @@
 PAGES["fiscal/social-security"] = {
   draft: true,
-  sources: ["F74", "H59", "H62", "F20", "D44", "F36", "F25"],
+  sources: ["F74", "H59", "H62", "F20", "D44", "F36", "F25", "H99"],
   status_note: "For patients and workers: monthly caps on big medical bills rose about 4–7% in August 2026 (H62), a child-support levy of about ¥550 a month started in FY2026 (F20), and the FY2027 draft plans to make more care users pay 20% (F74).",
   status_as_of: "Dec 25, 2026",
 
@@ -29,9 +29,9 @@ PAGES["fiscal/social-security"] = {
             "political/approval", "political/2028-election"],
 
   commentary: `
-    <h4>What this chart is</h4>
+    <h4>Three yen in every ten</h4>
     <p>Of every ten yen a doctor charges, a working-age patient pays three and insurance
-    pays seven. That split has held since 2003. (H59) The chart shows the patient's share for employees. Before October 1984 it was a flat fee per visit. Then 10%, 20% in 1997, and 30% since 2003.
+    pays seven. That split has held since 2003. (H59) Before October 1984 employees paid a flat fee per visit. Their share then became 10%, rose to 20% in 1997, and has been 30% since 2003.
     (H59) Each step was its own political act: the 1984 law already wrote in 20%, but held it at 10% for
     years. (H59)</p>
 
@@ -71,7 +71,7 @@ PAGES["fiscal/social-security"] = {
     <p>The core promise has held for over 20 years: working-age patients still pay 30%. (H59) Each rise came
     with relief for low incomes, (H62) and the most painful step, the big-bill cap, was cut down after public
     pushback. The government also says the burden of social-security payments, compared with income, should not rise over
-    FY2026–27. That is an aim, not a result. (F74) One reading: this is slow, negotiated change, not a sudden cut.</p>
+    FY2026–27, which is an aim rather than a result. (F74) One reading is that this is slow, negotiated change and not a sudden cut.</p>
 
     <h4>Where it pushes next</h4>
     <p>Each slice lands on a different group: patients with short, costly treatment, middle-income people over
@@ -87,5 +87,5 @@ PAGES["fiscal/social-security"] = {
     2. the rate for ages 70–74 stays at 20% (H59)</p>
     </div>
     <p class="cap">Our own cut-offs, not official ones. If only one happens, the picture is unclear.</p>
-    <p>Also: the reform plan due at the end of December. The clearest sign of a bigger shift would be the working-age share moving above 30%, which would break the 2002 promise in law. (H59)</p>`
+    <p>Also: the reform plan came out on December 24 without a rate, an income line or a start year for higher charges on people 70 and over, so that decision is still to come. (H99) The clearest sign of a bigger shift would be the working-age share moving above 30%, which would break the 2002 promise in law. (H59)</p>`
 };

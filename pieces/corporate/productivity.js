@@ -9,7 +9,7 @@ PAGES["corporate/productivity"] = {
     countries in 2025, the lowest since the ranking's first year, 1970. (H98) The number itself is still rising: output
     per hour rose 1.4% after inflation in the year to March 2026, then went almost flat. (H87)</p>
     <p>The average can rise in more than one way: firms get better, work moves to stronger firms, or weak
-    firms close. The number can look the same. Life in a small town does not.</p>`,
+    firms close. The number can look the same in each case, but life in a small town does not.</p>`,
 
   data: `
     <img src="charts/corporate/productivity-c1.svg" alt="Output per hour worked, 2010 to 2025: Japan from $40.2 to $62.5, OECD average from $47.6 to $80.3, United States from $60.6 to $104.8">
@@ -24,7 +24,7 @@ PAGES["corporate/productivity"] = {
     <p><b>The newest year:</b> up 1.4% after inflation in the year to March 2026, the most in four years.
     Shorter hours supplied 1.0 point of that. Per worker the gain was 0.4%. By April–June 2026 growth was
     almost zero. (H87)</p>
-    <p class="cap">Two things at once: Japan is low on the list, yet in 2025 its output per hour grew 2.6% after
+    <p class="cap">Japan is low on the list, yet in 2025 its output per hour grew 2.6% after
     inflation, the fastest in the G7. Most of that came from shorter hours: per worker the gain was 0.6%. (H98)</p>`,
 
   affects: ["household/real-wages", "household/food-prices", "corporate/bankruptcies",
@@ -43,12 +43,12 @@ PAGES["corporate/productivity"] = {
     then, and soldiers were not allowed to move abandoned cars out of the way. (P38) The quake
     itself made it hard to see what was going on, so the stamp was never the only reason (a reading). No source we found ties a
     number of deaths to the wait.</p>
-    <p>Now the second half, which is told less often. The law was changed within months. When the great
+    <p>The second half is told less often. The law was changed within months. When the great
     earthquake struck in 2011, the governor of Iwate's request came six minutes later. (P38) That is how
     Japan often works (a reading): slow and careful the first time, then every point is discussed and
     written down, and the second time it is excellent.</p>
-    <p>Hold on to that pattern. It may explain a lot about the number on this page, and about the problem with
-    it. An earthquake comes again. A slow squeeze gives no second time.</p>
+    <p>That pattern may explain a lot about the number on this page, and about the problem with it. An
+    earthquake comes again, but a slow squeeze gives no second time.</p>
 
     <h4>What this number is</h4>
     <p>Productivity here is the value a country produces, divided by the hours people work. It does not
@@ -56,8 +56,8 @@ PAGES["corporate/productivity"] = {
     for, still counts as low productivity.</p>
 
     <h4>One number, three stories</h4>
-    <p>Here is an invented example. A town has two bakeries with one baker each. One makes 50 loaves an
-    hour, the other 30. The average is 40.</p>
+    <p>Take an invented town with two bakeries and one baker in each. One makes 50 loaves an hour and the
+    other 30, so the average is 40.</p>
     <p><b>Story one:</b> the slower bakery gets a better oven and also reaches 50. The average is now 50,
     and the town has two good bakeries making 100 loaves an hour.</p>
     <p><b>Story two:</b> the slower baker goes to work at the better shop, and the customers follow. With
@@ -85,17 +85,17 @@ PAGES["corporate/productivity"] = {
     <p>"Zombie" firms are older firms that could not cover their interest from profit for three years in a
     row. The count fell to about 210,000 in FY2024. Teikoku Databank, which counts them, credits recovery
     and higher selling prices, but also firms leaving. In 2024, across all firms and not only zombies, 9,901
-    went bankrupt and about 69,000 closed on their own. (H18) A better number again, and again two very
+    went bankrupt and about 69,000 closed on their own. (H18) So here too, a better number has two very
     different reasons behind it.</p>
 
     <h4>Factories moved, shops did not</h4>
     <p>After inflation, output per worker in factories rose about 44% from 2000 to 2024. In shops,
     wholesalers, restaurants and hotels it fell about 7%. (H98) That is per worker, not per hour, and
     these jobs have more part-timers than before, so part of the fall is shorter hours (a reading). The newest year shows the same weak spot: retail fell 1.3% and
-    restaurants 1.0%. Factories were not a bright spot either: they slipped 0.1%, a fourth yearly fall. (H87)</p>
+    restaurants 1.0%. Factories slipped too, by 0.1%, a fourth yearly fall. (H87)</p>
 
     <h4>Why the level is low</h4>
-    <p>Nobody has one agreed answer. The weak yen is not it: this ranking already adjusts for prices. (H98)
+    <p>There is no agreed answer. The weak yen is not it: this ranking already adjusts for prices. (H98)
     Better service explains some. Japanese shops and trains give more for the same money, but counting
     that adds only about 10%, and a large gap remains. How hours are counted is not the main cause either.
     One economist who went through the list thought the likeliest cause was that workers and money move too
@@ -112,15 +112,15 @@ PAGES["corporate/productivity"] = {
     of the story, not a measured one.</p>
 
     <h4>Japan already tried</h4>
-    <p>This is not a problem nobody noticed. In December 2017 the government declared a "productivity
+    <p>In December 2017 the government declared a "productivity
     revolution" and set a goal of 2% growth a year up to 2020. None of the three years reached it, and only
     the last can be blamed on the pandemic. (P34) That does not prove the plan did nothing. Nobody
     measured what would have happened without it.</p>
     <p>It also paid small firms to buy software: ¥146 billion over three years. When auditors looked at 342
     of the projects, 271 had reported wrong productivity figures. They concluded that the real effect could
     not be accurately known. (P35) So nobody can tell whether the software failed or helped.</p>
-    <p>And then there is the stamp itself. In 2020 one minister went after the hanko in government
-    paperwork. Of 14,992 procedures that asked for a seal, 14,909 were to drop it. Only 83 kept it. (P36)
+    <p>Then there is the stamp itself. In 2020 one minister set out to remove the hanko from government
+    paperwork. Of 14,992 procedures that asked for a seal, 14,909 were to drop it and only 83 kept it. (P36)
     When one office owned the rule and chose to change it, the decision came fast.</p>
 
     <h4>The digital stamp that is already there</h4>
@@ -130,18 +130,18 @@ PAGES["corporate/productivity"] = {
     Windows computer in the office. Since July 2026 a company can sign from a phone, so far only for
     government services. (P37) Some firms use private signing services instead, so this is not a count of
     everyone who signs digitally.</p>
-    <p>The tool was never missing. What is missing is the everyday habit around it (a reading).</p>
+    <p>So the tool exists, and what is missing is the everyday habit around it (a reading).</p>
 
     <h4>Where AI could fit</h4>
-    <p>This is where the next chance may be (a reading). Picture the same approval with an AI assistant
-    doing the walking. It writes up the meeting. It finds who has to approve, checks the registry, and
-    sends that person an alert. They sign in, read one page, and stamp. The person still decides. Only the
-    waiting is gone.</p>
-    <p>Japan has an advantage here that is easy to miss. An assistant like this needs clear, written steps
+    <p>The next chance may be here (a reading). Picture the same approval with an AI assistant handling the
+    steps in between. It writes up the meeting, finds who has to approve, checks the registry, and sends
+    that person an alert. They sign in, read one page, and stamp. The person still decides; only the waiting
+    is gone.</p>
+    <p>Japan has an advantage here. An assistant like this needs clear, written steps
     to follow, and writing down every step is what careful Japanese firms do well. The same notebook that
     makes the second time excellent could teach the machine (a reading).</p>
-    <p>The catch is time, and size. The people who wrote those notebooks are retiring. And in many small
-    firms there is no notebook: the owner is the procedure (a reading). Half of small businesses with
+    <p>Time and size work against this. The people who wrote those notebooks are retiring, and in many
+    small firms there is no notebook: the owner is the procedure (a reading). Half of small businesses with
     employees still record attendance by hand on paper. Of the smaller firms that had not used AI, 63% said
     they could not picture which task it would do. Only 14% named the budget. (H89) More than money, they
     lack someone to show them where to start (a reading).</p>
@@ -149,11 +149,11 @@ PAGES["corporate/productivity"] = {
     <h4>Why it matters so much</h4>
     <p>Many fixes move a cost from one group to another. Higher productivity is different: it can work
     with fewer people. If each hour produces more, a firm can raise pay without raising prices as much
-    or draining its own profit. It makes room for higher pay. It does not promise it: from 2019 to 2025 output per hour
+    or draining its own profit. That makes room for higher pay but does not promise it: from 2019 to 2025 output per hour
     grew, while the change in real pay was the worst in the G7. (H98)</p>
 
     <h4>The other side</h4>
-    <p>Japan is not standing still. From 2019 to 2025 output per hour grew 5.0%
+    <p>From 2019 to 2025 output per hour grew 5.0%
     after inflation, second in the G7. (H98) In the year to March 2026 it reached its highest level since
     comparable figures begin in 1994. (H87) Smaller firms produced about 25% more per hour in FY2024 than in FY2015,
     probably before taking out inflation. (H89) And doing the same work in fewer hours, as in the latest

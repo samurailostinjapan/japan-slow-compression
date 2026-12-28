@@ -35,11 +35,11 @@ PAGES["monetary/boj-bond-holdings"] = {
             "fiscal/debt", "monetary/boj-rate"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>The BOJ owns a little under half of the state's longer bonds, and that share is
-    shrinking slowly. (M84) A government bond is a loan to the state that pays interest and is repaid on a set date. Every
+    <h4>Who owns the state's bonds</h4>
+    <p>A government bond is a loan to the state that pays interest and is repaid on a set date. Every
     three months the BOJ's "Flow of Funds" table shows who owns them. After years of buying to hold
-    interest rates down, the BOJ owned more than half of all longer bonds in mid-2024. (M65)</p>
+    interest rates down, the BOJ owned more than half of all longer bonds in mid-2024. (M65) It now owns
+    a little under half, and that share is shrinking slowly. (M84)</p>
 
     <h4>Why the share is falling</h4>
     <p>The BOJ is not selling. Bonds it already owns keep maturing, and it replaces fewer of them each
@@ -54,9 +54,9 @@ PAGES["monetary/boj-bond-holdings"] = {
     holders took them: banks' share rose from about 14.4% to 15.0%, and public pension funds and
     households also held more. Foreigners' share slipped a little. (M84) One reading is that the
     hand-off has gone smoothly so far, without buyers staying away.</p>
-    <p>Then foreign buying jumped. Foreigners bought a net ¥17.3T of longer bonds in the year to
-    December 5, the most since the Finance Ministry's data began in 2005. (M82) They own a small share,
-    but buyers like these decide the price at the margin.</p>
+    <p>Then foreign buying jumped. Foreigners bought a net ¥17.3T of longer bonds in the year to December
+    5, the most since the Finance Ministry's data began in 2005. (M82) They own a small share, but it is
+    buyers like these, the ones deciding whether to take the next bond, who set the price.</p>
 
     <h4>Why the price matters more than the share</h4>
     <p>The BOJ bought without asking for a higher interest rate. Other buyers do ask. The ten-year
@@ -66,31 +66,33 @@ PAGES["monetary/boj-bond-holdings"] = {
     those very long bonds it sells, by about a third over two years, to ease that end. (F24)</p>
 
     <h4>The paper loss</h4>
-    <p>When rates rise, older bonds lose value on paper. A press report on the BOJ's half-year accounts
-    put the gap between what its bonds were worth at end-September and what it paid at a record ¥55T; the
-    figure here has not been checked against the BOJ's own report. (M59) The BOJ holds bonds until they
+    <p>When rates rise, older bonds lose value on paper. At end-September the BOJ's bonds were worth ¥55T
+    less than it paid for them, a record, according to a press report on its half-year accounts. That
+    figure has not been checked here against the BOJ's own report. (M59) The BOJ holds bonds until they
     are repaid, so a paper loss is not cash lost. The cost that does show in cash is in the BOJ's own
     accounts: in the year to March 2026 it paid banks more interest than its bonds earned. (M67)</p>
 
     <h4>What the government has asked</h4>
-    <p>From the BOJ's own published minutes: at the June meeting, the government's representatives asked the BOJ to
-    respond flexibly on bond buying if needed. Similar requests were made at meetings in 2024 and 2025, so
-    the ask itself is not new. Several board members stressed the June decision was not made for the
-    government's finances. (M50) Separately, a press report based on unnamed sources says the Prime
-    Minister asked Governor Ueda in May to buy bonds if long-term rates rose; the BOJ denies any link, and
-    the report has not been confirmed. (M49) In November Ueda set a limit in parliament: emergency buying
-    is only for a market that stops working. (M48)</p>
+    <p>The BOJ's own published minutes show that at the June meeting the government's representatives
+    asked it to respond flexibly on bond buying if needed. Similar requests were made at meetings in 2024
+    and 2025, so the request itself is not new. Several board members stressed the June decision was not
+    made for the government's finances. (M50) Separately, a press report based on unnamed sources says
+    the Prime Minister asked Governor Ueda in May to buy bonds if long-term rates rose; the BOJ denies
+    any link, and the report has not been confirmed. (M49) In November Ueda set a limit in parliament:
+    emergency buying is only for a market that stops working. (M48)</p>
 
     <h4>Where it pushes next</h4>
     <p><b>Bond yields</b> (mechanical): with the BOJ buying less, banks, pensions and foreigners set the
     price. <b>The government's interest bill</b> (mechanical, but slow): higher yields reach the budget
     only as old bonds are replaced with new ones. <b>A conflict of aims</b> (a reading, resting on the
-    government's standing requests and the BOJ's own backstop wording, not on any single report): if yields
-    jump, the government may want the BOJ to buy again just as the BOJ is raising rates against
-    inflation. (M50, M48) <b>Pointing the other way</b> (a reading): one forecaster expects Japanese life
-    insurers and banks to come back to bonds in 2027, which would ease the hand-off. (M82)</p>
+    government's standing requests and the BOJ's own words on emergency buying, not on any single
+    report): if yields jump, the government may want the BOJ to buy again just as the BOJ is raising
+    rates against inflation. (M50, M48) <b>Pointing the other way</b> (a reading): one forecaster expects
+    Japanese life insurers and banks to come back to bonds in 2027, which would ease the hand-off.
+    (M82)</p>
 
     <h4>What to watch</h4>
-    <p>The next Flow of Funds, around March 2027: do Japanese owners keep filling the gap? And whether "only if the market stops working"
-    holds the next time yields jump.</p>`
+    <p>The next Flow of Funds table, around March 2027, will show whether Japanese owners keep filling
+    the gap. The other test is whether "only if the market stops working" holds the next time yields
+    jump.</p>`
 };

@@ -1,7 +1,7 @@
 PAGES["political/approval"] = {
   draft: true,
   sources: ["P01", "P02", "P05", "P09", "P18", "P19", "P30", "P32", "F25"],
-  status_note: "Kyodo's phone poll is flat (50.2% in August, 50.4% in November, P09) while Jiji's in-person poll slipped from 44.1% in September to 43.2% in December and its disapproval passed 30% for the first time (30.9%, P01, P30), so the two polls disagree on direction.",
+  status_note: "Kyodo's phone poll is flat (50.2% in August, 50.4% in November, P09) while Jiji's in-person poll slipped from 44.1% in September to 43.2% in December and its disapproval passed 30% for the first time since October 2025 (30.9%, P01, P30), so the two polls disagree on direction.",
 
   trend: `
     <p><b>Holding, with a small drift.</b> Kyodo's phone poll has the cabinet near 50% since
@@ -27,7 +27,7 @@ PAGES["political/approval"] = {
             "household/fuel-subsidies", "household/power-subsidies"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Two polls, two methods</h4>
     <p>Cabinet approval is the share of people in a poll who say they support the government of the
     day: in Kyodo's November poll, about one person in two. (P09) This page uses two pollsters who ask
     in different ways. Kyodo calls people by landline and mobile phone. (P09) Jiji sends interviewers
@@ -35,7 +35,7 @@ PAGES["political/approval"] = {
     Jiji in the low 40s and Kyodo near 50 do not contradict each other. That is also why the chart
     shows only Kyodo: two lines on one chart invite a comparison the methods do not allow.</p>
 
-    <h4>Kyodo: stopped rising, not broken</h4>
+    <h4>Kyodo: no longer rising, no sharp drop</h4>
     <p>Kyodo's line peaked in September and dipped under 50% in October for the first time. That month
     a farm minister resigned and the government was questioned over how fast it responded. (P02)
     November won a little back. So support has stopped rising, but it has not dropped sharply.</p>
@@ -44,7 +44,7 @@ PAGES["political/approval"] = {
     <p>Jiji's September figure was down from the month before, after posts went to politicians linked
     to the party's slush-fund scandal over unreported political money. (P01) By December approval had
     barely moved, but disapproval rose 2.4 points. (P30) One reading: when "yes" holds and "no" grows,
-    people who had no opinion are settling on "no". That is a slow change.</p>
+    people who had no opinion are slowly settling on "no".</p>
 
     <h4>The biggest shift: women</h4>
     <p>Among women, Jiji's approval fell by about a third between taking office and October. A political
@@ -79,7 +79,7 @@ PAGES["political/approval"] = {
     to return in April 2029; how hard that step feels depends on the mood then. (F25)</p>
 
     <h4>What to watch</h4>
-    <p>Whether Jiji's disapproval keeps climbing while approval sits still. Whether women's approval
-    recovers once a newer split is published. And how both polls move after April 2027, when the
+    <p>Whether Jiji's disapproval keeps climbing while approval sits still, and whether women's approval
+    recovers once a newer split is published. Then how both polls move after April 2027, when the
     food-tax cut starts and the energy subsidies wind down.</p>`
 };

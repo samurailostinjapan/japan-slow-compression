@@ -22,7 +22,7 @@ PAGES["political/2028-election"] = {
             "fiscal/budget", "monetary/boj-rate"],
 
   commentary: `
-    <h4>What this election is</h4>
+    <h4>What is being voted on</h4>
     <p>Japan's parliament, the Diet, has two houses. The lower house chooses the prime minister. The
     upper house does not, but every law must pass it too. Its members serve six-year terms and half the
     seats are up every three years, so summer 2028 renews half the house. The ruling coalition is the
@@ -75,8 +75,8 @@ PAGES["political/2028-election"] = {
     pressure on the food-tax restoration and, through the governor's appointment, the BOJ.</p>
 
     <h4>What to watch</h4>
-    <p>The unified local elections on April 11, 2027, and above all the prefectures that are shrinking fast and
-    have long been LDP ground. The LDP leadership vote in September 2027. Whether a third
-    party joins before summer 2028. And whether restoring the food tax becomes a campaign issue, or stays
-    on schedule.</p>`
+    <p>The unified local elections on April 11, 2027, above all in the prefectures that are shrinking fast
+    and have long been LDP ground, and then the LDP leadership vote in September 2027. Also whether a third
+    party joins before summer 2028, and whether restoring the food tax becomes a campaign issue or stays on
+    schedule.</p>`
 };

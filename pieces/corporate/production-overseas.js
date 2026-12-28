@@ -17,14 +17,14 @@ PAGES["corporate/production-overseas"] = {
     owning, not selling: trade in goods was about even in 2025, slightly in the red, while income from
     what Japan owns abroad was ¥41.8T. (M61)</p>
     <p><b>Where it stays:</b> about ¥11T a year of that income is reinvested abroad and never comes home. (M74)</p>
-    <p class="cap">Slow, not sudden: the overseas production share barely moved, and in FY2024 a smaller
+    <p class="cap">The shift is slow: the overseas production share barely moved, and in FY2024 a smaller
     share of the income stayed abroad than in any year since FY2012. (H45, M74)</p>`,
 
   affects: ["fx/yen-level", "household/real-wages", "fiscal/taxes",
             "corporate/labor-shortage", "demographic/aging", "fiscal/local-finances"],
 
   commentary: `
-    <h4>What these numbers are</h4>
+    <h4>Where the figures come from</h4>
     <p>Of every three things Japan's manufacturers make, about one is made abroad.
     (H45) The production and sales shares come from a yearly survey by JBIC, Japan's state bank for overseas
     business, of manufacturers that operate abroad. They are the firms' own answers, not a census. (H45)
@@ -40,7 +40,7 @@ PAGES["corporate/production-overseas"] = {
     <h4>From seller to owner</h4>
     <p>In 2025 trade in goods was roughly even, a small deficit. But income from what Japan owns abroad
     was ¥41.8T, and about ¥26T of that came from factories and firms Japanese companies own there. (M61)
-    Japan now earns mainly as an owner, not as a seller. November shows the same shape: exports rose
+    Japan now earns mainly as an owner. November points the same way: exports rose
     11.5% in value but fell in volume. The gain came from prices, not from making more. (H72)</p>
 
     <h4>How much comes home</h4>
@@ -69,8 +69,9 @@ PAGES["corporate/production-overseas"] = {
     slow and can look flat for years, and in some years it may not be moving at all.</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>The yen</b> (a reading). A record surplus that mostly stays abroad creates little demand for
-    yen. (M61) <b>Pay and taxes</b> (a reading). Profit made and reinvested abroad adds less to wages and
+    <p><b>The yen</b> (a reading). About ¥11 trillion a year of the overseas income behind
+    Japan's record surplus is reinvested abroad and never changed into yen, so it does nothing to support
+    the currency. (M61) <b>Pay and taxes</b> (a reading). Profit made and reinvested abroad adds less to wages and
     tax at home than the same profit made in Japan. <b>Factory towns</b> (a reading). They feel it first
     when new capacity goes elsewhere. <b>The labor shortage</b> (a reading). Firms short of workers at home
     have one more reason to build abroad.</p>

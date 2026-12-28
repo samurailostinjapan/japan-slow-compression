@@ -43,11 +43,12 @@ PAGES["fx/us-pressure"] = {
     this shows that it's not." (M39) Once the market knows the size, the threat is worth less.</p>
 
     <h4>Where the US really pushes: the BOJ</h4>
-    <p>In public, on August 30, the Treasury Secretary called the yen "pretty well contained" and said he was "not going to tell" the Bank of Japan (BOJ) what to do. (M02) But in a press report, an
-    unnamed US official told NHK that in private meetings he called for further rate rises and a clear plan for Japan's finances. That
-    is second-hand, and Reuters could not confirm the meetings. (M03) Japan's finance minister said there
-    was no specific request. (M10) One reading: Washington wants a stronger yen to come from higher
-    Japanese rates, not from US money.</p>
+    <p>In public, on August 30, the Treasury Secretary called the yen "pretty well contained" and said he
+    was "not going to tell" the Bank of Japan (BOJ) what to do. (M02) But in a press report, an unnamed
+    US official told NHK that in private meetings the Treasury Secretary called for further rate rises
+    and a clear plan for Japan's finances. That is second-hand, and Reuters could not confirm the
+    meetings. (M03) Japan's finance minister said there was no specific request. (M10) One reading:
+    Washington wants a stronger yen to come from higher Japanese rates, not from US money.</p>
 
     <h4>The rulebook</h4>
     <p>Twice a year the US Treasury reports on other countries' currencies. Its tests catch countries that
@@ -56,10 +57,10 @@ PAGES["fx/us-pressure"] = {
     2026, a softer "normalization would help" in July 2026. (M81)</p>
 
     <h4>The US bond question</h4>
-    <p>To defend the yen past its cash, Japan would have to sell some of its US government bonds. No US law
-    requires approval, but since 2022 the US has asked for "prior consultations" before intervention. (M81)
-    One reading: Washington would accept such sales more easily if the BOJ raised rates faster. That is a
-    possible path, not a current proposal.</p>
+    <p>To keep defending the yen once its cash ran out, Japan would have to sell some of its US
+    government bonds. No US law requires approval, but since 2022 the US has asked for "prior
+    consultations" before intervention. (M81) One reading: Washington would accept such sales more easily
+    if the BOJ raised rates faster. That is a possible path, not a current proposal.</p>
 
     <h4>The other side</h4>
     <p>The US is not against a stronger yen (a reading, from three signs). Its July currency report calls the yen substantially

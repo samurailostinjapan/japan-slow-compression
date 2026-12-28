@@ -21,13 +21,13 @@ PAGES["demographic/food-self-sufficiency"] = {
     Average age 67.7. (D47)</p>
     <p><b>The plan:</b> the government expects farm workers to fall by about 389,000 by FY2028,
     and counts on foreign workers for about a quarter of the gap. (D50)</p>
-    <p class="cap">A flat number can hide big change: farming and rice eating
-    shrank together, so the share held still. (D49)</p>`,
+    <p class="cap">Farming and rice eating shrank together, so the share held
+    still. (D49)</p>`,
 
   affects: ["household/food-prices", "demographic/foreign-workers", "fx/yen-level"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Counted in calories, counted in money</h4>
     <p>Food self-sufficiency on a calorie basis is the share of the calories people eat that Japan
     grows itself. Meat, milk and eggs count as Japanese only for the part raised on Japanese feed.
     At 37%, roughly two of every three calories on a Japanese plate come from abroad. The figure
@@ -71,8 +71,7 @@ PAGES["demographic/food-self-sufficiency"] = {
     <h4>Where it pushes next</h4>
     <p><b>Food prices (a strong link):</b> most calories are bought abroad in foreign currency, so a
     weaker yen makes the same food cost more. <b>Imports and foreign farm workers (a reading):</b> if
-    farms lose workers faster than the plan expects, Japan leans further on both. Food links
-    demographics to the yen and household budgets.</p>
+    farms lose workers faster than the plan expects, Japan leans further on both.</p>
 
     <h4>What to watch</h4>
     <p>Each August's new rate: does it stay inside the 37–41% band, or break below it? (D55) Each

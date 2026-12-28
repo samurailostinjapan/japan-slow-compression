@@ -29,10 +29,10 @@ PAGES["fiscal/defense"] = {
             "corporate/production-overseas", "political/approval"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>The new plan is about half as big again as the current one, and each year of it
-    costs about as much as this year's first budget set aside for interest. (F52, F34) A five-year defense plan sets a total; each year's budget then fills it in. The new plan, FY2027–31, is
-    54% bigger than the current ¥43T plan. The prime minister said it came from adding up needs, not from a
+    <h4>A total for five years</h4>
+    <p>A five-year defense plan sets a total; each year's budget then fills it in. The new plan, FY2027–31, is
+    54% bigger than the current ¥43T plan, and each year of it costs about as much as this year's first budget
+    set aside for interest. (F52, F34) The prime minister said it came from adding up needs, not from a
     percentage target. (F52)</p>
 
     <h4>How the number was settled</h4>
@@ -55,7 +55,7 @@ PAGES["fiscal/defense"] = {
 
     <h4>The weak yen buys less</h4>
     <p>The current plan was priced at ¥108 to the dollar. A Defense Ministry review this year used ¥157–163,
-    and main equipment costs 40–70% more than in FY2023. (F18) So the same yen buys much less. A press
+    and main equipment costs 40–70% more than in FY2023. (F18) A press
     report, based on anonymous sources and not final, says replacing Japan's four oldest Aegis destroyers
     slips from about 2032 to about 2037. If confirmed, older ships are kept longer and the cost moves past
     the plan. (F55)</p>
@@ -64,8 +64,8 @@ PAGES["fiscal/defense"] = {
     <p>A government chart in the budget papers names a source for every part of the plan. About ¥16T is
     new: ¥7.5T from budget reform, nearly ¥4T from existing taxes bringing in more, nearly ¥4T from continued spending cuts and
     about ¥1T of one-off money. A defense fund adds ¥3.5–4.5T. (F74) A corporate tax rise may add ¥0.9T a year,
-    but only by 2031. (F52) Several of these are targets or one-time money, for a cost that continues (a reading). "Higher
-    revenue" also leans on prices and a weak yen continuing to lift tax, which is a reading, not a plan.
+    but only by 2031. (F52) Several of these are targets or one-time money, for a cost that continues (a reading). The extra
+    money from existing taxes also leans on prices and a weak yen continuing to lift tax, which is a reading, not a plan.
     (F52) Taxes for the current plan are already law: a corporate surtax from April 2026, a defense income
     tax from January 2027 and tobacco steps to 2029. (F19)</p>
 

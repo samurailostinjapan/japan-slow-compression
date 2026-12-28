@@ -25,12 +25,11 @@ PAGES["household/food-prices"] = {
 
   commentary: `
     <h4>Two different measures</h4>
-    <p>For every food item makers planned to price up in early 2026, about four are lined up for early
-    2027. (H46) The big count comes from Teikoku Databank, a credit research firm. It asks 195 major food and
-    drink makers which products they plan to price up, and adds them together. (H46) It counts
-    products, not yen: it does not say how big each rise is. The official food rate is the average
-    change across everything people buy as food. One is a queue of plans; the other is prices already
-    on the shelf.</p>
+    <p>For every food item with a price rise planned for early 2026, about four are lined up for early
+    2027. (H46) The count comes from Teikoku Databank, a credit research firm. It asks 195 major food
+    and drink makers which products they plan to raise prices on, and adds them together. (H46) It
+    counts products and does not say how big each rise is. The official food rate is the average change
+    across everything people buy as food, at prices already on the shelf.</p>
 
     <h4>Why makers keep raising prices</h4>
     <p>The reasons are the same every round: raw materials, imported ingredients, energy, packaging,
@@ -43,11 +42,10 @@ PAGES["household/food-prices"] = {
     <p>For decades a price rise in Japan was close to an apology. This autumn the restaurant chain
     Saizeriya added ¥20 to a dish with a statement blaming its own "lack of effort", and Uniqlo pulled
     back a rise on socks after a backlash. (H20) Food makers have moved further: they have raised
-    prices every April and October since 2022. (H46) The other side: one economist
-    quoted in the same report says shoppers still set the limit on prices, and that a real change in mindset could take
+    prices every April and October since 2022. (H46) But one economist quoted in the same report says shoppers still set the limit on prices, and that a real change in mindset could take
     three to four years. (H20)</p>
 
-    <h4>Why so many now: the tax cut</h4>
+    <h4>Raising prices before the tax cut</h4>
     <p>The consumption tax (Japan's sales tax) on food drops from 8% to 1% for two years from April
     2027. (P28) A Meiji executive said consumers will not accept price hikes after April. So rises
     are pulled forward into the months before the cut; Teikoku Databank calls them "irregular". Kagome,
@@ -57,8 +55,8 @@ PAGES["household/food-prices"] = {
     <p>The biggest single reason is rice. It cost 37.1% more than a year earlier in November 2025, and
     33.1% less in November 2026. By our own rough sum, that is more than half of the slowdown in food without
     fresh food. Leave rice out too, and the rate eased from 5.4% in December 2025 to 3.5% in August, then stopped
-    falling: it was 3.8% in November. (H74) Part of the gap is timing: announced rises reach the shelf, and the index, later. Part is what people notice. Food is what people buy
-    most often, which is likely one reason felt prices run so far ahead of the official rate
+    falling: it was 3.8% in November. (H74) Part of the gap is timing: announced rises reach the shelf, and the index, later. There
+    is also what people notice: food is what they buy most often, which is likely one reason felt prices run so far ahead of the official rate
     (a reading).</p>
 
     <h4>What the cut can and cannot do</h4>

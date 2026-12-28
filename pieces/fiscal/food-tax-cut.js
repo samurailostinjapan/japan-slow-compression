@@ -1,7 +1,7 @@
 PAGES["fiscal/food-tax-cut"] = {
   draft: true,
   sources: ["F74", "F25", "F16", "F06", "F43", "F47", "F49", "F53", "P28", "P30", "P32", "F51", "H46", "P09"],
-  status_note: "For the state: the cut passed in December (P28) is planned to cost ¥2.0T in FY2027 plus ¥0.6T for an early worker benefit, and about ¥4T in a full year, while the clearly new money in the draft is ¥1.0T from the currency account (F74, F49).",
+  status_note: "For the state: the cut, passed in December (P28), is planned to cost ¥2.0T in FY2027 plus ¥0.6T for an early worker benefit, and about ¥4T in a full year, while the clearly new money in the draft is ¥1.0T from the currency account (F74, F49).",
   status_as_of: "Dec 25, 2026",
 
   trend: `
@@ -30,8 +30,9 @@ PAGES["fiscal/food-tax-cut"] = {
 
   commentary: `
     <h4>What the law does</h4>
-    <p>On a thousand yen of groceries, the tax drops from eighty yen to ten. Consumption tax
-    is Japan's sales tax, paid at the till. On food bought in shops it falls from 8% to 1% for two years, April 2027 to March 2029. The law has no clause to extend it. (F25) It is the first cut
+    <p>Consumption tax is Japan's sales tax, paid at the till. On food bought in shops it falls from 8% to 1% for
+    two years, April 2027 to March 2029. On a thousand yen of groceries, that is ten yen of tax where it used to
+    be eighty. The law has no clause to extend it. (F25) It is the first cut
     to the consumption tax since the tax began in 1989. (F16) Eating in at restaurants stays at 10%. (F47)</p>
 
     <h4>What it costs</h4>
@@ -52,7 +53,7 @@ PAGES["fiscal/food-tax-cut"] = {
     <p>The government named the source in December: the surplus of the account that holds Japan's dollar
     reserves. It earns interest on those dollars. Normally 30% of each year's surplus is kept back as a
     cushion; for two to three years, all of it goes to the budget. (F47)</p>
-    <p>But the other 70% already pays for every year's budget. Only the kept-back slice is new money: about
+    <p>But the other 70% already goes into the budget every year. Only the kept-back slice is new money: about
     ¥1T a year, about ¥2T of the ~¥10T. (F49) The surplus is large because the yen is weak and US rates are
     high, and one analysis expects it to shrink from FY2027. (F49) One reading: the relief is paid for, in
     part, by betting the yen stays weak.</p>
@@ -76,7 +77,7 @@ PAGES["fiscal/food-tax-cut"] = {
     <h4>Where it pushes next</h4>
     <p>Tax revenue, which grows less while the cut runs (measured). (F06) Local finances, which pay a third of
     the permanent benefit (measured, draft split). (F53) The dollar reserves' cushion (measured). (F49) The
-    2028 upper-house election, held just before the rate returns (a reading).</p>
+    2028 upper-house election, held less than a year before the rate returns (a reading).</p>
 
     <h4>What to watch</h4>
     <div class="marks">

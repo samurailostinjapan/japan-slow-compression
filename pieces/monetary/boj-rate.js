@@ -29,11 +29,12 @@ PAGES["monetary/boj-rate"] = {
             "corporate/zombie-firms", "corporate/bankruptcies"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>For a household with a floating-rate mortgage whose payment came up for review this
-    year, the typical payment rose about ¥5,000 a month. (H28) The policy rate is the interest rate banks charge each other to borrow overnight, and the BOJ
+    <h4>What the policy rate does</h4>
+    <p>The policy rate is the interest rate banks charge each other to borrow overnight, and the BOJ
     steers it. Floating-rate mortgages and many company loans are priced off it, so when it moves,
-    monthly payments follow. 1.5% is the highest since 1995. (M85)</p>
+    monthly payments follow. For a household with a floating-rate mortgage whose payment came up for
+    review this year, the typical payment rose about ¥5,000 a month. (H28) At 1.5%, the rate is the
+    highest since 1995. (M85)</p>
 
     <h4>Why the steps sped up</h4>
     <p>In 2024 and 2025 the BOJ moved about twice a year; 2026 brought three hikes, the first such
@@ -46,7 +47,7 @@ PAGES["monetary/boj-rate"] = {
 
     <h4>Still low next to everyone else</h4>
     <p>Among ten major central banks, Japan's rate is ninth; only Switzerland is lower. The US sits at
-    about 4%. (M88) The gap with the US has narrowed over two years, yet the yen is weaker, not stronger. (M88)</p>
+    about 4%. (M88) The gap with the US has narrowed over two years, yet the yen is weaker. (M88)</p>
 
     <h4>Two votes against</h4>
     <p>Board members Asada and Sato voted no in December, both pointing to the "cumulative effects" of
@@ -77,7 +78,8 @@ PAGES["monetary/boj-rate"] = {
     "in opposition"; he is the only one in that survey to give this reason. (M86)</p>
 
     <h4>What to watch</h4>
-    <p>The meetings on January 21–22 and March 17–18. (M85) The word "accommodative": the BOJ ties further
-    hikes to it, so dropping it would likely signal a stop. (M78) The 2027 spring wage
-    talks, forecast near 5%. (M56) And whether a third board member joins the two who said no.</p>`
+    <p>The BOJ meets on January 21–22 and March 17–18. (M85) It ties further hikes to the word
+    "accommodative", so dropping that word would likely signal a stop. (M78) The 2027 spring wage talks,
+    forecast near 5%, are another sign to follow. (M56) So is whether a third board member joins the two
+    who said no.</p>`
 };

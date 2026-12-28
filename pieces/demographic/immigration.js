@@ -22,14 +22,13 @@ PAGES["demographic/immigration"] = {
     <p><b>Leaving for good:</b> people who gave up their status when they left. (D73)</p>
     <table><tr><th>Status</th><th>2018</th><th>2023</th><th>2024</th><th>2025</th></tr><tr><td>Permanent resident</td><td>184</td><td>285</td><td>314</td><td>478</td></tr><tr><td>Long-term resident</td><td>956</td><td>1,139</td><td>1,684</td><td>2,019</td></tr><tr><td>Spouse of a Japanese</td><td>1,576</td><td>1,567</td><td>1,563</td><td>1,717</td></tr></table>
     <p class="cap">Small next to about 918,000 permanent residents at the end of 2024, and it misses anyone who left on a re-entry permit and never came back. The rise came before the 2026 fees and rules. (D73)</p>
-    <p class="cap">Two directions: the count keeps rising while the doors to settling for good
-    get narrower.</p>`,
+    <p class="cap">The count keeps rising even as settling for good gets harder.</p>`,
 
   affects: ["demographic/foreign-workers", "corporate/labor-shortage", "fiscal/pensions",
             "political/anti-foreigner-mood"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Two counts of foreign residents</h4>
     <p>The Immigration Services Agency counts foreign nationals living in Japan on medium- and
     long-term visas, plus permanent residents. At the end of June 2026 there were about 4.28 million, a record; about 961,000 of them are permanent residents. (D15) The census counts
     differently and finds fewer, about 3.84 million in October 2025. Different dates and rules,
@@ -54,7 +53,7 @@ PAGES["demographic/immigration"] = {
     savings to cover it), and everyday-level Japanese. Unpaid taxes or premiums count against an
     applicant. (D14) The income part already applies to anyone who applied from April 2026. It is one national average for each household size, so it is harder to reach where pay is low. (D74) Health-insurance and pension payment records will also be shared with the
     immigration agency for visa screening. (P10)</p>
-    <p>The payment rule has context. Among foreign residents in the self-employed national pension,
+    <p>Some background on the payment rule: among foreign residents in the self-employed national pension,
     the final payment rate was 55.0%, against 85.6% overall. But most foreigners in public pensions,
     about two in three, are in company pensions, where premiums are taken from pay at work.
     (D13)</p>

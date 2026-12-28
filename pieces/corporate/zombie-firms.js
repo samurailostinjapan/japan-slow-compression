@@ -17,7 +17,7 @@ PAGES["corporate/zombie-firms"] = {
     they own, all at once. (H18)</p>
     <p><b>The COVID loans:</b> about ¥10.7T still under public guarantee at the end of March 2026,
     about half the 2021 peak. (H76)</p>
-    <p class="cap">Better, with a catch: the count fell, but on numbers from before most rate rises,
+    <p class="cap">The count fell, but on numbers from before most rate rises,
     and part of the calm is loans pushed forward.</p>`,
 
   affects: ["corporate/bankruptcies", "monetary/boj-rate", "fiscal/budget",
@@ -52,7 +52,7 @@ PAGES["corporate/zombie-firms"] = {
     <h4>The loans pushed forward</h4>
     <p>During COVID, banks lent firms money with no interest and no repayment for the first years,
     called "zero-zero" loans, backed by a public guarantee. About a quarter is paid off and about 40%
-    is being repaid. (H76) But many loans are quietly stretched. Banks said yes to 98.6% of small firms'
+    is being repaid. (H76) But many loans are being stretched. Banks said yes to 98.6% of small firms'
     requests to change loan terms. (H57) The government's own small-business agency says that,
     counting loans simply replaced by a new loan of the same size, real term changes are near 15%, not
     the official 8%. (H76)</p>
@@ -62,7 +62,8 @@ PAGES["corporate/zombie-firms"] = {
     of business conditions. In December, small firms said borrowing rates were rising, but they saw banks'
     willingness to lend and their own cash position as unchanged. (H71) Failures tied to COVID loans fell
     28.9% in January–November, and firms overall are far sturdier than in 1990: equity was about 19% of
-    assets then, about 42% now. (H69) One reading is that the stress is in the weakest firms, not in the average one.</p>
+    assets then, about 42% now. (H69) One reading is that the stress sits with the weakest firms rather
+    than the average one.</p>
 
     <h4>Where it pushes next</h4>
     <p><b>Bankruptcies</b> (measured). The 36,000 weakest firms are the pool most future failures come
@@ -73,7 +74,7 @@ PAGES["corporate/zombie-firms"] = {
     are mostly tiny local employers that cannot easily pay more.</p>
 
     <h4>What to watch</h4>
-    <p>TDB's next zombie count, about January 2027, the first with higher rates in it. And whether small
-    firms in the March Tankan start to say banks are less willing to lend: that would mean loans are not
-    just costlier, but harder to get.</p>`
+    <p>TDB's next zombie count, about January 2027, the first with higher rates in it. Also whether small
+    firms in the March Tankan start to say banks are less willing to lend: that would mean loans are harder
+    to get as well as costlier.</p>`
 };

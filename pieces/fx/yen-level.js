@@ -4,10 +4,10 @@ PAGES["fx/yen-level"] = {
   status_note: "A dollar cost 155.86 yen on average in December 2025 and 161.14 in December 2026 so far, and every month since September has been weaker than the one before (156.39, 157.93, 159.01, 161.14) (M92).",
 
   trend: `
-    <p><b>A dollar costs about 12% more yen than in spring 2025, even with rate rises.</b> A dollar cost about 144 yen on
-    average in April 2025 and about 161 in December 2026. Start to end, January 2025 to now, the change
-    looks small, but the yen first rose, then slid back: after the government's buying in summer 2026 it
-    bounced, then drifted back toward its July low.</p>`,
+    <p><b>A dollar costs about 12% more yen than in spring 2025, even with rate rises.</b> A dollar cost
+    about 144 yen on average in April 2025 and about 161 in December 2026. Compare only January 2025 with
+    now, and the change looks small. In between, the yen first rose, then slid back. After the
+    government's buying in summer 2026 it bounced, then drifted back toward its July low.</p>`,
 
   data: `
     <img src="charts/fx/yen-level-c1.svg" alt="Yen per dollar, monthly average, January 2025 to December 2026: from about 156 down to 144 in spring 2025, up to 162.5 in July 2026, back down to 156 in September, 161 in December">
@@ -33,10 +33,10 @@ PAGES["fx/yen-level"] = {
 
   commentary: `
     <h4>What this number is</h4>
-    <p>The chart shows how many yen one US dollar costs. A higher number means a weaker yen: every
-    dollar's worth of imported oil, gas, wheat or animal feed costs more yen. Japan buys much of its
-    energy and food abroad, so this one number reaches almost every bill. A weak yen is not a crash; it
-    works like a slow leak.</p>
+    <p>This is how many yen one US dollar costs. A higher number means a weaker yen: every dollar's worth
+    of imported oil, gas, wheat or animal feed costs more yen. Japan buys much of its energy and food
+    abroad, so this one number reaches almost every bill. A weak yen is not a crash; its cost builds up
+    slowly.</p>
 
     <h4>The summer low and the bounce</h4>
     <p>In late July the dollar reached about 164 yen. (M35) The yen fell during a Middle East energy shock.
@@ -48,10 +48,10 @@ PAGES["fx/yen-level"] = {
     <p>The "rate gap" is the difference between interest rates in the US and in Japan. Money tends to
     flow toward the higher rate, so a wide gap weighs on the yen. The gap between the two central
     banks' rates shrank by about 1.5 percentage points over two years, yet the yen ended weaker. (M88)</p>
-    <p>That central-bank gap is the simple version. Currency traders watch more closely the gap on
-    longer loans, such as 10-year government bonds, and that gap after expected inflation (the "real"
-    gap), because that is what an investor actually earns by holding one currency over the other.
-    Those longer gaps can stay wide while the central-bank gap closes.</p>
+    <p>That central-bank gap is the simple version. Currency traders watch two other gaps more closely:
+    the one on longer loans, such as 10-year government bonds, and that same gap after expected inflation
+    (the "real" gap). They do so because that is what an investor actually earns by holding one currency
+    over the other. Those longer gaps can stay wide while the central-bank gap closes.</p>
     <p>Markets trade where rates are going, not only where they are. The US central bank,
     the Fed, turned from cutting to raising, and raised again on December 9, to 4.0–4.25%. (M75)
     Japan's rate is 1.5%, so holding dollars still pays more. Against that, without the Bank of Japan's

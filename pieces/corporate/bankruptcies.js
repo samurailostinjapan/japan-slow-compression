@@ -18,14 +18,14 @@ PAGES["corporate/bankruptcies"] = {
     <p><b>This year:</b> 5,373 failures from April to September 2026, about nine in ten at firms with
     fewer than ten workers (Tokyo Shoko Research count). (H11)</p>
     <p><b>Right now:</b> 934 in October, down 3.2% from a year earlier, the second monthly fall in a row. (H21)</p>
-    <p class="cap">Two things at once: the yearly level is high, the latest months are lower, and
+    <p class="cap">The yearly level is high, but the latest months are lower, and
     failures tied to COVID loans are falling. (H21, H69)</p>`,
 
   affects: ["corporate/zombie-firms", "corporate/labor-shortage", "household/real-wages",
             "fiscal/budget", "monetary/boj-rate", "demographic/aging"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>What counts as a bankruptcy</h4>
     <p>A bankruptcy here is a legal failure: the firm goes to court or stops paying its debts, and owes
     at least ¥10m. Two private credit bureaus count them, Teikoku Databank (TDB) and
     Tokyo Shoko Research (TSR). Their rules differ a little, so their totals never match and should not
@@ -38,8 +38,7 @@ PAGES["corporate/bankruptcies"] = {
     failing are small. But the count has risen four years in a row. (H77)</p>
 
     <h4>Who is failing: the very small</h4>
-    <p>Almost all failures are tiny businesses. From April to September 2026, about 90% had fewer than
-    ten workers. (H11) In October, three in four owed less than ¥100m, and services, restaurants
+    <p>From April to September 2026, about 90% of the firms that failed had fewer than ten workers. (H11) In October, three in four owed less than ¥100m, and services, restaurants
     included, were the largest group. (H21)</p>
     <p>Small pubs show it most clearly. TSR counted 167 izakaya failures in January–September 2026,
     the most for that period since 1989 and up from 98 before COVID, in 2019. Nine in ten had fewer

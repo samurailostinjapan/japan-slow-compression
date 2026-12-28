@@ -6,7 +6,7 @@ PAGES["household/fuel-subsidies"] = {
   trend: `
     <p><b>Gasoline is held near ¥175 a litre by a subsidy, and the way
     out keeps moving.</b> Heating oil gets the same support per litre but is still up about 20% on a
-    year, hitting hardest the northern and rural homes that heat with it.</p>`,
+    year, and that falls hardest on the northern and rural homes that heat with it.</p>`,
 
   data: `
     <img src="charts/household/fuel-subsidies-c2.svg" alt="Kerosene price per 18-litre can, monthly, January 2015 to December 2026: Hokkaido delivered rises from about ¥1,560 to ¥2,846, national store price to ¥2,642">
@@ -57,15 +57,15 @@ PAGES["household/fuel-subsidies"] = {
 
     <h4>The gasoline exit that wasn't taken</h4>
     <p>In early July the gap nearly closed: unsupported gasoline cost about ¥173, only about ¥3 above
-    the target. That was the cheapest moment to stop. Support stayed, and by November the gap was back
+    the target. That was the cheapest moment to stop, but support stayed, and by November the gap was back
     near ¥52. (P15) A plan to let the target rise ¥5 a month from December was paused after one step;
     on December 18 the target was held at ¥175 until early spring. (P32) One reading is that support
     ends when it is forced, not when it is cheap.</p>
-    <p>The other side (measured): the Middle East risk behind the program is real, it restarted after the strikes
-    on Iran in late February, and the gap has shrunk from about ¥52 to about ¥24 as crude eased. A
-    smaller gap makes an exit cheaper. (P15, P32)</p>
+    <p>The other side (measured): the Middle East risk behind the program is real, and the program
+    restarted after the strikes on Iran in late February. The gap has also shrunk from about ¥52 to
+    about ¥24 as crude eased, and a smaller gap makes an exit cheaper. (P15, P32)</p>
 
-    <h4>The tax lever is already spent</h4>
+    <h4>The fuel tax cuts are already used</h4>
     <p>The extra gasoline tax of ¥25.1 a litre ended at the end of 2025, and the extra diesel tax in
     April 2026. The ¥222 price is after both. So if the subsidy goes, nothing else stands between the
     world price and the pump. Trucks carry 91.8% of Japan's freight by weight, so diesel costs spread

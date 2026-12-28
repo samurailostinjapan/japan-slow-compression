@@ -17,14 +17,14 @@ PAGES["corporate/tariffs"] = {
     no start date is set. (H39)</p>
     <p><b>How firms feel:</b> large manufacturers' mood in the BOJ's December survey was the best since
     1991. (H71)</p>
-    <p class="cap">Mixed signals: the tariff is going up, big-firm mood is at a 35-year high, and two
+    <p class="cap">The tariff is going up while big-firm mood is at a 35-year high, and two
     surveys disagree on carmakers. (H71, H60)</p>`,
 
   affects: ["fx/us-pressure", "fx/yen-level", "corporate/production-overseas",
             "household/real-wages", "political/approval"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>Which goods this rate covers</h4>
     <p>The chart shows the combined US tariff on most Japanese goods: the normal base rate plus the extra
     charges on top. It leaves out goods under a separate US law, Section 232, which covers cars and car
     parts, steel, aluminium, copper, chips and patented medicines. Those are many of Japan's largest

@@ -1,6 +1,6 @@
 PAGES["monetary/boj-etfs"] = {
   draft: true,
-  sources: ["M32", "M33", "M59", "M67", "F29", "F47"],
+  sources: ["M32", "M33", "M59", "M67", "F29", "F47", "F75"],
   status_note: "The BOJ decided to sell its stock funds faster (about ¥860bn a year instead of ¥330bn), but those sales only start in January 2027, so nothing measured has moved yet (M32).",
 
   trend: `
@@ -24,12 +24,12 @@ PAGES["monetary/boj-etfs"] = {
 
   commentary: `
     <h4>What these funds are</h4>
-    <p>The BOJ owns a big slice of the stock market through funds, and from January it
-    sells them about two and a half times faster, with the money already promised to repay new government
-    borrowing. (M32, F29) An ETF (exchange-traded fund) is a fund that holds a basket of company shares, so buying one is
+    <p>An ETF (exchange-traded fund) is a fund that holds a basket of company shares, so buying one is
     like buying a small slice of the whole stock market. During its long years of easing, the BOJ bought
     them to support share prices. Shares have since risen a lot, so the pile is now worth far more than
-    the BOJ paid (a press report puts the gain at a record). (M59)</p>
+    the BOJ paid (a press report puts the gain at a record). (M59) From January the BOJ, which owns a big
+    slice of the stock market through these funds, sells them about two and a half times faster, with the
+    money already promised to repay new government borrowing. (M32, F29)</p>
 
     <h4>The new pace</h4>
     <p>On October 30 the BOJ decided to sell about ¥860bn a year from January 2027, up from about ¥330bn.
@@ -37,12 +37,13 @@ PAGES["monetary/boj-etfs"] = {
     it sells without regard to the government's finances. (M33)</p>
 
     <h4>Where the money goes</h4>
-    <p>A week after the decision, Prime Minister Takaichi told parliament the sale proceeds would
-    repay bonds issued for economic-security spending (making the country less dependent on others for key goods and technology).
-    (M33) The government's draft budget policy for the year from April 2027 made it official. These
-    "bridge bonds" are borrowing that covers the gap until the money arrives. They sit in a separate account, to be repaid with the
-    BOJ's extra fund gains, and are left out of the main debt and budget-balance measures. It is the
-    first official document to tie a BOJ asset to a budget line. (F29)</p>
+    <p>A week after the decision, Prime Minister Takaichi told parliament the sale proceeds would repay
+    bonds issued for economic-security spending (making the country less dependent on others for key
+    goods and technology). (M33) The government's draft budget policy for the year from April 2027 made
+    it official. These "bridge bonds" are borrowing that covers the gap until the money arrives. They sit
+    in a separate account, to be repaid with the BOJ's extra fund gains, and are left out of the main
+    debt and budget-balance measures. The policy is the first official document to tie a BOJ asset to a
+    budget line. (F29)</p>
     <p>It is not the only such arrangement. The food-tax cut, about ¥10T over two years, is to be paid from
     the surplus of the government's foreign-currency account. (F47) One reading: the government is looking
     for money that does not show up as new borrowing. The other side, in the same budget policy:
@@ -59,10 +60,11 @@ PAGES["monetary/boj-etfs"] = {
     BOJ as rates rise. More selling for the first job leaves less for the second. (M67)</p>
 
     <h4>The gains move with the market</h4>
-    <p>The same press report put the BOJ's bonds at a record paper loss of about ¥55T. (M59) Taken at face
-    value, the fund gain is the bigger of the two. Neither figure has been checked here against the BOJ's
-    own report, and a paper loss on bonds held to repayment is not cash lost. The firmer point comes from
-    the BOJ's own published accounts: fund dividends are what covered its interest gap last year. (M67)</p>
+    <p>The same press report put the BOJ's bonds at a record paper loss of about ¥55T. (M59) If both
+    figures are right, the fund gain is the bigger of the two. Neither figure has been checked here
+    against the BOJ's own report, and a paper loss on bonds held to repayment is not cash lost. The
+    firmer point comes from the BOJ's own published accounts: fund dividends are what covered its
+    interest gap last year. (M67)</p>
     <p>And the gain depends on shares. The Nikkei stock index fell more than 5% in one day in early
     November. (M33) If shares fall, the repayment money shrinks just when tax revenue tends to weaken.</p>
 
@@ -74,7 +76,7 @@ PAGES["monetary/boj-etfs"] = {
     interest paid both mean less left over for the state. (M67)</p>
 
     <h4>What to watch</h4>
-    <p>How the bridge bonds show up in the government's bond plan: inside or outside the headline
-    numbers. The BOJ's accounts for the year to
-    March 2027, likely in late May, for the gap between interest paid and earned. (M67)</p>`
+    <p>The government's bond plan has settled one question: the bridge bonds, ¥1.9T in FY2027, are listed
+    outside the ¥39.5T of new bonds. (F75) Next come the BOJ's accounts for the year to March 2027, likely in late May, for the gap between
+    interest paid and earned. (M67)</p>`
 };

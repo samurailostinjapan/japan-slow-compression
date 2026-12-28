@@ -26,7 +26,7 @@ PAGES["household/rent"] = {
             "demographic/foreign-workers"],
 
   commentary: `
-    <h4>What these numbers are</h4>
+    <h4>What landlords are asking</h4>
     <p>Someone renting a one-room flat in Tokyo today is asked about ¥10,000 a month more than a year
     ago. (H26) The rents here are asking rents: what landlords list for flats on the market in Tokyo's 23
     wards, management fees included. They come from At Home, a property listing firm. (H26) They show
@@ -34,8 +34,8 @@ PAGES["household/rent"] = {
 
     <h4>Why the official rent barely moves</h4>
     <p>The rent line in the price index covers all tenants, and most are in old contracts that rarely
-    change. So it moves slowly: in Tokyo's wards it was up 2.0% in September. (H26) There is a second
-    reason. Rent actually paid by tenants is only about 2% of the national price index. A much larger
+    change. So it moves slowly: in Tokyo's wards it was up 2.0% in September. (H26) The second reason is
+    weight: rent actually paid by tenants is only about 2% of the national price index. A much larger
     part, about 16%, is an estimate of what homeowners would pay if they rented their own homes. The index
     used for real wages leaves that estimate out. (R13)</p>
 
@@ -49,7 +49,7 @@ PAGES["household/rent"] = {
     in 2024, and housing starts in 2025 fell to a 20-year low, mostly because builders rushed ahead of
     a rule change. (D16) Loans are getting dearer as the BOJ raises rates. One reading of the chain:
     people who might have bought keep renting, and landlords facing higher costs reset rents when a
-    tenant moves out. Investors are making the same bet. Tokyo office and shop buildings trade at
+    tenant moves out. Investors are counting on higher rents too: Tokyo office and shop buildings trade at
     yields of 2.5–3%, about what a government bond pays, so the return depends on rents going up.
     (H41)</p>
 
@@ -59,8 +59,8 @@ PAGES["household/rent"] = {
     How much of rental demand that is has not been measured.</p>
 
     <h4>The other side</h4>
-    <p>The September dip (measured) and a small dip in small flats in July are the first signs of a pause. One or
-    two months is not a trend. (H26) One bank research arm expects 23-ward rents to rise about 11% by
+    <p>The September dip (measured) and a small dip in small flats in July are the first signs of a
+    pause, though one or two months is not a trend. (H26) One bank research arm expects 23-ward rents to rise about 11% by
     2030, about 2% a year, close to its wage forecast, so it sees the rent burden as roughly unchanged.
     That is a forecast (a reading), and a clear slowdown from today's pace. (H25)</p>
 

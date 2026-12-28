@@ -27,7 +27,7 @@ PAGES["demographic/aging"] = {
             "demographic/deaths", "fiscal/local-finances"],
 
   commentary: `
-    <h4>What this number is</h4>
+    <h4>What "aging" measures</h4>
     <p>"Aging" here means the share of people aged 65 and over. Living longer is good news, not a
     problem by itself. A Japanese woman who reaches 65 can expect about 24.5 more years. (MHLW life
     tables, 2025) The squeeze is in the ratio: more people drawing pensions and care, fewer of
@@ -69,16 +69,15 @@ PAGES["demographic/aging"] = {
     group is still working and paying in than the ratio suggests.</p>
 
     <h4>Where it pushes next</h4>
-    <p><b>Care staffing (measured):</b> the gap between need and workers is already in the
-    official numbers. <b>Pensions and health spending (a reading):</b> more people drawing, a
-    smaller working group paying. <b>Deaths (measured):</b> the boom generation's move into its 80s
-    means more deaths each year. <b>Rural towns (a reading):</b> hit first, because the young have
-    already left.</p>
+    <p>Care staffing is short already: the gap between need and workers is in the official numbers
+    (measured). Pensions and health spending have more people drawing and a smaller working
+    group paying (a reading). The boom generation's move into its 80s means more deaths each year
+    (measured). Rural towns are hit first, because the young have already left (a reading).</p>
 
     <h4>What to watch</h4>
     <p>In December 2026 the health ministry began talks on whether 65 should still mark "elderly"
     in its statistics. The line has no legal basis, and the report does not say pensions or care
     insurance are in scope. (D44) Moving it would make the ratios look better on paper without
-    changing how many people need care. Also watch the next care-worker count, due late December:
-    does it grow again or stay flat? (D45)</p>`
+    changing how many people need care. The next care-worker count, due late December, will
+    show whether the number grows again or stays flat. (D45)</p>`
 };

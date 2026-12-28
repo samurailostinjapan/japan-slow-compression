@@ -74,6 +74,6 @@ PAGES["political/anti-foreigner-mood"] = {
     show first in renewals, departures and permanent-residence grants.</p>
 
     <h4>What to watch</h4>
-    <p>The next survey reading. The end-2026 foreign-resident count. Permanent-residence grants after
-    April 2027. And the late-January foreign employment figures, for whether growth slows.</p>`
+    <p>The next survey reading, the end-2026 foreign-resident count, and permanent-residence grants after
+    April 2027. The foreign employment figures in late January will show whether growth is slowing.</p>`
 };

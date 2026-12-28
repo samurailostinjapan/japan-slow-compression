@@ -35,9 +35,9 @@ PAGES["fiscal/taxes"] = {
             "household/real-wages", "fx/yen-level"],
 
   commentary: `
-    <h4>What this number is</h4>
-    <p>For every two yen of tax ten years ago, the state now takes in about three. (F32)
-    This is the tax the national government collects for its main budget. Each year has three figures: a
+    <h4>Three figures for every year</h4>
+    <p>This is the tax the national government collects for its main budget. For every two yen of it ten
+    years ago, the state now takes in about three. (F32) Each year has three figures: a
     first estimate in the budget, a revised one during the year, and the settled amount after the year
     ends. The chart compares the first and the last. (F32)</p>
 
@@ -64,8 +64,8 @@ PAGES["fiscal/taxes"] = {
     combined national and local rate from 34.62% in FY2014 to 29.74%. (F63) The cuts pull tax down, but
     they came with a broader base, such as limits on carrying past losses forward, so tax per yen of
     profit fell less than the rate. Ordinary profits also include dividends from foreign subsidiaries,
-    much of which is not taxed. (F63) This page does not split those effects; the chart shows them side
-    by side, not cause and effect.</p>
+    much of which is not taxed. (F63) This page does not split those effects; the chart sets them side
+    by side and does not show cause and effect.</p>
     <p>The clearer yen link is at customs: ¥11.5T of consumption tax was collected on
     imports in FY2025, and higher import prices raise it directly. (F54)</p>
 
@@ -86,7 +86,7 @@ PAGES["fiscal/taxes"] = {
     that this bets on prices and a weak yen continuing to lift tax. (F52) Taxes already set for defense
     include a corporate surtax from April 2026 and a defense income tax from January 2027. (F19)</p>
 
-    <h4>Right now</h4>
+    <h4>The draft for next year</h4>
     <p>The December draft puts FY2027 at ¥99.76T. Most of the jump from this year's first budget has
     already happened: ¥10.3T of the ¥16.0T is in the raised FY2026 estimate. (F74) Corporate tax brings in ¥8.3T more and
     income tax ¥6.6T more, while consumption tax falls ¥0.4T because of the food-tax cut. (F74)</p>
@@ -94,8 +94,8 @@ PAGES["fiscal/taxes"] = {
     in a full year, about ¥4T, so FY2028 starts with that extra loss. (F74)</p>
 
     <h4>Where it pushes next</h4>
-    <p>The budget and the debt, which it eases for now (measured). Households, who feel much of it as
-    prices (a reading). Defense funding, which leans on it (measured: in the government's plan). (F56)</p>
+    <p>Higher tax eases the budget and the debt for now (measured). Households feel much of it as
+    prices (a reading), and defense funding leans on it (measured: in the government's plan). (F56)</p>
 
     <h4>What to watch</h4>
     <div class="marks">
