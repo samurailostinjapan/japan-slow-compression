@@ -21,13 +21,13 @@ window.SOURCES = {
 },
 "D05": {
 "title": "Ministry of Internal Affairs and Communications elderly-population estimate",
-"date": "",
-"url": ""
+"date": "2026-09-20",
+"url": "https://www.stat.go.jp/data/topics/pdf/topics149.pdf"
 },
 "D06": {
 "title": "2025 census results",
 "date": "",
-"url": ""
+"url": "https://www.stat.go.jp/data/kokusei/2025/kekka/pdf/outline_01.pdf"
 },
 "D07": {
 "title": "Nippon.com, nursing-care expenditure reaching a record near ¥12T.",
@@ -1338,11 +1338,6 @@ window.SOURCES = {
 "title": "Justice Ministry and Digital Agency, Oct 2, 2025: the registered company seal has had a digital version since 2000, with about 86,000 users; phone signing from July 2026",
 "date": "2025-10-02",
 "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/3859a067-c9e4-4faa-85c3-7a21761f24d0/7a27b978/20251002_private-business-dx_outline_03.pdf"
-},
-"P38": {
-"title": "Kobe Shimbun and others: 1995 quake at 5:46, governor's request for troops just after 10:00; in 2011 Iwate's request came six minutes after the quake",
-"date": "2019-11",
-"url": "https://www.kobe-np.co.jp/rentoku/sinsai/25/rensai/201911/0012842075.shtml"
 },
 "P39": {
 "title": "Jiji, Dec 23, 2026: 31-seat proportional cut enacted; extraordinary Diet session closes",

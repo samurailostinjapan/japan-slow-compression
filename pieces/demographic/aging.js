@@ -4,8 +4,10 @@ PAGES["demographic/aging"] = {
   status_note: "People aged 100 or over reached 107,677 in September 2026, up 7,914 in a year and above 100,000 for the first time, while care workers rose by 26,000 to 2.15 million in October 2025, still about 248,000 short of the number needed this year (D21, D66).",
 
   trend: `
-    <p><b>More older people every year, fewer young people behind them.</b> About 3 in 10 people
-    in Japan are 65 or older, and the official projection puts it near 36% by 2045. Care workers, the
+    <p><b>About as many older people as five years ago, but older, with fewer workers beside them.</b>
+    Between the 2020 and 2025 censuses the number of people 65 and over grew only 0.5%, to 36.1 million.
+    Those 75 and over grew 14%, and people aged 15 to 64 fell 2.2%. (D06) About 3 in 10 people
+    in Japan are 65 or older. The official projection has their number rising again, and their share near 36% by 2045. Care workers, the
     people who look after them, are growing again, but more slowly than the number who need care. (D05, D66)</p>`,
 
   data: `
