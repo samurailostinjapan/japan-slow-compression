@@ -29,8 +29,8 @@
 <text x="653.2" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Estimates from here</text>
 <polyline points="110.0,533.9 132.6,508.1 155.3,480.2 177.9,465.1 200.5,465.8 223.2,462.0 245.8,441.0 268.4,386.0 291.1,365.0 313.7,344.0 336.3,319.6 358.9,310.0 381.6,307.6 404.2,307.6 426.8,298.3 449.5,297.2 472.1,288.3 494.7,282.1 517.4,226.4 540.0,226.7 562.6,226.4 585.3,245.6 607.9,258.7 630.5,275.9" fill="none" stroke="#8f95ab" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="630.5" cy="275.9" r="5.5" fill="#8f95ab"/>
-<text x="618.5" y="309.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="normal">Actual, FY2025</text>
-<text x="618.5" y="333.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="bold">188.4%</text>
+<text x="618.5" y="337.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="normal">Actual, FY2025</text>
+<text x="618.5" y="361.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#8f95ab" text-anchor="end" font-weight="bold">188.4%</text>
 <polyline points="630.5,275.9 653.2,278.7 675.8,294.8 698.4,302.0 721.1,308.2 743.7,313.1 766.3,317.9 788.9,322.0 811.6,325.4 834.2,328.5 856.8,330.9 879.5,333.0 902.1,334.7 924.7,336.1 947.4,336.8 970.0,337.1" fill="none" stroke="#bb9af7" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="970.0" cy="337.1" r="5.5" fill="#bb9af7"/>
 <polyline points="630.5,275.9 653.2,278.7 675.8,294.8 698.4,299.6 721.1,303.1 743.7,304.5 766.3,304.5 788.9,303.4 811.6,301.4 834.2,298.6 856.8,294.8 879.5,290.7 902.1,285.9 924.7,280.4 947.4,274.5 970.0,268.3" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>

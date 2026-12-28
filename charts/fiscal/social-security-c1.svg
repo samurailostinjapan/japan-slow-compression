@@ -18,13 +18,13 @@
 <text x="647.5" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2003</text>
 <text x="862.5" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2026</text>
 <rect x="142.2" y="472.5" width="138.5" height="107.5" fill="#7dcfff"/>
-<text x="211.5" y="462.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10%</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="211.5" y="462.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10%</text>
 <rect x="357.2" y="365.0" width="138.5" height="215.0" fill="#7dcfff"/>
-<text x="426.5" y="355.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">20%</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="426.5" y="355.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">20%</text>
 <rect x="572.2" y="257.5" width="138.5" height="322.5" fill="#7dcfff"/>
-<text x="641.5" y="247.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">30%</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="641.5" y="247.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">30%</text>
 <rect x="787.2" y="257.5" width="138.5" height="322.5" fill="#7dcfff"/>
-<text x="856.5" y="247.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">30%</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="856.5" y="247.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">30%</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MHLW, 2002 health insurance law (H59)</text>
 </svg>

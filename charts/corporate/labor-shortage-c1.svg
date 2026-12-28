@@ -20,9 +20,9 @@
 <line x1="110" y1="237.7" x2="970" y2="237.7" stroke="#d5dcf7" stroke-width="2" stroke-dasharray="8 6"/>
 <text x="118.0" y="227.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="start" font-weight="normal">2025 record</text>
 <rect x="174.5" y="237.7" width="276.9" height="342.3" fill="#f7768e"/>
-<text x="313.0" y="227.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">398</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="313.0" y="227.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">398</text>
 <rect x="604.5" y="220.5" width="276.9" height="359.5" fill="#f7768e"/>
-<text x="743.0" y="210.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">418</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="743.0" y="210.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">418</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: Tokyo Shoko Research (H43)</text>
 </svg>

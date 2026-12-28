@@ -18,12 +18,12 @@
 <text x="253.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Japan spent</text>
 <text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">US hinted (up to)</text>
 <text x="826.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">US spent</text>
-<rect x="153.0" y="165.1" width="184.6" height="414.9" fill="#7dcfff"/>
-<text x="245.3" y="155.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$96.5bn</text>
+<rect x="153.0" y="165.1" width="184.6" height="414.9" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="245.3" y="155.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$96.5bn</text>
 <rect x="439.7" y="537.0" width="184.6" height="43.0" fill="#7dcfff"/>
-<text x="532.0" y="527.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$10.0bn</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="532.0" y="527.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$10.0bn</text>
 <rect x="726.3" y="577.9" width="184.6" height="2.1" fill="#7dcfff"/>
-<text x="818.6" y="567.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$0.5bn</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="818.6" y="567.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">$0.5bn</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: NY Fed FX report, Reuters (M37, M39, M40)</text>
 </svg>

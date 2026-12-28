@@ -11,9 +11,9 @@ PAGES["fiscal/defense"] = {
     report says replacing four old destroyers may slip about five years. (F52, F55)</p>`,
 
   data: `
-    <img src="charts/fiscal/defense-c1.svg" alt="Defense spending vs new contracts FY2023-2027">
-    <p class="cap">Defense Ministry first budgets, trillion yen. FY = fiscal year, April to March. FY2027 spending is the
-    cabinet's draft; its papers give no FY2027 figure for new contracts (F30, F74).</p>
+    <img src="charts/fiscal/defense-c1.svg" alt="Defense spending in the first budget, trillion yen: 6.6 in FY2023, 7.7, 8.5, 8.8, then 12.7 in the FY2027 draft">
+    <p class="cap">Defense Ministry first budgets, trillion yen. FY = fiscal year, April to March. FY2027 is the
+    cabinet's draft (F30, F74).</p>
     <p><b>In plain terms:</b> about two yen of every hundred the economy produces, each year for five
     years; about as much a year as this year's first budget set aside for interest. (F52, F34)</p>
     <p><b>The plan:</b> ¥66.3T for FY2027–31, about ¥13.3T a year, about 1.9% of GDP. (F52)</p>

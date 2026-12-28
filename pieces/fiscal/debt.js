@@ -31,7 +31,7 @@ PAGES["fiscal/debt"] = {
     <p><b>The debt ratio:</b> 188.4% of GDP in FY2025, down from 202.8% in FY2020–22. In the Cabinet Office's
     growth case it keeps falling; in its baseline it stops falling near 180% around FY2030–31, then
     turns back up. (F61)</p>
-    <img src="charts/fiscal/debt-c3.svg" alt="Baseline case, FY2015-2040: average interest rate on the debt rises from 0.9% to 2.5% and passes growth in yen from FY2033">
+    <img src="charts/fiscal/debt-c3.svg" alt="Baseline case, FY2025-2040: average interest rate on the debt rises from 0.9% to 2.5% and passes growth in yen from FY2033">
     <p class="cap">Baseline case only. The average rate paid on all outstanding debt, not the market bond
     yield. Projection after FY2025 (F61).</p>`,
 

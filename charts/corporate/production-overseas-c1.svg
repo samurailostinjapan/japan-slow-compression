@@ -18,15 +18,12 @@
 <line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
 <text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥50T</text>
 <line x1="110" y1="508.3" x2="970" y2="508.3" stroke="#a9b1d6" stroke-width="2"/>
-<text x="253.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Goods trade</text>
-<text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">From firms owned abroad</text>
-<text x="826.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">All income from abroad</text>
-<rect x="153.0" y="508.3" width="184.6" height="4.3" fill="#7dcfff"/>
-<text x="245.3" y="538.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">−¥0.6T</text>
-<rect x="439.7" y="320.6" width="184.6" height="187.8" fill="#7dcfff"/>
-<text x="532.0" y="310.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥26.2T</text>
-<rect x="726.3" y="208.8" width="184.6" height="299.6" fill="#7dcfff"/>
-<text x="818.6" y="198.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥41.8T</text>
+<text x="325.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Selling goods (exports minus imports)</text>
+<text x="755.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Income from what Japan owns abroad</text>
+<rect x="174.5" y="508.3" width="276.9" height="4.3" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="313.0" y="538.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">−¥0.6T</text>
+<rect x="604.5" y="208.8" width="276.9" height="299.6" fill="#7dcfff"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="743.0" y="198.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥41.8T</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF balance of payments, revised via IIMA (M61)</text>
 </svg>

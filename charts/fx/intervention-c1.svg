@@ -20,17 +20,17 @@
 <text x="755.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Jul 31</text>
 <text x="898.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">Aug 3</text>
 <rect x="131.5" y="242.4" width="92.3" height="337.6" fill="#7dcfff"/>
-<text x="177.7" y="232.4" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥6.28T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="177.7" y="232.4" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥6.28T</text>
 <rect x="274.8" y="538.1" width="92.3" height="41.9" fill="#7dcfff"/>
-<text x="321.0" y="528.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥0.78T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="321.0" y="528.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥0.78T</text>
 <rect x="418.2" y="328.5" width="92.3" height="251.5" fill="#7dcfff"/>
-<text x="464.3" y="318.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥4.68T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="464.3" y="318.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥4.68T</text>
 <rect x="561.5" y="151.1" width="92.3" height="428.9" fill="#7dcfff"/>
-<text x="607.7" y="141.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥7.98T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="607.7" y="141.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥7.98T</text>
 <rect x="704.8" y="281.7" width="92.3" height="298.3" fill="#7dcfff"/>
-<text x="751.0" y="271.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥5.55T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="751.0" y="271.7" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥5.55T</text>
 <rect x="848.2" y="479.5" width="92.3" height="100.5" fill="#7dcfff"/>
-<text x="894.3" y="469.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥1.87T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="894.3" y="469.5" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥1.87T</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF quarterly intervention records (M35)</text>
 </svg>

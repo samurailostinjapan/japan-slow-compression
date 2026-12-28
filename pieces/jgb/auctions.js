@@ -10,11 +10,12 @@ PAGES["jgb/auctions"] = {
     (M45, M91) Meanwhile the Ministry of Finance (MOF) is selling fewer long bonds and more short ones. (F24)</p>`,
 
   data: `
-    <img src="charts/jgb/auctions-c1.svg" alt="Average auction tail in basis points, 2024, 2025 and 2026. 30-year: 1.0, 1.6, 1.4. 20-year: 1.2, 2.2, 1.2. 10-year: 0.9, 1.1, 1.9">
-    <p class="cap">In 2025 the 20- and 30-year sales were the weak ones. MOF made them smaller, and they
-    improved. The 10-year stayed the same size, and in 2026 it became the weakest of the three. Its rise
-    comes mostly from three bad days, in April, August and November. A basis point is a hundredth of a
-    percentage point of yield. MOF auction results; yearly averages are
+    <img src="charts/jgb/auctions-c1.svg" alt="Average gap between the average and lowest winning bid. 30-year bond: 1.6 in 2025, 1.4 in 2026. 20-year bond: 2.2, then 1.2. 10-year bond: 1.1, then 1.9">
+    <p class="cap">The government borrows by selling bonds to the highest bidders. When buyers are keen, all the
+    winning bids are close together. When they are not, the last ones come in much lower, and the bar is
+    taller. In 2025 the 20- and 30-year bonds were the hard ones to sell, so MOF sold less of them, and
+    they improved. In 2026 it was the 10-year, mostly on three bad days, in April, August and November.
+    The gap is measured in basis points, hundredths of a percentage point of yield; yearly averages are
     our calculation. (M91)</p>
     <p><b>In plain terms:</b> buyers turned up for every one of the 108 long auctions since January 2024.
     What changed in November is how keen the last buyers were. (M91, M45)</p>

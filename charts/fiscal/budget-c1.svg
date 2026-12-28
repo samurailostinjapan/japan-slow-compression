@@ -17,11 +17,11 @@
 <text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027 requests</text>
 <text x="826.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027 draft</text>
 <rect x="153.0" y="317.1" width="184.6" height="262.9" fill="#7dcfff"/>
-<text x="245.3" y="307.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥122.3T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="245.3" y="307.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥122.3T</text>
 <rect x="439.7" y="272.3" width="184.6" height="307.7" fill="#7dcfff"/>
-<text x="532.0" y="262.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥143.1T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="532.0" y="262.3" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥143.1T</text>
 <rect x="726.3" y="253.8" width="184.6" height="326.2" fill="#7dcfff"/>
-<text x="818.6" y="243.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥151.7T</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="818.6" y="243.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥151.7T</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF budget, request tally and FY2027 draft, Dec 25 2026 (F21, F74)</text>
 </svg>

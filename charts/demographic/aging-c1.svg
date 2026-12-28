@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
 <rect width="1200" height="675" fill="#1f2335"/>
 <rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
-<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">People in their 70s outnumber children under 10 almost two to one</text>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">People in their 70s outnumber under-10s almost two to one</text>
 <text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">Japanese nationals by age, million people, October 1, 2024</text>
 <line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
 <text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0M</text>
@@ -24,25 +24,25 @@
 <text x="841.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">80-89</text>
 <text x="927.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">90+</text>
 <rect x="122.9" y="398.1" width="55.4" height="181.9" fill="#7dcfff"/>
-<text x="150.6" y="388.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">8.5M</text>
-<rect x="208.9" y="355.8" width="55.4" height="224.2" fill="#7dcfff"/>
-<text x="236.6" y="345.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10.4M</text>
-<rect x="294.9" y="330.6" width="55.4" height="249.4" fill="#7dcfff"/>
-<text x="322.6" y="320.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">11.6M</text>
-<rect x="380.9" y="311.9" width="55.4" height="268.1" fill="#7dcfff"/>
-<text x="408.6" y="301.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">12.5M</text>
-<rect x="466.9" y="237.9" width="55.4" height="342.1" fill="#7dcfff"/>
-<text x="494.6" y="227.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">15.9M</text>
-<rect x="552.9" y="194.1" width="55.4" height="385.9" fill="#7dcfff"/>
-<text x="580.6" y="184.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">17.9M</text>
-<rect x="638.9" y="265.0" width="55.4" height="315.0" fill="#7dcfff"/>
-<text x="666.6" y="255.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">14.7M</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="150.6" y="388.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">8.5M</text>
+<rect x="208.9" y="355.8" width="55.4" height="224.2" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="236.6" y="345.8" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10.4M</text>
+<rect x="294.9" y="330.6" width="55.4" height="249.4" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="322.6" y="320.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">11.6M</text>
+<rect x="380.9" y="311.9" width="55.4" height="268.1" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="408.6" y="301.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">12.5M</text>
+<rect x="466.9" y="237.9" width="55.4" height="342.1" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="494.6" y="227.9" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">15.9M</text>
+<rect x="552.9" y="194.1" width="55.4" height="385.9" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="580.6" y="184.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">17.9M</text>
+<rect x="638.9" y="265.0" width="55.4" height="315.0" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="666.6" y="255.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">14.7M</text>
 <rect x="724.9" y="236.2" width="55.4" height="343.8" fill="#7dcfff"/>
-<text x="752.6" y="226.2" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">16.0M</text>
-<rect x="810.9" y="364.1" width="55.4" height="215.9" fill="#7dcfff"/>
-<text x="838.6" y="354.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10.0M</text>
-<rect x="896.9" y="519.6" width="55.4" height="60.4" fill="#7dcfff"/>
-<text x="924.6" y="509.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">2.8M</text>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="752.6" y="226.2" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">16.0M</text>
+<rect x="810.9" y="364.1" width="55.4" height="215.9" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="838.6" y="354.1" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">10.0M</text>
+<rect x="896.9" y="519.6" width="55.4" height="60.4" fill="#8f95ab"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="924.6" y="509.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">2.8M</text>
 <line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
 <text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: Statistics Bureau population estimates, Oct 1 2024</text>
 </svg>
