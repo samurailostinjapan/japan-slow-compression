@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">New borrowing jumps to ¥39.5T in the FY2027 draft</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">New government bonds in the first (initial) budget, trillion yen. Bridge bonds and extra budgets not included</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥0T</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="501.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥10T</text>
+<line x1="110" y1="408.0" x2="970" y2="408.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="415.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥20T</text>
+<line x1="110" y1="322.0" x2="970" y2="322.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="329.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥30T</text>
+<line x1="110" y1="236.0" x2="970" y2="236.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="243.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥40T</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">¥50T</text>
+<text x="253.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2025</text>
+<text x="540.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2026</text>
+<text x="826.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">FY2027</text>
+<line x1="826.7" y1="144" x2="826.7" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="826.7" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Draft</text>
+<rect x="153.0" y="333.6" width="184.6" height="246.4" fill="#7dcfff"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="245.3" y="323.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥28.6T</text>
+<rect x="439.7" y="325.6" width="184.6" height="254.4" fill="#7dcfff"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="532.0" y="315.6" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥29.6T</text>
+<rect x="726.3" y="240.2" width="184.6" height="339.8" fill="#7dcfff"/>
+<text stroke="#1f2335" stroke-width="6" paint-order="stroke" x="818.6" y="230.2" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="18" fill="#d5dcf7" text-anchor="middle" font-weight="bold">¥39.5T</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: MOF initial budgets; FY2027 draft, Dec 25 2026 (F57, F74)</text>
+</svg>

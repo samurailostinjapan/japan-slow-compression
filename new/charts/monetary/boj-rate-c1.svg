@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#1f2335"/>
+<rect x="0" y="0" width="12" height="675" fill="#7aa2f7"/>
+<text x="40.0" y="62.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="34" fill="#d5dcf7" text-anchor="start" font-weight="bold">Eight years below zero, then seven steps up to 1.5%</text>
+<text x="40.0" y="102.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="22" fill="#a9b1d6" text-anchor="start" font-weight="normal">BOJ policy rate in force at each month-end, %, Feb 2016 – Dec 2026. Mar 2024 = 0–0.1% range, drawn at 0.05%</text>
+<line x1="110" y1="580.0" x2="970" y2="580.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="587.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">−0.5%</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="501.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0%</text>
+<line x1="110" y1="408.0" x2="970" y2="408.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="415.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">0.5%</text>
+<line x1="110" y1="322.0" x2="970" y2="322.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="329.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">1%</text>
+<line x1="110" y1="236.0" x2="970" y2="236.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="243.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">1.5%</text>
+<line x1="110" y1="150.0" x2="970" y2="150.0" stroke="#3b4261" stroke-width="1.5"/>
+<text x="96.0" y="157.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="end" font-weight="normal">2%</text>
+<line x1="110" y1="494.0" x2="970" y2="494.0" stroke="#a9b1d6" stroke-width="2"/>
+<line x1="179.5" y1="580" x2="179.5" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="179.5" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2017</text>
+<line x1="258.9" y1="580" x2="258.9" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="258.9" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2018</text>
+<line x1="338.3" y1="580" x2="338.3" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="338.3" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2019</text>
+<line x1="417.7" y1="580" x2="417.7" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="417.7" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2020</text>
+<line x1="497.0" y1="580" x2="497.0" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="497.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2021</text>
+<line x1="576.4" y1="580" x2="576.4" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="576.4" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2022</text>
+<line x1="655.8" y1="580" x2="655.8" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="655.8" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2023</text>
+<line x1="735.2" y1="580" x2="735.2" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="735.2" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2024</text>
+<line x1="814.6" y1="580" x2="814.6" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="814.6" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2025</text>
+<line x1="894.0" y1="580" x2="894.0" y2="588" stroke="#a9b1d6" stroke-width="1.5"/>
+<text x="894.0" y="614.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#a9b1d6" text-anchor="middle" font-weight="normal">2026</text>
+<line x1="751.7" y1="144" x2="751.7" y2="580" stroke="#d5dcf7" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="751.7" y="136.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="19" fill="#d5dcf7" text-anchor="middle" font-weight="bold">Mar 2024: new measure</text>
+<polyline points="110.0,511.2 116.6,511.2 123.2,511.2 129.8,511.2 136.5,511.2 143.1,511.2 149.7,511.2 156.3,511.2 162.9,511.2 169.5,511.2 176.2,511.2 182.8,511.2 189.4,511.2 196.0,511.2 202.6,511.2 209.2,511.2 215.8,511.2 222.5,511.2 229.1,511.2 235.7,511.2 242.3,511.2 248.9,511.2 255.5,511.2 262.2,511.2 268.8,511.2 275.4,511.2 282.0,511.2 288.6,511.2 295.2,511.2 301.8,511.2 308.5,511.2 315.1,511.2 321.7,511.2 328.3,511.2 334.9,511.2 341.5,511.2 348.2,511.2 354.8,511.2 361.4,511.2 368.0,511.2 374.6,511.2 381.2,511.2 387.8,511.2 394.5,511.2 401.1,511.2 407.7,511.2 414.3,511.2 420.9,511.2 427.5,511.2 434.2,511.2 440.8,511.2 447.4,511.2 454.0,511.2 460.6,511.2 467.2,511.2 473.8,511.2 480.5,511.2 487.1,511.2 493.7,511.2 500.3,511.2 506.9,511.2 513.5,511.2 520.2,511.2 526.8,511.2 533.4,511.2 540.0,511.2 546.6,511.2 553.2,511.2 559.8,511.2 566.5,511.2 573.1,511.2 579.7,511.2 586.3,511.2 592.9,511.2 599.5,511.2 606.2,511.2 612.8,511.2 619.4,511.2 626.0,511.2 632.6,511.2 639.2,511.2 645.8,511.2 652.5,511.2 659.1,511.2 665.7,511.2 672.3,511.2 678.9,511.2 685.5,511.2 692.2,511.2 698.8,511.2 705.4,511.2 712.0,511.2 718.6,511.2 725.2,511.2 731.8,511.2 738.5,511.2 745.1,511.2 751.7,485.4 758.3,485.4 764.9,485.4 771.5,485.4 778.2,485.4 784.8,451.0 791.4,451.0 798.0,451.0 804.6,451.0 811.2,451.0 817.8,408.0 824.5,408.0 831.1,408.0 837.7,408.0 844.3,408.0 850.9,408.0 857.5,408.0 864.2,408.0 870.8,408.0 877.4,408.0 884.0,408.0 890.6,365.0 897.2,365.0 903.8,365.0 910.5,365.0 917.1,365.0 923.7,365.0 930.3,322.0 936.9,322.0 943.5,322.0 950.2,279.0 956.8,279.0 963.4,279.0 970.0,236.0" fill="none" stroke="#7dcfff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="970.0" cy="236.0" r="7" fill="#7dcfff"/>
+<text x="988.0" y="234.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">Policy rate</text>
+<text x="988.0" y="258.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="20" fill="#7dcfff" text-anchor="start" font-weight="bold">1.50%</text>
+<line x1="40" y1="627" x2="1160" y2="627" stroke="#3b4261" stroke-width="1.5"/>
+<text x="40.0" y="655.0" font-family="'Noto Sans', 'Noto Sans CJK JP', 'Hiragino Sans', sans-serif" font-size="17" fill="#a9b1d6" text-anchor="start" font-weight="normal">Source: BOJ statements (BOJ M93). Before Mar 2024: rate on part of banks' BOJ deposits; after: overnight rate target</text>
+</svg>
