@@ -3,6 +3,19 @@ PAGES["household/real-wages"] = {
   sources: ["H82", "H44", "H24", "H58", "H23", "D09", "M36", "M56"],
   status_note: "Real wages went from −1.3% for 2025 (H44) to ten straight rises in 2026, though the October gain slowed to +0.9% from +2.2% in September (H24, H58).",
 
+  story: `
+    <p>Take a full-time worker in 1997 and one today. <b>Today's paycheck buys about 6% less.</b> At today's prices, that is about ¥30,000 a month.</p>
+    <img src="charts/household/real-wages-c1.svg" alt="What pay can buy, 1990 to 2025: the full-time line is about 6% lower than in 1997, and the line for all workers fell further">
+    <p class="cap">Follow the blue line: full-time workers. The grey line is everyone, and it fell further because more people now work part-time.</p>
+    <p>Part of the reason is that people work fewer hours. Hour for hour, pay buys about what it did back then. So after almost 30 years, an hour of work buys no more than it used to.</p>
+    <p>This year, pay finally started to rise faster than prices, ten months in a row. But that has won back only about a third of what the four years before took away.</p>
+    <p class="turn">So it doesn't feel like a raise. It feels like catching up.</p>
+    <p>People also feel prices more than the official number shows. In an October survey, the typical person said prices were up about 10% on the year. The official figure was about 2%.</p>
+    <h3>Where it pushes next</h3>
+    <p>When people don't feel better off, they hold back. Spending has been soft this year, even with pay rising.</p>
+    <h3>The other side</h3>
+    <p>In 2024 and 2025, full-time pay before prices had its two biggest yearly rises since the count began in 1994. If prices calm down, more of that turns into a real raise.</p>`,
+
   trend: `
     <p><b>Almost 30 years without a real raise, up a little this year.</b> A full-time worker's monthly pay
     buys about 6% less than in 1997. Working hours fell about 6% too, so an hour's pay buys about the same as it did then.

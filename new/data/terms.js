@@ -1,0 +1,23 @@
+window.TERMS = [
+  ["Bank of Japan (BOJ)", "Japan's central bank. It sets the country's basic interest rate and tries to keep prices steady."],
+  ["Bond", "An IOU. The government sells bonds to borrow money and pays it back with interest on a set date."],
+  ["Bond yield", "What a buyer earns on a bond at today's price. When yields rise, it costs the government more to borrow."],
+  ["Consumption tax", "Japan's sales tax, paid at the register."],
+  ["Draft budget", "The spending plan the cabinet has agreed on, before parliament passes it."],
+  ["ETF", "A fund that holds shares in many companies. The Bank of Japan bought a lot of them and is now slowly selling."],
+  ["Fiscal year (FY)", "Japan's budget year, from April to March. FY2026 runs from April 2026 to March 2027."],
+  ["GDP", "The value of everything a country produces in a year. Debt is often compared with it to show how heavy the debt is."],
+  ["Intervention", "When the government buys or sells yen to push its price up or down."],
+  ["Lower house and upper house", "The two halves of Japan's parliament. Most laws need both to agree."],
+  ["Policy rate", "The basic interest rate set by the Bank of Japan. Other rates, such as home loans, tend to follow it."],
+  ["Prefecture", "One of Japan's 47 regions, each with its own governor and budget, such as Tokyo or Akita."],
+  ["Real wages", "Pay after taking out price rises. If pay goes up 4% and prices go up 2%, real wages go up about 2%."],
+  ["Replacement rate", "How big a pension is next to an average worker's take-home pay."],
+  ["Self-sufficiency", "The share of its food or energy that a country produces itself."],
+  ["Subsidy", "Government money that keeps a price down, for example at the gas pump."],
+  ["Trillion yen (¥1T)", "One million times one million yen. Big national numbers on this site are written this way."],
+  ["Variable-rate home loan", "A home loan whose interest rate can change while you are still paying it back."],
+  ["Weak yen", "When it takes more yen to buy a dollar. Things from abroad cost more, and money earned abroad is worth more in yen."],
+  ["Working age", "People aged 15 to 64, the usual way of counting who could be working."],
+  ["Zombie firm", "An older company that hasn't earned enough to cover the interest on its loans for three years in a row, but keeps going."]
+];
