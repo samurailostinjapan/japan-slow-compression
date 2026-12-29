@@ -894,6 +894,11 @@ window.SOURCES = {
 "date": "2019-03-05",
 "url": "https://www.rieti.go.jp/jp/papers/contribution/morikawa/12.html"
 },
+"H95": {
+"title": "Cabinet Office via Tokyo Brief, Dec 21, 2026: December report keeps \"moderate recovery\"; Q3 profits, manufacturers +46.1%, non-manufacturers -7.5%",
+"date": "2026-12-21",
+"url": "https://tokyobrief.com/articles/cabinet-office-december-2026-economic-report-energy-relief"
+},
 "H96": {
 "title": "JF, Hot Pepper, household survey, JFC, TSR, Dec 2026: residents eat out about as often; chains and fast food gain, small restaurants lose customers",
 "date": "2026-12-25",
@@ -918,6 +923,26 @@ window.SOURCES = {
 "title": "Builders: 2.96M skilled workers, a 360,000 gap forecast for FY2028, and 27.6% of Noto bids fail",
 "date": "2026-04-22",
 "url": "https://www5.cao.go.jp/keizai-shimon/kaigi/special/reform/wg6/2026/0422shiryou1-1.pdf"
+},
+"H103": {
+"title": "Cabinet Office and Statistics Bureau, 2026: households as a whole saved nothing in FY2025, while average savings hit a record; retired households' savings fell",
+"date": "2026-10-19",
+"url": "https://www.esri.cao.go.jp/jp/sna/data/sna_ronbun/pdf/point_kakei_260729.pdf"
+},
+"H104": {
+"title": "SME Agency, Jun 26, 2026: small firms pass on 54.2% of cost rises; 27% recover all, 16% nothing",
+"date": "2026-06-26",
+"url": "https://www.meti.go.jp/press/2026/06/20260626003/20260626003.html"
+},
+"H105": {
+"title": "Jiji Press, Dec 18, 2026: big three banks raise ordinary deposit rate from 0.5% to 0.6% from Feb 1, 2027",
+"date": "2026-12-18",
+"url": "https://www.jiji.com/jc/article?k=2026121801261"
+},
+"H106": {
+"title": "Statistics Bureau, May 19, 2026: savings and debt by age, 2025: under 40 owe about twice what they hold, 60s hold twelve times what they owe",
+"date": "2026-05-19",
+"url": "https://www.stat.go.jp/data/sav/sokuhou/nen/pdf/2025_gai.pdf"
 },
 "M02": {
 "title": "Reuters, August 30, 2026: Bessent calls yen moves contained rather than disorderly and discusses the end…",

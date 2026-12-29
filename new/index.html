@@ -205,6 +205,7 @@
 <script src="data/sources.js"></script>
 <script src="data/terms.js"></script>
 <script src="data/chapter-1.js"></script>
+<script src="data/chapter-2.js"></script>
 <script src="data/prefectures.js"></script>
 <script src="data/pref-notes.js"></script>
 <script>
@@ -333,6 +334,7 @@ function renderStart() {
     <h3>How this site is arranged</h3></div>
     <ul class="ways">
       <li><a href="#why"><b>${window.CHAPTER.title}</b><span>The whole argument, with pictures. Start with this one.</span></a></li>
+      <li><a href="#who"><b>${window.CHAPTER2.title}</b><span>Follows the bill down the line, from big companies to retired people.</span></a></li>
       <li><a href="#/household"><b>Ten topics</b><span>From daily life down to government bonds. Read them in order, or open the one you care about.</span></a></li>
       <li><a href="#connections"><b>How it all connects</b><span>The whole story on one page.</span></a></li>
       <li><a href="#map"><b>Your prefecture</b><span>Pick a place and see how it is changing next to Japan as a whole.</span></a></li>
@@ -364,7 +366,11 @@ function renderTerms() {
   crumbs.innerHTML = `› Terms`;
   view.innerHTML = `<main class="page"><h2>Terms</h2><p style="font-size:18px">The words we use on this site, in plain English.</p><dl class="terms">${window.TERMS.map(([w, d]) => `<dt>${esc(w)}</dt><dd>${esc(d)}</dd>`).join('')}</dl></main>`;
 }
-const ORDER = [['start', 'Start here'], ['why', window.CHAPTER.title], ...GROUPS.flatMap(([id]) => { const b = PIECES.find(x => x.id === id); return b.subs.map(s => [keyOf(b, s), short(b, s)]); }), ['connections', 'How it all connects'], ['map', 'Your prefecture']];
+function renderChapter2() {
+  crumbs.innerHTML = '› ' + window.CHAPTER2.title;
+  view.innerHTML = `<main class="page start"><h2>${window.CHAPTER2.title}</h2>${window.CHAPTER2.html}${nextLink('who')}<p style="margin-top:28px"><span class="draft" style="margin:0">DRAFT</span></p></main>`;
+}
+const ORDER = [['start', 'Start here'], ['why', window.CHAPTER.title], ['who', window.CHAPTER2.title], ...GROUPS.flatMap(([id]) => { const b = PIECES.find(x => x.id === id); return b.subs.map(s => [keyOf(b, s), short(b, s)]); }), ['connections', 'How it all connects'], ['map', 'Your prefecture']];
 function nextLink(k) {
   const n = ORDER[ORDER.findIndex(o => o[0] === k) + 1];
   return n ? `<p class="next"><a href="#${n[0].replace('/', '--')}"><span>Next:</span><b>${esc(n[1])}</b> →</a></p>` : '';
@@ -374,7 +380,7 @@ const openMenu = on => { menu.classList.toggle('open', on); menubtn.setAttribute
 menubtn.onclick = () => openMenu(!menu.classList.contains('open'));
 function drawMenu(at, box) {
   const a = (k, name, c = '') => `<a href="#${k.replace('/', '--')}"${k === at ? ' aria-current="page"' : ''} class="${c}">${esc(name)}</a>`;
-  menu.innerHTML = a('home', 'Start here') + a('why', window.CHAPTER.title) + '<hr>' + GROUPS.map(([id, name]) => { const b = PIECES.find(x => x.id === id);
+  menu.innerHTML = a('home', 'Start here') + a('why', window.CHAPTER.title) + a('who', window.CHAPTER2.title) + '<hr>' + GROUPS.map(([id, name]) => { const b = PIECES.find(x => x.id === id);
     return a(id, name, id === box ? 'in' : '') + (id === box ? `<ul>${b.subs.map(s => `<li>${a(keyOf(b, s), short(b, s))}</li>`).join('')}</ul>` : ''); }).join('') +
     '<hr>' + a('connections', 'How it all connects') + a('map', 'Your prefecture') + '<hr>' + a('terms', 'Terms') + a('sources', 'Sources');
   const cur = menu.querySelector('[aria-current]'); if (cur && cur.offsetTop + 60 > menu.scrollTop + menu.clientHeight) menu.scrollTop = cur.offsetTop - 120;
@@ -470,6 +476,8 @@ function renderSources(focus) {
     publisher and title, release date, and a link where one is public.</p>` +
     `<h3 style="font-size:20px;color:var(--navy);margin:26px 0 6px">${window.CHAPTER.title}</h3>` + window.CHAPTER.more.map(([a, b, u]) => `<div class="src">${a}: ${b}<br><a href="${u}" target="_blank" rel="noopener">${u.replace('https://', '')}</a></div>`).join('') +
     window.CHAPTER.sources.filter(i => S[i]).map(i => `<div class="src"><a href="#/sources/${i}" style="color:var(--link)">${i}</a> ${esc(srcShort(S[i]))}</div>`).join('') +
+    `<h3 style="font-size:20px;color:var(--navy);margin:26px 0 6px">${window.CHAPTER2.title}</h3>` + window.CHAPTER2.more.map(([a, b, u]) => `<div class="src">${a}: ${b}<br><a href="${u}" target="_blank" rel="noopener">${u.replace('https://', '')}</a></div>`).join('') +
+    window.CHAPTER2.sources.filter(i => S[i]).map(i => `<div class="src"><a href="#/sources/${i}" style="color:var(--link)">${i}</a> ${esc(srcShort(S[i]))}</div>`).join('') +
     `<h3 style="font-size:20px;color:var(--navy);margin:34px 0 6px">All sources</h3>` +
     Object.entries(S).map(([id, v]) => `<div class="src${id === focus ? ' focus' : ''}" id="src-${id}">
       <b>${id}</b> ${esc(v.title)}${v.date ? ` <span class="cap">· ${esc(v.date)}</span>` : ''}
@@ -499,11 +507,12 @@ function route() {
   else if (s) loadPage(keyOf(sb, s), () => { if (location.hash === here) { renderSub(sb, s); shareable(); } });
   else if (b) { renderBox(b); window.scrollTo(0, 0); }
   else if (parts[0] === 'why') { renderChapter(); window.scrollTo(0, 0); }
+  else if (parts[0] === 'who') { renderChapter2(); window.scrollTo(0, 0); }
   else if (parts[0] === 'terms') { renderTerms(); window.scrollTo(0, 0); }
   else if (onMap) { picks = parts[0] === 'compare' ? parts.slice(1).filter(byId).slice(0, 4) : [];
     const y = scrollY; renderMap(); window.scrollTo(0, wasMap ? y : 0); }
   else { renderStart(); window.scrollTo(0, 0); }
-  drawMenu(s ? keyOf(sb, s) : b ? b.id : pf || onMap ? 'map' : ['why', 'connections', 'terms', 'sources'].includes(parts[0]) ? parts[0] : 'home', sb ? sb.id : b ? b.id : '');
+  drawMenu(s ? keyOf(sb, s) : b ? b.id : pf || onMap ? 'map' : ['why', 'who', 'connections', 'terms', 'sources'].includes(parts[0]) ? parts[0] : 'home', sb ? sb.id : b ? b.id : '');
   shareable();
 }
 window.addEventListener('hashchange', route);
