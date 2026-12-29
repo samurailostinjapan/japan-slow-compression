@@ -159,6 +159,7 @@
   .all{margin-top:34px;border-top:2px solid var(--grid);padding-top:14px}.all h2{font-size:22px;color:var(--navy);margin:0 0 6px}
   .all dl{display:grid;grid-template-columns:225px minmax(0,1fr);margin:0}.all dt,.all dd{margin:0;padding:6px 0;border-bottom:1px solid var(--grid);font-size:16px}
   .all dt{font-weight:700}.all dd{display:flex;flex-wrap:wrap;gap:2px 20px}.all a{color:var(--link);text-decoration:none;padding:3px 0}.all a:hover{text-decoration:underline}.all dt a{color:var(--ink)}
+  .words{margin:18px 0 22px}.words h3{font-size:22px;line-height:1.3;margin:0 0 6px;color:var(--navy);text-transform:none;letter-spacing:0}.words h3 a{color:var(--link)}.words p{margin:0 0 6px;font-size:18px;line-height:1.5}.nums summary{cursor:pointer;color:var(--link);min-height:44px;display:flex;align-items:center;font-size:16px}
   .story.short{padding:0;margin:34px auto 0}.story.short .next{margin-top:12px}.story.short .next a{color:var(--link);font-weight:700}.all dd{line-height:1.45}.all dt a{color:var(--link)}.all dd a{color:var(--ink);flex:1}main.page>h2{text-wrap:balance}main.page>h2::first-letter{text-transform:uppercase}
   .last{text-align:center;font-size:clamp(20px,2.4vw,26px);line-height:1.4;color:var(--navy);margin:44px auto 10px;max-width:30ch;text-wrap:balance}
   .more{text-align:center;margin:0 0 20px}.more a{color:var(--link)}
@@ -261,6 +262,22 @@ function compareTable(ids, link, rows, first) {
     rows.map(([k, name, what, then]) => `<tr><th class="row" scope="row"><b>${name}</b><small>${what}</small></th>${cols.map(c => { const x = c.r[k];
       return `<td><b>${num(x.b, k)}</b><small>${then}: ${num(x.a, k)}</small>${k === 'pop' ? `<small>${popWords(x)}</small>` : ''}</td>`; }).join('')}</tr>`).join('') + `</tbody></table></div>`;
 }
+const oneIn = b => { const n = 100 / Math.abs(b); return n < 95 ? Math.round(n) : Math.round(n / 50) * 50 || 100; };
+const OLD = [[20, 'about 1 in 5'], [25, 'about 1 in 4'], [30, 'about 3 in 10'], [33.3, 'about 1 in 3'], [36.6, 'more than 1 in 3'], [40, 'about 4 in 10']];
+const share = x => OLD.reduce((m, o) => Math.abs(o[0] - x) < Math.abs(m[0] - x) ? o : m)[1];
+const PACE = { 'growing faster': 'It is growing faster than in the five years before.', 'growing more slowly': 'It is growing more slowly than in the five years before.', 'growing': '',
+  'flat before, now shrinking': 'In the five years before, the number barely changed.', 'was growing, now shrinking': 'In the five years before, it was still growing.',
+  'shrinking about as before': 'That is about the same pace as the five years before.', 'shrinking faster': 'It is shrinking faster than in the five years before.', 'shrinking more slowly': 'It is shrinking more slowly than in the five years before.' };
+const cap = s => s[0].toUpperCase() + s.slice(1);
+function inWords(p, link) {
+  const N = window.PREF.nat, r = p ? p.r : N, b = r.pop.b, n = N.pop.b, name = p ? p.en : 'Japan';
+  const head = !p ? 'Japan is shrinking.' : b > 0 ? `${name} is still growing while Japan shrinks.` : b <= -6 ? `${name} is emptying out.` : b < n - .3 ? `${name} is shrinking faster than Japan.` : b > n + .3 ? `${name} is shrinking, but more slowly than Japan.` : `${name} is shrinking about as fast as Japan.`;
+  const change = `In five years it ${b > 0 ? `gained about 1 person for every ${oneIn(b)}` : `lost about 1 in ${oneIn(b).toLocaleString('en')} of its people`}.` + (p ? ` Japan as a whole lost about 1 in ${oneIn(n)}.` : '');
+  const o = share(r.aging.b), oj = share(N.aging.b);
+  const old = `${cap(o)} people ${p ? 'there ' : ''}are 65 or older` + (!p ? '.' : o === oj ? ', about the same as across Japan.' : `. Across Japan it is ${oj}.`);
+  return `<div class="words"><h3>${p && link ? `<a href="#prefectures--${p.id}">${head}</a>` : head}</h3><p>${change}</p><p>${old}</p>${PACE[popWords(r.pop)] ? `<p>${PACE[popWords(r.pop)]}</p>` : ''}</div>`;
+}
+const people = (ids, link) => (ids.length ? ids.map(i => inWords(byId(i), link)).join('') : inWords(null)) + `<details class="nums"><summary>See the numbers</summary>${compareTable(ids, link, PEOPLE, JP)}</details>`;
 const JP = ['Japan', '日本'], AVG = ['Average of all 47', '全国平均'];
 function middle(p) {
   let best = [0, 0, 0];
@@ -283,7 +300,7 @@ function renderHome() {
     <p class="ask">${picks.length ? 'Add another place, up to four.' : 'Pick a place and compare it with Japan.'}</p>
     <div class="pick"><select id="add" aria-label="Choose a prefecture"><option value="">Tap the map, or choose here</option>${REGIONS.map(([n, a, b]) => `<optgroup label="${n}">${L.slice(a, b).filter(p => !picks.includes(p.id)).map(p => `<option value="${p.id}">${p.en} ${p.ja}</option>`).join('')}</optgroup>`).join('')}</select>
     ${picks.map(id => `<button data-drop="${id}" aria-label="Remove ${byId(id).en}">${byId(id).en} ✕</button>`).join('')}</div>
-    ${compareTable(picks, true, PEOPLE, JP)}${picks.length ? `<p class="how">Tap a name in the table to open its page.</p>` : ''}</div></div>
+    ${people(picks, true)}</div></div>
     <section class="story short"><h2>The story in one minute</h2>${window.STORY.oneMinute.slice(0, 4).map(x => `<p>${esc(x)}</p>`).join('')}
       <p class="next"><a href="#connections">How the pieces connect</a></p></section>
     <section class="all"><h2>Ten topics</h2><dl>${GROUPS.map(([id, name, line]) => `<dt><a href="#/${id}">${name}</a></dt><dd><a href="#/${id}">${line}</a></dd>`).join('')}</dl></section></div>`;
@@ -345,7 +362,7 @@ function renderPref(p) {
     <p style="font-size:19px;line-height:1.5">${p.n.toLocaleString('en-US')} people live here (2025). In 2020 it was about ${round(p2020)}. The official projection for 2050 is about ${round(p2020 * p.y2050 / 100)}.</p>
     <p><a href="#compare--${p.id}" style="color:var(--link)">Put ${p.en} next to other places</a></p>
     ${note ? `<section>${cite(note)}</section>` : ''}
-    <section><h3>The people</h3>${compareTable([p.id], false, PEOPLE, JP)}</section>
+    <section><h3>The people</h3>${people([p.id], false)}</section>
     <section><h3>The prefectural government’s budget, FY2025</h3><p>${p.r.own.b >= 1 ? 'Its own taxes cover more than its basic costs.' : 'Local taxes are not meant to cover everything. National money goes to places where they fall short.'}</p>${compareTable([p.id], false, BUDGET, AVG)}</section>
     <section class="affects"><h3>Daily life, across Japan</h3>${DAILY.map(k => { const [b, x] = findSub(k); return b ? `<a href="#/${k}">${k === 'infrastructure/builders' ? 'who builds roads and bridges' : esc(short(b, x))}</a>` : ''; }).join('')}</section>
     <section><p class="cap">${linkIds('FY2025 is the year to March 2026. ' + p.towns.toFixed(0) + '% of its towns are on the official list of depopulated areas. 2020 was a pandemic year, so some of the change in money already spoken for is recovery. The 2050 projection and the list of depopulated towns come from secondary copies of official data. (D72, F81)')}</p>
