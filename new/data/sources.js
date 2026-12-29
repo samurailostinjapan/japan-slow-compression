@@ -944,6 +944,11 @@ window.SOURCES = {
 "date": "2026-05-19",
 "url": "https://www.stat.go.jp/data/sav/sokuhou/nen/pdf/2025_gai.pdf"
 },
+"H107": {
+"title": "BOJ Tankan long series, Dec 14, 2026: profit per ¥100 of sales, large 10.42 against small 4.69 in FY2025; level with each other in the 1980s",
+"date": "2026-12-14",
+"url": "https://www.stat-search.boj.or.jp/index_en.html"
+},
 "M02": {
 "title": "Reuters, August 30, 2026: Bessent calls yen moves contained rather than disorderly and discusses the end…",
 "date": "2026-08-30",
