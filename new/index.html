@@ -177,6 +177,7 @@
   #menu hr{border:0;border-top:1px solid var(--grid);margin:12px}
   .say img{display:block;width:100%;height:auto;margin:4px 0 8px}.say p.cap{font-size:16px;color:var(--sub)}
   .say p{font-size:20px;line-height:1.6;margin:0 0 18px;max-width:36em}.say h3{font-size:22px;letter-spacing:0;text-transform:none;color:var(--navy);margin:34px 0 10px}.say a{color:var(--link)}.say .turn{font-weight:700;color:var(--navy)}
+  .long p{font-size:20px;line-height:1.7}.long h3{font-size:27px;margin:52px 0 12px}.long figure{margin:30px 0 34px;padding:20px 22px 18px;background:var(--bar);border-radius:10px;max-width:640px}.long figure h4{margin:0 0 16px;font-size:20px;line-height:1.35;color:var(--navy)}.pic{display:block;width:100%;height:auto;font-family:inherit}.maps{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center}.maps svg{width:100%;height:auto;display:block}.maps b,.maps span{display:block;font-size:17px;line-height:1.4}.maps span{color:var(--sub)}.long figcaption{margin-top:14px;font-size:18px;line-height:1.45;color:var(--ink)}.long .turn{font-size:23px;line-height:1.45}
   main.page.start>h2{font-size:clamp(34px,4.4vw,48px);line-height:1.1;margin:22px 0 22px}
   .ways{list-style:none;margin:0;padding:0}.ways li{border-top:1px solid var(--grid)}.ways a{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 18px;padding:14px 0;text-decoration:none}.ways b{color:var(--link);font-size:18px}.ways span{color:var(--ink);font-size:17px;line-height:1.45}
   .next{margin:36px 0 0}.next a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border-radius:10px;background:var(--card);border:1px solid var(--coast);color:var(--ink);text-decoration:none;font-size:18px}.next a:hover{background:var(--soft)}
@@ -186,6 +187,7 @@
     header{position:sticky;top:0;z-index:5;padding:8px 16px;gap:12px;flex-wrap:nowrap}header h1{font-size:17px}.crumbs{display:none}
     #menu{display:none;position:fixed;inset:64px 0 0;height:auto;z-index:4;border:0}#menu.open{display:block}#menu a{min-height:46px;font-size:18px}#menu li a{font-size:17px;min-height:44px}
     header{height:64px}#menubtn{white-space:nowrap;flex:none}
+    .long figure{padding:16px 14px}.long h3{font-size:24px}
     .say p{font-size:18px}.say p.cap{font-size:15px}.ways a{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -202,6 +204,7 @@
 <script src="data/pieces.js"></script>
 <script src="data/sources.js"></script>
 <script src="data/terms.js"></script>
+<script src="data/chapter-1.js"></script>
 <script src="data/prefectures.js"></script>
 <script src="data/pref-notes.js"></script>
 <script>
@@ -329,6 +332,7 @@ function renderStart() {
     <p>That is our reading. The numbers are messy: some months look better, some worse. When something points the other way, we show you that too.</p>
     <h3>How this site is arranged</h3></div>
     <ul class="ways">
+      <li><a href="#why"><b>${window.CHAPTER.title}</b><span>The whole argument, with pictures. Start with this one.</span></a></li>
       <li><a href="#/household"><b>Ten topics</b><span>From daily life down to government bonds. Read them in order, or open the one you care about.</span></a></li>
       <li><a href="#connections"><b>How it all connects</b><span>The whole story on one page.</span></a></li>
       <li><a href="#map"><b>Your prefecture</b><span>Pick a place and see how it is changing next to Japan as a whole.</span></a></li>
@@ -350,11 +354,17 @@ function renderConnections() {
     <p>The numbers show many of these steps. That they add up to one slow squeeze is our reading, and the topic pages show what points the other way.</p>
     </div>${nextLink('connections')}</main>`;
 }
+const growMap = (k, name, n) => { const P = window.PREF, [x, y, w, h] = P.inset, up = P.list.filter(p => k === 'a' ? p.r.pop.a > 0 || p.id === 'shiga' : p.r.pop.b > 0);
+  return `<div><svg viewBox="0 0 ${P.w} ${P.h}" role="img" aria-label="${name}, growing: ${up.map(p => p.en).join(', ')}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="none" stroke="#4a5278" stroke-width="2"/>${P.list.map(p => `<path d="${p.d}" fill="${up.includes(p) ? '#7dcfff' : '#3d4668'}" stroke="#1f2335" stroke-width="1.5"/>`).join('')}</svg><b>${name}</b><span>${n} growing</span></div>`; };
+function renderChapter() {
+  crumbs.innerHTML = '› ' + window.CHAPTER.title;
+  view.innerHTML = `<main class="page start"><h2>${window.CHAPTER.title}</h2>${window.CHAPTER.html.replace('%%MAPS%%', growMap('a', '2015 to 2020', 8) + growMap('b', '2020 to 2025', 1))}${nextLink('why')}<p style="margin-top:28px"><span class="draft" style="margin:0">DRAFT</span></p></main>`;
+}
 function renderTerms() {
   crumbs.innerHTML = `› Terms`;
   view.innerHTML = `<main class="page"><h2>Terms</h2><p style="font-size:18px">The words we use on this site, in plain English.</p><dl class="terms">${window.TERMS.map(([w, d]) => `<dt>${esc(w)}</dt><dd>${esc(d)}</dd>`).join('')}</dl></main>`;
 }
-const ORDER = [['start', 'Start here'], ...GROUPS.flatMap(([id]) => { const b = PIECES.find(x => x.id === id); return b.subs.map(s => [keyOf(b, s), short(b, s)]); }), ['connections', 'How it all connects'], ['map', 'Your prefecture']];
+const ORDER = [['start', 'Start here'], ['why', window.CHAPTER.title], ...GROUPS.flatMap(([id]) => { const b = PIECES.find(x => x.id === id); return b.subs.map(s => [keyOf(b, s), short(b, s)]); }), ['connections', 'How it all connects'], ['map', 'Your prefecture']];
 function nextLink(k) {
   const n = ORDER[ORDER.findIndex(o => o[0] === k) + 1];
   return n ? `<p class="next"><a href="#${n[0].replace('/', '--')}"><span>Next:</span><b>${esc(n[1])}</b> →</a></p>` : '';
@@ -364,7 +374,7 @@ const openMenu = on => { menu.classList.toggle('open', on); menubtn.setAttribute
 menubtn.onclick = () => openMenu(!menu.classList.contains('open'));
 function drawMenu(at, box) {
   const a = (k, name, c = '') => `<a href="#${k.replace('/', '--')}"${k === at ? ' aria-current="page"' : ''} class="${c}">${esc(name)}</a>`;
-  menu.innerHTML = a('home', 'Start here') + '<hr>' + GROUPS.map(([id, name]) => { const b = PIECES.find(x => x.id === id);
+  menu.innerHTML = a('home', 'Start here') + a('why', window.CHAPTER.title) + '<hr>' + GROUPS.map(([id, name]) => { const b = PIECES.find(x => x.id === id);
     return a(id, name, id === box ? 'in' : '') + (id === box ? `<ul>${b.subs.map(s => `<li>${a(keyOf(b, s), short(b, s))}</li>`).join('')}</ul>` : ''); }).join('') +
     '<hr>' + a('connections', 'How it all connects') + a('map', 'Your prefecture') + '<hr>' + a('terms', 'Terms') + a('sources', 'Sources');
   const cur = menu.querySelector('[aria-current]'); if (cur && cur.offsetTop + 60 > menu.scrollTop + menu.clientHeight) menu.scrollTop = cur.offsetTop - 120;
@@ -458,6 +468,9 @@ function renderSources(focus) {
   view.innerHTML = `<main class="page"><h2>Sources</h2>
     <p class="cap">Every number on this site carries a source id like (H44). This list gives each source's
     publisher and title, release date, and a link where one is public.</p>` +
+    `<h3 style="font-size:20px;color:var(--navy);margin:26px 0 6px">${window.CHAPTER.title}</h3>` + window.CHAPTER.more.map(([a, b, u]) => `<div class="src">${a}: ${b}<br><a href="${u}" target="_blank" rel="noopener">${u.replace('https://', '')}</a></div>`).join('') +
+    window.CHAPTER.sources.filter(i => S[i]).map(i => `<div class="src"><a href="#/sources/${i}" style="color:var(--link)">${i}</a> ${esc(srcShort(S[i]))}</div>`).join('') +
+    `<h3 style="font-size:20px;color:var(--navy);margin:34px 0 6px">All sources</h3>` +
     Object.entries(S).map(([id, v]) => `<div class="src${id === focus ? ' focus' : ''}" id="src-${id}">
       <b>${id}</b> ${esc(v.title)}${v.date ? ` <span class="cap">· ${esc(v.date)}</span>` : ''}
       ${v.url ? `<br><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.url.replace(/^https?:\/\//, '').slice(0, 80))}</a>` : ''}</div>`).join('') + `</main>`;
@@ -485,11 +498,12 @@ function route() {
   else if (parts[0] === 'connections') { renderConnections(); window.scrollTo(0, 0); }
   else if (s) loadPage(keyOf(sb, s), () => { if (location.hash === here) { renderSub(sb, s); shareable(); } });
   else if (b) { renderBox(b); window.scrollTo(0, 0); }
+  else if (parts[0] === 'why') { renderChapter(); window.scrollTo(0, 0); }
   else if (parts[0] === 'terms') { renderTerms(); window.scrollTo(0, 0); }
   else if (onMap) { picks = parts[0] === 'compare' ? parts.slice(1).filter(byId).slice(0, 4) : [];
     const y = scrollY; renderMap(); window.scrollTo(0, wasMap ? y : 0); }
   else { renderStart(); window.scrollTo(0, 0); }
-  drawMenu(s ? keyOf(sb, s) : b ? b.id : pf || onMap ? 'map' : ['connections', 'terms', 'sources'].includes(parts[0]) ? parts[0] : 'home', sb ? sb.id : b ? b.id : '');
+  drawMenu(s ? keyOf(sb, s) : b ? b.id : pf || onMap ? 'map' : ['why', 'connections', 'terms', 'sources'].includes(parts[0]) ? parts[0] : 'home', sb ? sb.id : b ? b.id : '');
   shareable();
 }
 window.addEventListener('hashchange', route);
