@@ -1,6 +1,6 @@
 PAGES["demographic/marriage"] = {
   draft: true,
-  sources: ["D35", "D11", "D25", "D02", "D01", "D03", "D09", "D10", "D24"],
+  sources: ["D35", "D11", "D25", "D02", "D01", "D03", "D10", "D24"],
   status_note: "The number of marriages is about flat (down 0.3% in January–June 2026 after up 0.8% in 2025), while the share of young singles who say they will marry fell below 80% for the first time in the survey released this year (D24, D10, D25).",
 
   trend: `
@@ -53,8 +53,9 @@ PAGES["demographic/marriage"] = {
     <h4>Why: money and security</h4>
     <p>Money comes up across the answers. 55.6% of young men now say a partner's earning power
     matters, up from 48.2%. (D25) Married couples plan fewer than two children for the first time,
-    and cost is the top reason. (D03) An analyst at NLI Research Institute put it as "fewer people seeing benefits in marriage", not
-    single life becoming more attractive. (D09)</p>
+    and cost is the top reason. (D03) An analyst at NLI Research Institute, quoted by
+    <a href="https://japantoday.com/category/national/economic-insecurity-poses-new-challenge-to-japan%27s-birthrate-efforts">Kyodo</a>, put it as "fewer people seeing benefits in marriage", not
+    single life becoming more attractive.</p>
     <p><b>A reading, not a finding:</b> marriage may be weighed more like a money decision at a time
     when pay after prices has fallen for years. No survey on this page measures that link directly:
     the answers above show money worries, not that falling real wages caused fewer marriages.</p>

@@ -45,7 +45,7 @@ window.SOURCES = {
 "url": "https://www.meijiyasuda.co.jp/profile/news/release/2026/pdf/20261019_01.pdf"
 },
 "D10": {
-"title": "MHLW, Jun 3, 2026: 2025 人口動態統計 概数 — births 671,236, TFR 1.14; second-order TFR fall ≈75% of 2025 decline",
+"title": "MHLW, Jun 3, 2026: 2025 人口動態統計 概数 (first count) — births 671,236, TFR 1.14; second-order TFR fall ≈75% of 2025 decline",
 "date": "2026-06-03",
 "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/dl/gaikyouR7.pdf"
 },
@@ -90,7 +90,7 @@ window.SOURCES = {
 "url": "https://www.nippon.com/en/japan-data/h02902/"
 },
 "D22": {
-"title": "MHLW 2025 vital statistics (final, Japanese nationals, Jun 2026): births 671,236, deaths 1,589,489 (−1.0%), natural decrease 918,253",
+"title": "MHLW 2025 vital statistics (first count, Japanese nationals, Jun 2026; final count is D52): births 671,236, deaths 1,589,489 (−1.0%), natural decrease 918,253",
 "date": "2026-06-03",
 "url": "https://english.adnkronos.com/2026/06/03/japan-2025-births-hit-record-low-of-671000-2/"
 },

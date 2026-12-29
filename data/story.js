@@ -21,10 +21,16 @@ window.STORY = {
       title: "The rate chain",
       steps: [
         ["monetary/boj-rate", "The BOJ raises rates", null],
-        ["jgb/bond-yields", "government borrowing costs rise", "measured"],
-        ["fiscal/interest-cost", "the interest bill grows, slowly as old bonds roll over", "measured"],
-        ["household/mortgages", "and home loans and small-firm loans cost more", "measured"],
+        ["household/mortgages", "home loans and small-firm loans cost more", "measured"],
         ["corporate/zombie-firms", "testing firms that only survived on cheap money", "reading"]
+      ]
+    },
+    {
+      title: "The interest chain",
+      steps: [
+        ["monetary/boj-rate", "The same rate rises", null],
+        ["jgb/bond-yields", "push up what the government pays to borrow", "measured"],
+        ["fiscal/interest-cost", "so its interest bill grows, slowly, as old bonds are replaced", "measured"]
       ]
     },
     {
@@ -34,7 +40,7 @@ window.STORY = {
         ["demographic/marriage", "which may mean fewer young people marry", "reading"],
         ["demographic/births", "fewer children are born", "measured"],
         ["corporate/labor-shortage", "twenty years on there are fewer young workers, and firms already struggle to hire", "reading"],
-        ["fiscal/pensions", "and fewer people paying for pensions and care", "measured"]
+        ["fiscal/pensions", "and fewer people paying for pensions and care", "reading"]
       ]
     },
     {
