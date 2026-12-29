@@ -137,6 +137,7 @@
   .top svg.map{width:100%;height:auto;max-height:620px;display:block}
   .home .pref,.pref{fill:#3d4668}.pref:hover{fill:#56639a}.pref.on{fill:#7aa2f7;stroke:#fff}
   .top .oki{stroke:#8c94bd;stroke-width:2}.map .name{font-size:27px;fill:var(--sub);paint-order:stroke;stroke:var(--paper);stroke-width:7px;stroke-linejoin:round;pointer-events:none}.map .name.sel{fill:#fff;font-weight:700;font-size:30px}.top .oki.on{stroke:#fff}
+  .map .name[data-id]{pointer-events:auto;cursor:pointer}
   @media(min-width:861px){.top>div:first-child{position:sticky;top:16px}}
   body.plain .legend{display:none}
   .ask{font-size:20px;line-height:1.35;color:var(--navy);margin:0 0 10px}
@@ -158,6 +159,7 @@
   .all{margin-top:34px;border-top:2px solid var(--grid);padding-top:14px}.all h2{font-size:22px;color:var(--navy);margin:0 0 6px}
   .all dl{display:grid;grid-template-columns:225px minmax(0,1fr);margin:0}.all dt,.all dd{margin:0;padding:6px 0;border-bottom:1px solid var(--grid);font-size:16px}
   .all dt{font-weight:700}.all dd{display:flex;flex-wrap:wrap;gap:2px 20px}.all a{color:var(--link);text-decoration:none;padding:3px 0}.all a:hover{text-decoration:underline}.all dt a{color:var(--ink)}
+  .story.short{padding:0;margin:34px auto 0}.story.short .next{margin-top:12px}.story.short .next a{color:var(--link);font-weight:700}.all dd{line-height:1.45}.all dt a{color:var(--link)}.all dd a{color:var(--ink);flex:1}main.page>h2{text-wrap:balance}main.page>h2::first-letter{text-transform:uppercase}
   .last{text-align:center;font-size:clamp(20px,2.4vw,26px);line-height:1.4;color:var(--navy);margin:44px auto 10px;max-width:30ch;text-wrap:balance}
   .more{text-align:center;margin:0 0 20px}.more a{color:var(--link)}
   .heads{list-style:none;padding:0;margin:10px 0}.heads li{border-bottom:1px solid var(--grid)}.heads a{display:block;padding:14px 4px;text-decoration:none;color:var(--ink)}.heads a:hover{background:var(--soft)}
@@ -179,7 +181,7 @@
   </span>
 </header>
 <div id="view"></div>
-<footer><a href="#/sources" style="color:inherit">Sources</a> · Map: Natural Earth (public domain). Updated December 27, 2026.</footer>
+<footer><a href="#/sources" style="color:inherit">Sources</a> · Map: Natural Earth (public domain). Updated December 29, 2026.</footer>
 
 <script src="data/japan.js"></script>
 <script src="data/pieces.js"></script>
@@ -205,8 +207,17 @@ function dial(now, old, full) {
     (now === null ? '' : g(now, '') + '<path d="M60 14L67 60H53Z" fill="var(--ink)"/><path d="M60 98L67 60H53Z" fill="var(--coast)" opacity=".55"/></g>') +
     `<circle cx="60" cy="60" r="5" fill="var(--bar)" stroke="var(--ink)" stroke-width="2"/></svg>`;
 }
-const GROUPS = [['household','Daily life'],['demographic','People'],['corporate','Work and companies'],['supply','Food and energy supply'],['infrastructure','Roads and bridges'],
-  ['fiscal','Public money'],['political','Politics'],['fx','The yen'],['monetary','The Bank of Japan'],['jgb','Government bonds']];
+const GROUPS = [
+  ['household', 'Daily life', 'Pay is up a little this year, after almost 30 years without a real raise.'],
+  ['demographic', 'People', 'Births have fallen every year for ten years. Deaths have outnumbered them since 2007.'],
+  ['corporate', 'Work and companies', 'A record number of firms are failing because they cannot find or keep staff.'],
+  ['supply', 'Food and energy supply', 'Most of the calories people eat and most of the energy they use come from abroad.'],
+  ['infrastructure', 'Roads and bridges', 'Bridges are getting older, and there are far fewer builders than in the 1990s.'],
+  ['fiscal', 'Public money', 'Taxes are at a record, and about a quarter of next year’s draft budget is still new borrowing.'],
+  ['political', 'Politics', 'The government is strong in one house of parliament and short of votes in the other.'],
+  ['fx', 'The yen', 'A dollar costs about 12% more yen than in spring 2025.'],
+  ['monetary', 'The Bank of Japan', 'Its interest rate is 1.5%, the highest since 1995.'],
+  ['jgb', 'Government bonds', 'In September the 10-year rate passed 3% for the first time in about 30 years. It has since slipped back below.']];
 const SHORT = { 'household/real-wages': 'pay', 'household/mortgages': 'home loans', 'household/fuel-subsidies': 'kerosene and gasoline', 'household/power-subsidies': 'power bills',
   'corporate/zombie-firms': 'firms living on cheap loans', 'corporate/production-overseas': 'making things abroad', 'corporate/tariffs': 'US tariffs', 'infrastructure/age': 'how old they are', 'infrastructure/money': 'money for repairs',
   'infrastructure/builders': 'who builds them', 'monetary/boj-rate': 'interest rate', 'monetary/boj-bond-holdings': 'bonds it owns', 'monetary/boj-etfs': 'shares it owns', 'fx/yen-level': 'what a dollar costs', 'fx/intervention': 'buying yen', 'fx/reserves': 'dollar reserves',
@@ -258,26 +269,28 @@ function middle(p) {
     if (a > best[0]) best = [a, (x0 + x1) / 2, (y0 + y1) / 2]; }
   return best.slice(1);
 }
-const label = (p, c = '') => { const [x, y] = middle(p); return `<text class="name ${c}" x="${x + 16}" y="${y + 9}">${p.en}</text>`; };
+const label = (p, c = '') => { const [x, y] = middle(p); return `<text class="name ${c}" data-id="${p.id}" x="${x + 16}" y="${y + 9}">${p.en}</text>`; };
+const near = (a, b) => { const [x, y] = middle(a), [u, v] = middle(b); return Math.abs(x - u) < 150 && Math.abs(y - v) < 34; };
 function pickMap() {
   const P = window.PREF, [x, y, w, h] = P.inset;
   return `<svg class="map" viewBox="0 0 ${P.w} ${P.h}" role="group" aria-label="Map of the 47 prefectures"><rect class="inset" id="okibox" style="cursor:pointer;fill:transparent" x="${x}" y="${y}" width="${w}" height="${h}" rx="6"/><text x="${x + 10}" y="${y + 36}">Okinawa</text>` +
     P.list.map(p => `<path class="pref${p.id === 'okinawa' ? ' oki' : ''}${picks.includes(p.id) ? ' on' : ''}" data-id="${p.id}" tabindex="0" role="button" aria-pressed="${picks.includes(p.id)}" aria-label="${p.en}" d="${p.d}"></path>`).join('') +
-    ['hokkaido', 'tokyo', 'osaka', 'fukuoka'].filter(i => !picks.includes(i)).map(i => label(byId(i))).join('') + picks.filter(i => i !== 'okinawa').map(i => label(byId(i), 'sel')).join('') + `<text class="name sel" id="hover"></text></svg>`;
+    ['hokkaido', 'tokyo', 'osaka', 'fukuoka'].filter(i => !picks.includes(i) && !picks.some(q => near(byId(q), byId(i)))).map(i => label(byId(i))).join('') + picks.filter(i => i !== 'okinawa').map(i => label(byId(i), 'sel')).join('') + `<text class="name sel" id="hover"></text></svg>`;
 }
 function renderHome() {
   const L = window.PREF.list;
   view.innerHTML = `<div class="hero"><h1>Which direction is Japan headed?</h1><p><span class="draft" style="margin:0">DRAFT</span></p></div><div class="wrap"><div class="top"><div>${pickMap()}</div><div id="places">
-    <p class="ask">${picks.length ? 'Add another place, up to four.' : 'Where are you from? Where do you live now?'}</p>
+    <p class="ask">${picks.length ? 'Add another place, up to four.' : 'Pick a place and compare it with Japan.'}</p>
     <div class="pick"><select id="add" aria-label="Choose a prefecture"><option value="">Tap the map, or choose here</option>${REGIONS.map(([n, a, b]) => `<optgroup label="${n}">${L.slice(a, b).filter(p => !picks.includes(p.id)).map(p => `<option value="${p.id}">${p.en} ${p.ja}</option>`).join('')}</optgroup>`).join('')}</select>
     ${picks.map(id => `<button data-drop="${id}" aria-label="Remove ${byId(id).en}">${byId(id).en} ✕</button>`).join('')}</div>
     ${compareTable(picks, true, PEOPLE, JP)}${picks.length ? `<p class="how">Tap a name in the table to open its page.</p>` : ''}</div></div>
-    <section class="all" style="border-top:2px solid var(--grid)"><h2>All of Japan</h2><dl>${GROUPS.map(([id, name]) => { const b = PIECES.find(x => x.id === id);
-      return `<dt><a href="#/${id}">${name}</a></dt><dd>${b.subs.map(s => `<a href="#/${keyOf(b, s)}">${esc(short(b, s))}</a>`).join('')}</dd>`; }).join('')}</dl></section>
-    <p class="last">Each fix buys time. What does it leave for the next one?</p><p class="more"><a href="#connections">How the pieces connect</a></p></div>`;
+    <section class="story short"><h2>The story in one minute</h2>${window.STORY.oneMinute.slice(0, 4).map(x => `<p>${esc(x)}</p>`).join('')}
+      <p class="next"><a href="#connections">How the pieces connect</a></p></section>
+    <section class="all"><h2>Ten topics</h2><dl>${GROUPS.map(([id, name, line]) => `<dt><a href="#/${id}">${name}</a></dt><dd><a href="#/${id}">${line}</a></dd>`).join('')}</dl></section></div>`;
   const hov = document.getElementById('hover');
   view.querySelectorAll('.pref').forEach(e => { e.onpointerenter = v => { if (v.pointerType === 'touch') return; const p = byId(e.dataset.id), [x, y] = middle(p); hov.textContent = p.en; hov.setAttribute('x', x + 16); hov.setAttribute('y', y + 9); }; e.onpointerleave = () => { hov.textContent = ''; }; });
   view.querySelectorAll('.pref').forEach(e => { e.onclick = () => toggle(e.dataset.id); e.onkeydown = v => { if (v.key === 'Enter' || v.key === ' ') { v.preventDefault(); toggle(e.dataset.id); } }; });
+  view.querySelectorAll('.name[data-id]').forEach(e => { e.onclick = () => toggle(e.dataset.id); });
   document.getElementById('okibox').onclick = () => toggle('okinawa');
   view.querySelectorAll('[data-drop]').forEach(e => { e.onclick = () => toggle(e.dataset.drop); });
   document.getElementById('add').onchange = v => v.target.value && toggle(v.target.value);
@@ -296,8 +309,7 @@ function storyHtml() {
       step(id, text)).join('') + `</div></div>`;
   const push = `<div class="pushback"><h4>What pushes back</h4><p>The same pages also show the other side: things that slow the squeeze or soften it.</p>` +
     `<div class="flow">` + S.pushesBack.map(([id, text]) => step(id, text)).join('') + `</div></div>`;
-  return `<section class="story"><h2>The story in one minute</h2>` + S.oneMinute.map(t => `<p>${esc(t)}</p>`).join('') +
-    `<h2>How the pieces connect</h2>` +
+  return `<section class="story"><h2>How the pieces connect</h2><p>${esc(S.oneMinute[4])}</p>` +
     `<div class="arrowkey"><span><b>→</b>solid arrow = the pages show numbers for this step</span>` +
     `<span><b class="reading">⇢</b>dotted arrow = a reading, not yet measured</span></div>` +
     `<p class="cap">Click any step for its page.</p>` +
@@ -346,18 +358,18 @@ function findSub(id) {
 }
 
 function renderSub(b, s) {
-  crumbs.innerHTML = `› <a href="#/">Japan</a> › <a href="#/${b.id}">${esc(b.label)}</a> › ${esc(s.label)}`;
+  crumbs.innerHTML = `› <a href="#/">Japan</a> › <a href="#/${b.id}">${esc(b.label)}</a> › ${esc(short(b, s))}`;
   const p = window.PAGES[keyOf(b, s)];
   const ph = t => `<p class="placeholder">${t}</p>`;
   const statusWord = WORD[s.status];
-  let html = `<main class="page"><div class="big">${pieceDial(b, s)}<h2>${esc(short(b, s))}</h2></div>
-    <div class="status-line"><i class="dot s-${s.status}"></i>${statusWord}${s.status !== 'notset' && window.STATUS_AS_OF ? ` <span class="asof">(last 12 months, as of ${esc(p && p.status_as_of || window.STATUS_AS_OF)})</span>` : ''}${p && p.status_note ? ' · ' + linkIds(esc(p.status_note)) : ''}${p && p.draft ? ' <span class="draft">DRAFT</span>' : ''}${p && p.sources ? ` <span class="srcs">sources: ${linkIds(p.sources.map(esc).join(', '))}</span>` : ''}</div>`;
+  let html = `<main class="page"><h2>${esc(short(b, s))}</h2>`;
   html += `<section><h3>The trend</h3>${p && p.trend ? cite(p.trend) : ph('Not filled yet.')}</section>`;
   html += `<section><h3>The data</h3>${p && p.data ? cite(p.data) : ph('Not filled yet.')}</section>`;
   const aff = (p && p.affects || []).map(id => { const [ab, as] = findSub(id);
-    return ab ? `<a href="#/${id}">${esc(as.label)} <small style="color:var(--sub)">· ${esc(ab.label)}</small></a>` : ''; }).join('');
+    return ab ? `<a href="#/${id}">${esc(short(ab, as))} <small style="color:var(--sub)">· ${esc(ab.label)}</small></a>` : ''; }).join('');
   html += `<section class="affects"><h3>What it affects</h3>${aff || ph('Not filled yet.')}</section>`;
   html += `<section><h3>Commentary</h3><div class="commentary">${p && p.commentary ? cite(p.commentary) : ph('Not filled yet.')}</div></section>`;
+  html += `<div class="status-line"><i class="dot s-${s.status}"></i>Pressure here: ${statusWord.toLowerCase()}${s.status !== 'notset' && window.STATUS_AS_OF ? ` <span class="asof">(last 12 months, as of ${esc(p && p.status_as_of || window.STATUS_AS_OF)})</span>` : ''}${p && p.status_note ? ' · ' + linkIds(esc(p.status_note)) : ''}${p && p.draft ? ' <span class="draft">DRAFT</span>' : ''}${p && p.sources ? ` <span class="srcs">sources: ${linkIds(p.sources.map(esc).join(', '))}</span>` : ''}</div>`;
   view.innerHTML = html + `</main>`;
   window.scrollTo(0, 0);
 }
@@ -425,7 +437,7 @@ function route() {
     if (!again) window.scrollTo(0, 0);
     else { window.scrollTo(0, y); }
   }
-  if (document.body.className !== 'home') document.body.classList.toggle('plain', !s);
+  if (document.body.className !== 'home') document.body.classList.add('plain');
   shareable();
 }
 window.addEventListener('hashchange', route);
